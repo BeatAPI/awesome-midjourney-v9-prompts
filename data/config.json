@@ -1,0 +1,165 @@
+{
+  "repoName": "awesome-midjourney-v9-prompts",
+  "name": "Awesome Midjourney V9 Prompts",
+  "primaryCtaUrl": "https://beatapi.io/model?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts",
+  "categories": [
+    {
+      "id": "editorial-photography",
+      "en": "Editorial & Commercial Photography",
+      "zh": "时尚与商业摄影"
+    },
+    {
+      "id": "posters-typography",
+      "en": "Posters & Typography",
+      "zh": "海报与文字排版"
+    },
+    {
+      "id": "product-commercial",
+      "en": "Product & Packaging Design",
+      "zh": "产品与包装设计"
+    },
+    {
+      "id": "architecture-interiors",
+      "en": "Architecture & Interiors",
+      "zh": "建筑与室内空间"
+    },
+    {
+      "id": "illustration-concept",
+      "en": "Illustration & Concept Art",
+      "zh": "插画与概念原画"
+    },
+    {
+      "id": "community-sref",
+      "en": "Community & Parameter Recipes (--sref / --hd)",
+      "zh": "社区与参数配方（--sref / --hd）"
+    }
+  ],
+  "en": {
+    "title": "Awesome Midjourney V9 Prompts",
+    "tagline": "Curated **Midjourney V9** prompt tracker and **V8.2** baseline blueprints — editorial photography, typography posters, product renders, architecture, and `--sref` / `--ar` recipes by [BeatAPI](https://beatapi.io).",
+    "statusBadge": "Pre-Release Tracker · Official Office Hours Target: Mid-December 2026 · V8.2 Baselines Ready",
+    "statusNote": "During Midjourney's **Nov 4 & Nov 11, 2026 Office Hours**, leadership confirmed V9 is in deep internal testing with a target launch within ~30 days (mid-December 2026), bringing a new full-resolution base model, dedicated upscaler, and Thinking Mode (with potential ~2× per-image compute cost). All 24 prompts below are **V8.2 baselines & parameter blueprints** ready to benchmark on V9 Day 1.",
+    "ctaLinks": [
+      {
+        "label": "Need an Image API? Explore BeatAPI Models",
+        "url": "https://beatapi.io/model?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
+      },
+      {
+        "label": "Nano Banana 2.1 API",
+        "url": "https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
+      },
+      {
+        "label": "GPT Image 2.6 API",
+        "url": "https://beatapi.io/gpt-image-2-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
+      },
+      {
+        "label": "Submit a V9 Prompt",
+        "url": "https://github.com/BeatAPI/awesome-midjourney-v9-prompts/issues/new?template=prompt.yml"
+      }
+    ],
+    "trackerTable": {
+      "heading": "Midjourney V9 Office Hours Watchlist",
+      "headers": [
+        "Feature / Signal",
+        "Confirmed via Office Hours (Nov 2026)",
+        "Impact on Prompting"
+      ],
+      "rows": [
+        [
+          "Release window",
+          "Aiming for within 30 days from Nov 11 (~mid-Dec 2026)",
+          "Single full release preferred over separate preview"
+        ],
+        [
+          "Base architecture",
+          "Brand-new full-resolution base model + dedicated upscaler",
+          "Re-test `--ar` framing and fine micro-textures"
+        ],
+        [
+          "Thinking Mode",
+          "Higher prompt adherence mode under tuning",
+          "Complex multi-subject layouts & exact typography"
+        ],
+        [
+          "Compute cost",
+          "Leadership warned cost per image may ~2×",
+          "Higher incentive to evaluate API alternatives for batch production"
+        ]
+      ]
+    },
+    "extraSection": {
+      "heading": "Need a Programmatic Image API (Midjourney Has No Official API)?",
+      "body": "Midjourney remains web/Discord-first with no official developer API, and V9 compute costs may increase. If you are building automated pipelines, apps, or agent workflows, BeatAPI offers unified, lower-cost API access to leading commercial image models:\n\n- **[Nano Banana 2.1 API](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — Fast 1K/2K/4K generation & multi-reference identity consistency\n- **[GPT Image 2.6 API](https://beatapi.io/gpt-image-2-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — Precision text rendering, transparent cutouts & campaign graphics\n- **[Seedream 5.5 API](https://beatapi.io/seedream-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — High-density typography, bilingual posters & 6-image editing"
+    },
+    "howToUse": [
+      "Copy any V8.2 baseline prompt below and swap `--v 8.2` to `--v 9` the moment Midjourney V9 goes live to compare adherence and lighting.",
+      "Keep `--style raw` when you want neutral photographic realism without heavy stylization.",
+      "For automated batch image generation via API (since Midjourney has no official API), run the same prompt text (without `--v` flags) on [BeatAPI](https://beatapi.io/model?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)."
+    ],
+    "credits": "Curated by BeatAPI. Blueprint prompts are MIT-licensed; community-sourced entries link directly to their creators and retain original rights. Not affiliated with Midjourney, Inc. See [LICENSE.md](./LICENSE.md)."
+  },
+  "zh": {
+    "title": "Awesome Midjourney V9 Prompts（中文版）",
+    "tagline": "由 [BeatAPI](https://beatapi.io) 维护的 **Midjourney V9** 发布追踪与 **V8.2** 商业级提示词基线库——覆盖时尚摄影、文字海报、产品包装、建筑室内与 `--sref` / `--ar` 参数配方。",
+    "statusBadge": "预发布追踪中 · 官方 Office Hours 目标 12 月中旬发布 · V8.2 基线已就绪",
+    "statusNote": "在 2026 年 11 月 4 日与 11 日 Midjourney 官方 **Office Hours** 中，团队确认 V9 正在深度内测，目标约 30 天内（12 月中旬前后）整版发布，带来全新底模、独立放大器与 **Thinking Mode**（同时预警单图算力成本可能翻倍）。下方 24 条均为 **V8.2 基线与参数配方**，V9 上线当天即可直接改 `--v 9` 实测对照。",
+    "ctaLinks": [
+      {
+        "label": "需要可编程生图 API？看 BeatAPI 模型库",
+        "url": "https://beatapi.io/zh/model?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
+      },
+      {
+        "label": "Nano Banana 2.1 API",
+        "url": "https://beatapi.io/zh/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
+      },
+      {
+        "label": "GPT Image 2.6 API",
+        "url": "https://beatapi.io/zh/gpt-image-2-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
+      },
+      {
+        "label": "投稿 V9 提示词",
+        "url": "https://github.com/BeatAPI/awesome-midjourney-v9-prompts/issues/new?template=prompt.yml"
+      }
+    ],
+    "trackerTable": {
+      "heading": "Midjourney V9 官方 Office Hours 核心情报",
+      "headers": [
+        "维度",
+        "官方确认进展（2026-11）",
+        "对写 Prompt 的影响"
+      ],
+      "rows": [
+        [
+          "预计发布窗口",
+          "11 月 11 日起约 30 天内（预计 12 月中旬）",
+          "倾向整版打包发布，不单独放 Preview"
+        ],
+        [
+          "全新底座与放大",
+          "全新全分辨率底模 + 独立原生放大器",
+          "细节纹理与构图一致性预期大幅跃升"
+        ],
+        [
+          "Thinking Mode",
+          "专为极致提示词遵循设计的思考模式",
+          "复杂多主体构图与精确海报排版受益最大"
+        ],
+        [
+          "算力成本预警",
+          "官方提示单图成本可能接近翻倍",
+          "批量生产与自动化业务更需关注低价 API 替代方案"
+        ]
+      ]
+    },
+    "extraSection": {
+      "heading": "需要官方可编程 API 批量出图？（Midjourney 暂无官方公开 API）",
+      "body": "Midjourney 目前仍以网页/社区交互为主、没有官方开发者 API，且 V9 单图成本可能翻倍。如果你需要接入 Agent、工作流或产品后端批量生图，可以通过 BeatAPI 一个 Key 调用主流商业图片 API：\n\n- **[Nano Banana 2.1 API](https://beatapi.io/zh/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 高速 1K/2K/4K 生成与多图角色一致性\n- **[GPT Image 2.6 API](https://beatapi.io/zh/gpt-image-2-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 精准文字排版、透明底抠图与广告海报\n- **[Seedream 5.5 API](https://beatapi.io/zh/seedream-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 中英高密度排版海报与六图联动编辑"
+    },
+    "howToUse": [
+      "复制下方任意 V8.2 基线提示词；Midjourney V9 正式上线后直接将 `--v 8.2` 改为 `--v 9` 做同提示词对比。",
+      "商业摄影与建筑静物建议保留 `--style raw`，减少过度艺术滤镜。",
+      "若需代码/API 自动化批量生成，去掉 `--v` 参数后可直接传入 [BeatAPI 生图 API](https://beatapi.io/zh/model?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) 对比效果与成本。"
+    ],
+    "credits": "由 BeatAPI 整理维护。模板类 Prompt 采用 MIT 协议，社区来源条目保留原作者署名与版权。本仓库与 Midjourney, Inc. 无官方隶属关系，详见 [LICENSE.md](./LICENSE.md)。"
+  }
+}
