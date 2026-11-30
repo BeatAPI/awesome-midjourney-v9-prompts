@@ -8,10 +8,10 @@
 
 由 [BeatAPI](https://beatapi.io) 维护的 **Midjourney V9** 发布追踪与 **V8.2** 商业级提示词基线库——覆盖时尚摄影、文字海报、产品包装、建筑室内与 `--sref` / `--ar` 参数配方。
 
-**[需要可编程生图 API？看 BeatAPI 模型库](https://beatapi.io/zh/model?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[Nano Banana 2.1 API](https://beatapi.io/zh/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[GPT Image 2.6 API](https://beatapi.io/zh/gpt-image-2-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[投稿 V9 提示词](https://github.com/BeatAPI/awesome-midjourney-v9-prompts/issues/new?template=prompt.yml)**
+**60 条自托管精选案例** · **[需要可编程生图 API？看 BeatAPI 模型库](https://beatapi.io/zh/model?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[Nano Banana 2.1 API](https://beatapi.io/zh/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[GPT Image 2.6 API](https://beatapi.io/zh/gpt-image-2-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[投稿 V9 提示词](https://github.com/BeatAPI/awesome-midjourney-v9-prompts/issues/new?template=prompt.yml)**
 
 > **预发布追踪中 · 官方 Office Hours 目标 12 月中旬发布 · V8.2 基线已就绪**
-> 在 2026 年 11 月 4 日与 11 日 Midjourney 官方 **Office Hours** 中，团队确认 V9 正在深度内测，目标约 30 天内（12 月中旬前后）整版发布，带来全新底模、独立放大器与 **Thinking Mode**（同时预警单图算力成本可能翻倍）。下方 24 条均为 **V8.2 基线与参数配方**，V9 上线当天即可直接改 `--v 9` 实测对照。
+> 在 2026 年 11 月 4 日与 11 日 Midjourney 官方 **Office Hours** 中，团队确认 V9 正在深度内测，目标约 30 天内（12 月中旬前后）整版发布。下方 60 条实拍图例与完整 Prompt（含 `--sref` / `--ar` 参数）全部自托管于本仓库，无任何第三方外链，V9 上线当天即可改 `--v 9` 直接对比。
 
 ## Midjourney V9 官方 Office Hours 核心情报
 
@@ -24,393 +24,326 @@
 
 ## 目录
 
-- [时尚与商业摄影](#) (4)
-- [海报与文字排版](#) (4)
-- [产品与包装设计](#) (4)
-- [建筑与室内空间](#) (4)
-- [插画与概念原画](#) (4)
-- [社区与参数配方（--sref / --hd）](#sref-hd) (4)
+- [时尚与商业摄影](#) (12)
+- [海报与文字排版](#) (9)
+- [产品与包装设计](#) (9)
+- [建筑与室内空间](#) (9)
+- [插画与概念原画](#) (9)
+- [社区与参数配方（--sref / --hd）](#sref-hd) (12)
+- [查看全部提示词索引表](./prompts/README.md) (60)
 - [如何使用提示词](#)
 - [BeatAPI 预占位与常青开源矩阵](#beatapi)
 - [版权与署名说明](#)
 
 ## 时尚与商业摄影
 
-### 1. [粗野主义混凝土庭院先锋丝绸大衣时尚大片](./prompts/mj82-avant-garde-courtyard.md)
-
-<details>
-<summary><strong>查看提示词</strong> — A cinematic editorial fashion photograph of a model wearing a structured avant-garde ivory silk coat, standing in a brutalist concrete courtyard, moo…</summary>
-
-~~~~text
-A cinematic editorial fashion photograph of a model wearing a structured avant-garde ivory silk coat, standing in a brutalist concrete courtyard, moody overcast daylight, natural skin texture, shallow depth of field, shot on medium format 85mm lens f/1.4 --ar 4:5 --v 8.2 --style raw
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · --style raw · fashion · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-avant-garde-courtyard.md)
-
----
-
-### 2. [明暗对照暖金轮廓光影棚人像](./prompts/mj82-chiaroscuro-studio-portrait.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Close-up editorial beauty portrait illuminated by a single warm champagne-gold rim key light against a deep matte obsidian background, fine natural s…</summary>
-
-~~~~text
-Close-up editorial beauty portrait illuminated by a single warm champagne-gold rim key light against a deep matte obsidian background, fine natural skin pores, calm gaze, sculptural shadow falloff across one cheek, Leica SL2 90mm, zero retouching gloss --ar 3:4 --v 8.2 --style raw
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · --style raw · portrait · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-chiaroscuro-studio-portrait.md)
-
----
-
-### 3. [雨夜东京小巷 35mm 纪实胶片街拍](./prompts/mj82-tokyo-rain-street.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Candid 35mm documentary street photography in a narrow Shinjuku alley after rain, reflections of warm lantern light on wet asphalt, a salaryman holdi…</summary>
-
-~~~~text
-Candid 35mm documentary street photography in a narrow Shinjuku alley after rain, reflections of warm lantern light on wet asphalt, a salaryman holding a clear vinyl umbrella walking past a ramen curtain, Kodak Vision3 500T halation, authentic grain --ar 16:9 --v 8.2 --style raw
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · street · film-grain · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-tokyo-rain-street.md)
-
----
-
-### 4. [暗调微距手工黑莓挞商业美食摄影](./prompts/mj82-macro-blackberry-tart.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Close-up commercial food photography of an artisan handmade blackberry tart lightly dusted with powdered sugar on a handmade matte stoneware plate, d…</summary>
-
-~~~~text
-Close-up commercial food photography of an artisan handmade blackberry tart lightly dusted with powdered sugar on a handmade matte stoneware plate, dark slate backdrop, dramatic directional window side light, fine condensation droplets, Michelin editorial styling --ar 16:9 --v 8.2 --style raw
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · food · macro · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-macro-blackberry-tart.md)
-
----
-
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-pug-sitting-still-busy-subway-train-while.md"><img src="./assets/previews/mj-pug-sitting-still-busy-subway-train-while.webp" alt="Pug Sitting Still Busy Subway Train While" width="100%"></a><br><a href="./prompts/mj-pug-sitting-still-busy-subway-train-while.md"><strong>Pug Sitting Still Busy Subway Train While</strong></a><br>
+@michaelrabone · <a href="./prompts/mj-pug-sitting-still-busy-subway-train-while.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 3:2</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-midjourney-cillian-murphy-35mm-duotone-photo-cillian.md"><img src="./assets/previews/mj-midjourney-cillian-murphy-35mm-duotone-photo-cillian.webp" alt="Midjourney Cillian Murphy 35Mm Duotone Photo Cillian" width="100%"></a><br><a href="./prompts/mj-midjourney-cillian-murphy-35mm-duotone-photo-cillian.md"><strong>Midjourney Cillian Murphy 35Mm Duotone Photo Cillian</strong></a><br>
+@michaelrabone · <a href="./prompts/mj-midjourney-cillian-murphy-35mm-duotone-photo-cillian.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-raised-by-wolves-black-white-photography-feral.md"><img src="./assets/previews/mj-raised-by-wolves-black-white-photography-feral.webp" alt="Raised By Wolves Black White Photography Feral" width="100%"></a><br><a href="./prompts/mj-raised-by-wolves-black-white-photography-feral.md"><strong>Raised By Wolves Black White Photography Feral</strong></a><br>
+@michaelrabone · <a href="./prompts/mj-raised-by-wolves-black-white-photography-feral.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-version-2-lovecraftian-moth-based-emperor-moth.md"><img src="./assets/previews/mj-version-2-lovecraftian-moth-based-emperor-moth.webp" alt="Version 2 Lovecraftian Moth Based Emperor Moth" width="100%"></a><br><a href="./prompts/mj-version-2-lovecraftian-moth-based-emperor-moth.md"><strong>Version 2 Lovecraftian Moth Based Emperor Moth</strong></a><br>
+@michaelrabone · <a href="./prompts/mj-version-2-lovecraftian-moth-based-emperor-moth.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-tectonic-i-encaustic-wax-ground-tectonic-layer.md"><img src="./assets/previews/mj-tectonic-i-encaustic-wax-ground-tectonic-layer.webp" alt="Tectonic I Encaustic Wax Ground Tectonic Layer" width="100%"></a><br><a href="./prompts/mj-tectonic-i-encaustic-wax-ground-tectonic-layer.md"><strong>Tectonic I Encaustic Wax Ground Tectonic Layer</strong></a><br>
+@Kremhead · <a href="./prompts/mj-tectonic-i-encaustic-wax-ground-tectonic-layer.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 3:4</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-white-horse-standing-shallow-mountain-river-beneath.md"><img src="./assets/previews/mj-white-horse-standing-shallow-mountain-river-beneath.webp" alt="White Horse Standing Shallow Mountain River Beneath" width="100%"></a><br><a href="./prompts/mj-white-horse-standing-shallow-mountain-river-beneath.md"><strong>White Horse Standing Shallow Mountain River Beneath</strong></a><br>
+@JasonHeatony7 · <a href="./prompts/mj-white-horse-standing-shallow-mountain-river-beneath.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 2:3</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-wild-black-stallion-charging-through-desert-dust.md"><img src="./assets/previews/mj-wild-black-stallion-charging-through-desert-dust.webp" alt="Wild Black Stallion Charging Through Desert Dust" width="100%"></a><br><a href="./prompts/mj-wild-black-stallion-charging-through-desert-dust.md"><strong>Wild Black Stallion Charging Through Desert Dust</strong></a><br>
+@JasonHeatony7 · <a href="./prompts/mj-wild-black-stallion-charging-through-desert-dust.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 2:3</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-twin-young-women-both-wearing-retro-1970s.md"><img src="./assets/previews/mj-twin-young-women-both-wearing-retro-1970s.webp" alt="Twin Young Women Both Wearing Retro 1970S" width="100%"></a><br><a href="./prompts/mj-twin-young-women-both-wearing-retro-1970s.md"><strong>Twin Young Women Both Wearing Retro 1970S</strong></a><br>
+@michaelrabone · <a href="./prompts/mj-twin-young-women-both-wearing-retro-1970s.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-2d-color-inked-walter-walt-hargrove-78.md"><img src="./assets/previews/mj-2d-color-inked-walter-walt-hargrove-78.webp" alt="2D Color Inked Walter Walt Hargrove 78" width="100%"></a><br><a href="./prompts/mj-2d-color-inked-walter-walt-hargrove-78.md"><strong>2D Color Inked Walter Walt Hargrove 78</strong></a><br>
+@ImperfectEngel · <a href="./prompts/mj-2d-color-inked-walter-walt-hargrove-78.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 4:5</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-bottom-right-is-mj-8-1-rabbit.md"><img src="./assets/previews/mj-bottom-right-is-mj-8-1-rabbit.webp" alt="Bottom Right Is Mj 8 1 Rabbit" width="100%"></a><br><a href="./prompts/mj-bottom-right-is-mj-8-1-rabbit.md"><strong>Bottom Right Is Mj 8 1 Rabbit</strong></a><br>
+@deebeeeff · <a href="./prompts/mj-bottom-right-is-mj-8-1-rabbit.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 9:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-35mm-duotone-photo-dua-lipa-wearing-elegant.md"><img src="./assets/previews/mj-35mm-duotone-photo-dua-lipa-wearing-elegant.webp" alt="35Mm Duotone Photo Dua Lipa Wearing Elegant" width="100%"></a><br><a href="./prompts/mj-35mm-duotone-photo-dua-lipa-wearing-elegant.md"><strong>35Mm Duotone Photo Dua Lipa Wearing Elegant</strong></a><br>
+@michaelrabone · <a href="./prompts/mj-35mm-duotone-photo-dua-lipa-wearing-elegant.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-midjourney-dua-lipa-expired-kodak-35mm-black.md"><img src="./assets/previews/mj-midjourney-dua-lipa-expired-kodak-35mm-black.webp" alt="Midjourney Dua Lipa Expired Kodak 35Mm Black" width="100%"></a><br><a href="./prompts/mj-midjourney-dua-lipa-expired-kodak-35mm-black.md"><strong>Midjourney Dua Lipa Expired Kodak 35Mm Black</strong></a><br>
+@michaelrabone · <a href="./prompts/mj-midjourney-dua-lipa-expired-kodak-35mm-black.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9</sub>
+</td>
+</tr>
+</table>
 
 ## 海报与文字排版
 
-### 1. [瑞士极简主义美术馆展览海报「ECOSPHERE」](./prompts/mj82-swiss-museum-ecosphere.md)
-
-<details>
-<summary><strong>查看提示词</strong> — A minimalist Swiss graphic design exhibition poster for a modern art museum titled &quot;ECOSPHERE&quot; in bold crisp grotesque typography, muted terracotta a…</summary>
-
-~~~~text
-A minimalist Swiss graphic design exhibition poster for a modern art museum titled "ECOSPHERE" in bold crisp grotesque typography, muted terracotta and warm stone color palette, balanced geometric forms, generous negative space, subtle cotton print paper grain --ar 2:3 --v 8.2
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · typography · swiss-grid · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-swiss-museum-ecosphere.md)
-
----
-
-### 2. [70 年代丝网印刷复古科幻电影海报「NEBULA HORIZON」](./prompts/mj82-retro-scifi-nebula.md)
-
-<details>
-<summary><strong>查看提示词</strong> — A vintage 1970s sci-fi cinema poster featuring a lone astronaut standing on an ochre ridge gazing up at a vast ringed planet, bold condensed retro ti…</summary>
-
-~~~~text
-A vintage 1970s sci-fi cinema poster featuring a lone astronaut standing on an ochre ridge gazing up at a vast ringed planet, bold condensed retro title text "NEBULA HORIZON" centered at top, 4-color silkscreen ink texture, subtle halftone grain, weathered paper edge --ar 2:3 --v 8.2
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · poster · retro-scifi · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-retro-scifi-nebula.md)
-
----
-
-### 3. [Blue Note 风格爵士黑胶唱片封面「MIDNIGHT BRASS」](./prompts/mj82-vinyl-jazz-sleeve.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Mid-century Blue Note jazz vinyl record sleeve design, duotone cobalt blue and warm charcoal monochrome photograph of a brass trumpet in smoky club s…</summary>
-
-~~~~text
-Mid-century Blue Note jazz vinyl record sleeve design, duotone cobalt blue and warm charcoal monochrome photograph of a brass trumpet in smoky club spotlight, clean asymmetric sans-serif title "MIDNIGHT BRASS", tactile cardboard sleeve texture --ar 1:1 --v 8.2
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · album-cover · duotone · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-vinyl-jazz-sleeve.md)
-
----
-
-### 4. [精品咖啡烘焙品牌首发海报「SOLSTICE ROAST」](./prompts/mj82-coffee-roastery-pack-poster.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Contemporary editorial brand poster for a specialty coffee roastery featuring crisp serif masthead &quot;SOLSTICE ROAST&quot; and small subtitle &quot;SINGLE ORIGIN…</summary>
-
-~~~~text
-Contemporary editorial brand poster for a specialty coffee roastery featuring crisp serif masthead "SOLSTICE ROAST" and small subtitle "SINGLE ORIGIN · ETHIOPIA", overhead ceramic espresso cup casting long morning shadows on warm cream linen, clean print layout --ar 4:5 --v 8.2
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · branding · typography · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-coffee-roastery-pack-poster.md)
-
----
-
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-majestic-chestnut-horse-beneath-storm-clouds-open.md"><img src="./assets/previews/mj-majestic-chestnut-horse-beneath-storm-clouds-open.webp" alt="Majestic Chestnut Horse Beneath Storm Clouds Open" width="100%"></a><br><a href="./prompts/mj-majestic-chestnut-horse-beneath-storm-clouds-open.md"><strong>Majestic Chestnut Horse Beneath Storm Clouds Open</strong></a><br>
+@JasonHeatony7 · <a href="./prompts/mj-majestic-chestnut-horse-beneath-storm-clouds-open.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 2:3</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-mesmerizing-da-de-los-muertos-celebration-unfolding.md"><img src="./assets/previews/mj-mesmerizing-da-de-los-muertos-celebration-unfolding.webp" alt="Mesmerizing Da De Los Muertos Celebration Unfolding" width="100%"></a><br><a href="./prompts/mj-mesmerizing-da-de-los-muertos-celebration-unfolding.md"><strong>Mesmerizing Da De Los Muertos Celebration Unfolding</strong></a><br>
+@JasonHeatony7 · <a href="./prompts/mj-mesmerizing-da-de-los-muertos-celebration-unfolding.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 2:3</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-lone-radiant-figure-standing-atop-windswept-cliff.md"><img src="./assets/previews/mj-lone-radiant-figure-standing-atop-windswept-cliff.webp" alt="Lone Radiant Figure Standing Atop Windswept Cliff" width="100%"></a><br><a href="./prompts/mj-lone-radiant-figure-standing-atop-windswept-cliff.md"><strong>Lone Radiant Figure Standing Atop Windswept Cliff</strong></a><br>
+@JasonHeatony7 · <a href="./prompts/mj-lone-radiant-figure-standing-atop-windswept-cliff.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 2:3</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-colossal-cosmic-eye-floating-above-surreal-fantasy.md"><img src="./assets/previews/mj-colossal-cosmic-eye-floating-above-surreal-fantasy.webp" alt="Colossal Cosmic Eye Floating Above Surreal Fantasy" width="100%"></a><br><a href="./prompts/mj-colossal-cosmic-eye-floating-above-surreal-fantasy.md"><strong>Colossal Cosmic Eye Floating Above Surreal Fantasy</strong></a><br>
+@NeoSynthVision · <a href="./prompts/mj-colossal-cosmic-eye-floating-above-surreal-fantasy.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 9:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-realistic-skin-camera-lens-light-midjourney-8.md"><img src="./assets/previews/mj-realistic-skin-camera-lens-light-midjourney-8.webp" alt="Realistic Skin Camera Lens Light Midjourney 8" width="100%"></a><br><a href="./prompts/mj-realistic-skin-camera-lens-light-midjourney-8.md"><strong>Realistic Skin Camera Lens Light Midjourney 8</strong></a><br>
+@michaelrabone · <a href="./prompts/mj-realistic-skin-camera-lens-light-midjourney-8.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-israa-ali2077-thank-you-prompt-midjourney-v8.md"><img src="./assets/previews/mj-israa-ali2077-thank-you-prompt-midjourney-v8.webp" alt="Israa Ali2077 Thank You Prompt Midjourney V8" width="100%"></a><br><a href="./prompts/mj-israa-ali2077-thank-you-prompt-midjourney-v8.md"><strong>Israa Ali2077 Thank You Prompt Midjourney V8</strong></a><br>
+@JasonHeatony7 · <a href="./prompts/mj-israa-ali2077-thank-you-prompt-midjourney-v8.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 3:4</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-share-midjourney-v8-1-impossibly-intricate-spider.md"><img src="./assets/previews/mj-share-midjourney-v8-1-impossibly-intricate-spider.webp" alt="Share Midjourney V8 1 Impossibly Intricate Spider" width="100%"></a><br><a href="./prompts/mj-share-midjourney-v8-1-impossibly-intricate-spider.md"><strong>Share Midjourney V8 1 Impossibly Intricate Spider</strong></a><br>
+@JasonHeatony7 · <a href="./prompts/mj-share-midjourney-v8-1-impossibly-intricate-spider.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 2:3</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-allaaisling-i-modified-beanieblossom-s-waterfall-prompt.md"><img src="./assets/previews/mj-allaaisling-i-modified-beanieblossom-s-waterfall-prompt.webp" alt="Allaaisling I Modified Beanieblossom S Waterfall Prompt" width="100%"></a><br><a href="./prompts/mj-allaaisling-i-modified-beanieblossom-s-waterfall-prompt.md"><strong>Allaaisling I Modified Beanieblossom S Waterfall Prompt</strong></a><br>
+@deebeeeff · <a href="./prompts/mj-allaaisling-i-modified-beanieblossom-s-waterfall-prompt.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 3:4</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-secluded-waterfall-cascading-into-moss-covered-pool.md"><img src="./assets/previews/mj-secluded-waterfall-cascading-into-moss-covered-pool.webp" alt="Secluded Waterfall Cascading Into Moss Covered Pool" width="100%"></a><br><a href="./prompts/mj-secluded-waterfall-cascading-into-moss-covered-pool.md"><strong>Secluded Waterfall Cascading Into Moss Covered Pool</strong></a><br>
+@deebeeeff · <a href="./prompts/mj-secluded-waterfall-cascading-into-moss-covered-pool.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 3:4</sub>
+</td>
+</tr>
+</table>
 
 ## 产品与包装设计
 
-### 1. [湿润黑板岩上的磨砂玻璃精华液商业静物](./prompts/mj82-frosted-serum-slate.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Commercial luxury product photography of a frosted glass minimalist skincare serum bottle with a matte alabaster dropper cap resting on a wet dark ba…</summary>
-
-~~~~text
-Commercial luxury product photography of a frosted glass minimalist skincare serum bottle with a matte alabaster dropper cap resting on a wet dark basalt stone, caustic light refraction through glass, soft morning window light, ultra-clean cosmetics campaign --ar 1:1 --v 8.2 --style raw
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · skincare · studio · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-frosted-serum-slate.md)
-
----
-
-### 2. [拉丝钛金属头戴式耳机工业设计影棚渲染](./prompts/mj82-titanium-headphones.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Industrial design studio photograph of minimalist wireless over-ear headphones crafted from bead-blasted brushed titanium and charcoal lambskin leath…</summary>
-
-~~~~text
-Industrial design studio photograph of minimalist wireless over-ear headphones crafted from bead-blasted brushed titanium and charcoal lambskin leather, floating at a subtle three-quarter angle against a smooth cool-grey seamless cyclorama, precision softbox edge highlights --ar 4:3 --v 8.2 --style raw
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · industrial-design · hardware · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-titanium-headphones.md)
-
----
-
-### 3. [切面水晶杯光学焦散极简静物摄影](./prompts/mj82-crystal-whiskey-caustics.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Minimalist still-life studio photograph of a heavy hand-cut Japanese crystal tumbler resting on matte charcoal slate, a sharp beam of warm sunlight c…</summary>
-
-~~~~text
-Minimalist still-life studio photograph of a heavy hand-cut Japanese crystal tumbler resting on matte charcoal slate, a sharp beam of warm sunlight casting intricate champagne-gold optical caustics across the surface, razor-sharp glass edges, zero clutter --ar 4:5 --v 8.2 --style raw
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · glass · lighting · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-crystal-whiskey-caustics.md)
-
----
-
-### 4. [火山岩上的机能越野跑鞋户外广告静物](./prompts/mj82-trail-sneaker-campaign.md)
-
-<details>
-<summary><strong>查看提示词</strong> — High-impact outdoor commercial footwear photograph of a technical trail running shoe in bone-white ripstop mesh, matte black outsole, and signal-oran…</summary>
-
-~~~~text
-High-impact outdoor commercial footwear photograph of a technical trail running shoe in bone-white ripstop mesh, matte black outsole, and signal-orange lace accents perched on wet Icelandic volcanic basalt rock, mist in background, crisp low-angle sunlight --ar 16:9 --v 8.2 --style raw
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · footwear · ecommerce · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-trail-sneaker-campaign.md)
-
----
-
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-lovecraftian-moth-based-emperor-moth-giant-blue.md"><img src="./assets/previews/mj-lovecraftian-moth-based-emperor-moth-giant-blue.webp" alt="Lovecraftian Moth Based Emperor Moth Giant Blue" width="100%"></a><br><a href="./prompts/mj-lovecraftian-moth-based-emperor-moth-giant-blue.md"><strong>Lovecraftian Moth Based Emperor Moth Giant Blue</strong></a><br>
+@michaelrabone · <a href="./prompts/mj-lovecraftian-moth-based-emperor-moth-giant-blue.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-good-morning-my-friends-quiet-private-morning.md"><img src="./assets/previews/mj-good-morning-my-friends-quiet-private-morning.webp" alt="Good Morning My Friends Quiet Private Morning" width="100%"></a><br><a href="./prompts/mj-good-morning-my-friends-quiet-private-morning.md"><strong>Good Morning My Friends Quiet Private Morning</strong></a><br>
+@tisch_eins · <a href="./prompts/mj-good-morning-my-friends-quiet-private-morning.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 4:5</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-cozy-breakfast-nook-young-woman-curled-into.md"><img src="./assets/previews/mj-cozy-breakfast-nook-young-woman-curled-into.webp" alt="Cozy Breakfast Nook Young Woman Curled Into" width="100%"></a><br><a href="./prompts/mj-cozy-breakfast-nook-young-woman-curled-into.md"><strong>Cozy Breakfast Nook Young Woman Curled Into</strong></a><br>
+@tisch_eins · <a href="./prompts/mj-cozy-breakfast-nook-young-woman-curled-into.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 4:5</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-unique-outdoor-sofa-color-fabric-sits-amidst.md"><img src="./assets/previews/mj-unique-outdoor-sofa-color-fabric-sits-amidst.webp" alt="Unique Outdoor Sofa Color Fabric Sits Amidst" width="100%"></a><br><a href="./prompts/mj-unique-outdoor-sofa-color-fabric-sits-amidst.md"><strong>Unique Outdoor Sofa Color Fabric Sits Amidst</strong></a><br>
+@ruyterbarretto · <a href="./prompts/mj-unique-outdoor-sofa-color-fabric-sits-amidst.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 9:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-step1-midjourney-v8-1-prompt-additional-refs.md"><img src="./assets/previews/mj-step1-midjourney-v8-1-prompt-additional-refs.webp" alt="Step1 Midjourney V8 1 Prompt Additional Refs" width="100%"></a><br><a href="./prompts/mj-step1-midjourney-v8-1-prompt-additional-refs.md"><strong>Step1 Midjourney V8 1 Prompt Additional Refs</strong></a><br>
+@0xInk_ · <a href="./prompts/mj-step1-midjourney-v8-1-prompt-additional-refs.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 58:77</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-studio-product-reflection-midjourney-v7-v8-product.md"><img src="./assets/previews/mj-studio-product-reflection-midjourney-v7-v8-product.webp" alt="Studio Product Reflection Midjourney V7 V8 Product" width="100%"></a><br><a href="./prompts/mj-studio-product-reflection-midjourney-v7-v8-product.md"><strong>Studio Product Reflection Midjourney V7 V8 Product</strong></a><br>
+@AllaAisling · <a href="./prompts/mj-studio-product-reflection-midjourney-v7-v8-product.md">完整提示词</a><br><sub>Midjourney Baseline · 4:3</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-studio-product-elemental-lifestyle-midjourney-v7-v8.md"><img src="./assets/previews/mj-studio-product-elemental-lifestyle-midjourney-v7-v8.webp" alt="Studio Product Elemental Lifestyle Midjourney V7 V8" width="100%"></a><br><a href="./prompts/mj-studio-product-elemental-lifestyle-midjourney-v7-v8.md"><strong>Studio Product Elemental Lifestyle Midjourney V7 V8</strong></a><br>
+@AllaAisling · <a href="./prompts/mj-studio-product-elemental-lifestyle-midjourney-v7-v8.md">完整提示词</a><br><sub>Midjourney Baseline · 4:3</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-object-faberge-egg-material-jewels-precious-metals.md"><img src="./assets/previews/mj-object-faberge-egg-material-jewels-precious-metals.webp" alt="Object Faberge Egg Material Jewels Precious Metals" width="100%"></a><br><a href="./prompts/mj-object-faberge-egg-material-jewels-precious-metals.md"><strong>Object Faberge Egg Material Jewels Precious Metals</strong></a><br>
+@deebeeeff · <a href="./prompts/mj-object-faberge-egg-material-jewels-precious-metals.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 9:16</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-incarnadine-ar-4-5-v-8-1.md"><img src="./assets/previews/mj-incarnadine-ar-4-5-v-8-1.webp" alt="Incarnadine Ar 4 5 V 8 1" width="100%"></a><br><a href="./prompts/mj-incarnadine-ar-4-5-v-8-1.md"><strong>Incarnadine Ar 4 5 V 8 1</strong></a><br>
+@tisch_eins · <a href="./prompts/mj-incarnadine-ar-4-5-v-8-1.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 4:5</sub>
+</td>
+</tr>
+</table>
 
 ## 建筑与室内空间
 
-### 1. [暮色悬崖海景粗野主义混凝土别墅建筑摄影](./prompts/mj82-cliffside-brutalist-villa.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Architectural exterior photography of a cantilevered brutalist board-formed concrete villa embedded into a rugged coastal cliff above the Pacific Oce…</summary>
-
-~~~~text
-Architectural exterior photography of a cantilevered brutalist board-formed concrete villa embedded into a rugged coastal cliff above the Pacific Ocean, floor-to-ceiling frameless glass glowing with warm interior amber light at blue-hour dusk, tilt-shift perspective correction --ar 16:9 --v 8.2 --style raw
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · architecture · brutalism · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-cliffside-brutalist-villa.md)
-
----
-
-### 2. [日式北欧风微水泥橡木客厅室内摄影](./prompts/mj82-japandi-living-room.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Architectural Digest interior photography of a serene Japandi living room, low-profile smoked white oak sofa with oatmeal linen cushions, sculptural…</summary>
-
-~~~~text
-Architectural Digest interior photography of a serene Japandi living room, low-profile smoked white oak sofa with oatmeal linen cushions, sculptural indoor olive tree in a raw clay vessel, crisp afternoon window shadows across a warm microcement floor --ar 4:3 --v 8.2 --style raw
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · interior · japandi · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-japandi-living-room.md)
-
----
-
-### 3. [京都晨雾杉木森林茶室建筑摄影](./prompts/mj82-timber-pavilion-forest.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Contemporary Japanese cedar-and-glass tea pavilion nestled among mossy cypress trees in early morning mist, reflection pond along the veranda edge, w…</summary>
-
-~~~~text
-Contemporary Japanese cedar-and-glass tea pavilion nestled among mossy cypress trees in early morning mist, reflection pond along the veranda edge, warm shoji paper glow inside, calm architectural composition, shot on 24mm tilt-shift lens --ar 16:9 --v 8.2 --style raw
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · timber · landscape · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-timber-pavilion-forest.md)
-
----
-
-### 4. [极简混凝土美术馆中庭几何光影建筑摄影](./prompts/mj82-sun-shadow-concrete-atrium.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Minimalist architectural photography of an empty raw concrete museum atrium inspired by Tadao Ando, razor-sharp diagonal shafts of late-afternoon sun…</summary>
-
-~~~~text
-Minimalist architectural photography of an empty raw concrete museum atrium inspired by Tadao Ando, razor-sharp diagonal shafts of late-afternoon sunlight cutting across smooth architectural concrete walls and polished floor, quiet monumentality --ar 3:2 --v 8.2 --style raw
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · minimalism · shadows · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-sun-shadow-concrete-atrium.md)
-
----
-
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-2d-color-inked-maggie-hargrove-76-black.md"><img src="./assets/previews/mj-2d-color-inked-maggie-hargrove-76-black.webp" alt="2D Color Inked Maggie Hargrove 76 Black" width="100%"></a><br><a href="./prompts/mj-2d-color-inked-maggie-hargrove-76-black.md"><strong>2D Color Inked Maggie Hargrove 76 Black</strong></a><br>
+@ImperfectEngel · <a href="./prompts/mj-2d-color-inked-maggie-hargrove-76-black.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 4:5</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-cinematic-film-still-colossal-bioluminescent-titan-emerging.md"><img src="./assets/previews/mj-cinematic-film-still-colossal-bioluminescent-titan-emerging.webp" alt="Cinematic Film Still Colossal Bioluminescent Titan Emerging" width="100%"></a><br><a href="./prompts/mj-cinematic-film-still-colossal-bioluminescent-titan-emerging.md"><strong>Cinematic Film Still Colossal Bioluminescent Titan Emerging</strong></a><br>
+@NeuralAIInsight · <a href="./prompts/mj-cinematic-film-still-colossal-bioluminescent-titan-emerging.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-adorable-fluffy-cat-lounging-sunbeam-windowsill-saturday.md"><img src="./assets/previews/mj-adorable-fluffy-cat-lounging-sunbeam-windowsill-saturday.webp" alt="Adorable Fluffy Cat Lounging Sunbeam Windowsill Saturday" width="100%"></a><br><a href="./prompts/mj-adorable-fluffy-cat-lounging-sunbeam-windowsill-saturday.md"><strong>Adorable Fluffy Cat Lounging Sunbeam Windowsill Saturday</strong></a><br>
+@JasonHeatony7 · <a href="./prompts/mj-adorable-fluffy-cat-lounging-sunbeam-windowsill-saturday.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 4:5</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-ultra-realistic-portrait-beautiful-korean-woman-slumped.md"><img src="./assets/previews/mj-ultra-realistic-portrait-beautiful-korean-woman-slumped.webp" alt="Ultra Realistic Portrait Beautiful Korean Woman Slumped" width="100%"></a><br><a href="./prompts/mj-ultra-realistic-portrait-beautiful-korean-woman-slumped.md"><strong>Ultra Realistic Portrait Beautiful Korean Woman Slumped</strong></a><br>
+@ToroJushiAi · <a href="./prompts/mj-ultra-realistic-portrait-beautiful-korean-woman-slumped.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 2:3</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-fluffy-little-monster-hiding-under-childs-bed.md"><img src="./assets/previews/mj-fluffy-little-monster-hiding-under-childs-bed.webp" alt="Fluffy Little Monster Hiding Under Childs Bed" width="100%"></a><br><a href="./prompts/mj-fluffy-little-monster-hiding-under-childs-bed.md"><strong>Fluffy Little Monster Hiding Under Childs Bed</strong></a><br>
+@JasonHeatony7 · <a href="./prompts/mj-fluffy-little-monster-hiding-under-childs-bed.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 2:3</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-impossibly-massive-abandoned-cathedral-carved-directly-into.md"><img src="./assets/previews/mj-impossibly-massive-abandoned-cathedral-carved-directly-into.webp" alt="Impossibly Massive Abandoned Cathedral Carved Directly Into" width="100%"></a><br><a href="./prompts/mj-impossibly-massive-abandoned-cathedral-carved-directly-into.md"><strong>Impossibly Massive Abandoned Cathedral Carved Directly Into</strong></a><br>
+@JasonHeatony7 · <a href="./prompts/mj-impossibly-massive-abandoned-cathedral-carved-directly-into.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 2:3</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-striking-tattooed-woman-standing-beneath-glowing-neon.md"><img src="./assets/previews/mj-striking-tattooed-woman-standing-beneath-glowing-neon.webp" alt="Striking Tattooed Woman Standing Beneath Glowing Neon" width="100%"></a><br><a href="./prompts/mj-striking-tattooed-woman-standing-beneath-glowing-neon.md"><strong>Striking Tattooed Woman Standing Beneath Glowing Neon</strong></a><br>
+@JasonHeatony7 · <a href="./prompts/mj-striking-tattooed-woman-standing-beneath-glowing-neon.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 2:3</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-front-lightly-fogged-bathroom-mirror-young-woman.md"><img src="./assets/previews/mj-front-lightly-fogged-bathroom-mirror-young-woman.webp" alt="Front Lightly Fogged Bathroom Mirror Young Woman" width="100%"></a><br><a href="./prompts/mj-front-lightly-fogged-bathroom-mirror-young-woman.md"><strong>Front Lightly Fogged Bathroom Mirror Young Woman</strong></a><br>
+@tisch_eins · <a href="./prompts/mj-front-lightly-fogged-bathroom-mirror-young-woman.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 4:5</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-beautiful-young-adults-enjoying-breakfast-sunlit-balcony.md"><img src="./assets/previews/mj-beautiful-young-adults-enjoying-breakfast-sunlit-balcony.webp" alt="Beautiful Young Adults Enjoying Breakfast Sunlit Balcony" width="100%"></a><br><a href="./prompts/mj-beautiful-young-adults-enjoying-breakfast-sunlit-balcony.md"><strong>Beautiful Young Adults Enjoying Breakfast Sunlit Balcony</strong></a><br>
+@tisch_eins · <a href="./prompts/mj-beautiful-young-adults-enjoying-breakfast-sunlit-balcony.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 4:5</sub>
+</td>
+</tr>
+</table>
 
 ## 插画与概念原画
 
-### 1. [等距视角微缩深夜书店立体微景观](./prompts/mj82-isometric-bookshop-diorama.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Detailed isometric architectural cutaway diorama of a cozy two-story Parisian bookshop at night, glowing warm desk lamps, spiral wooden staircase, ti…</summary>
-
-~~~~text
-Detailed isometric architectural cutaway diorama of a cozy two-story Parisian bookshop at night, glowing warm desk lamps, spiral wooden staircase, tiny stacked hardcovers, cat curled on the windowsill, tactile matte clay and wood textures on dark backdrop --ar 1:1 --v 8.2
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · isometric · diorama · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-isometric-bookshop-diorama.md)
-
----
-
-### 2. [双色孔版印刷（Risograph）植物杂志插画](./prompts/mj82-risograph-botanical-editorial.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Editorial Risograph print illustration of figs, olive branches, and terracotta vessels on warm off-white cotton paper, strictly limited two-ink palet…</summary>
-
-~~~~text
-Editorial Risograph print illustration of figs, olive branches, and terracotta vessels on warm off-white cotton paper, strictly limited two-ink palette of fluorescent vermilion and deep cobalt blue, authentic slight plate misregistration and grainy soy-ink stippling --ar 4:5 --v 8.2
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · risograph · editorial · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-risograph-botanical-editorial.md)
-
----
-
-### 3. [太阳朋克生态运河城市概念原画](./prompts/mj82-solarpunk-canal-concept.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Widescreen cinematic environment concept art of a sunlit solarpunk canal city with terraced limestone arches, hanging botanical gardens, silent glass…</summary>
-
-~~~~text
-Widescreen cinematic environment concept art of a sunlit solarpunk canal city with terraced limestone arches, hanging botanical gardens, silent glass-hulled solar ferries gliding through turquoise water, painterly brushwork with crisp architectural scale --ar 21:9 --v 8.2
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · concept-art · worldbuilding · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-solarpunk-canal-concept.md)
-
----
-
-### 4. [多层暖色纸雕阿尔卑斯山谷列车插画](./prompts/mj82-paper-cut-alpine-train.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Multi-layered architectural paper-cut craft diorama of a scarlet mountain train crossing a stone viaduct over pine valleys, warm cream, terracotta, a…</summary>
-
-~~~~text
-Multi-layered architectural paper-cut craft diorama of a scarlet mountain train crossing a stone viaduct over pine valleys, warm cream, terracotta, and sage cardstock layers casting soft directional studio shadows, tactile fiber texture --ar 16:9 --v 8.2
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Baseline · --v 8.2 · papercraft · 3d-illustration · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-paper-cut-alpine-train.md)
-
----
-
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-midjourney-8-1-dark-fantasy-art-nouveau.md"><img src="./assets/previews/mj-midjourney-8-1-dark-fantasy-art-nouveau.webp" alt="Midjourney 8 1 Dark Fantasy Art Nouveau" width="100%"></a><br><a href="./prompts/mj-midjourney-8-1-dark-fantasy-art-nouveau.md"><strong>Midjourney 8 1 Dark Fantasy Art Nouveau</strong></a><br>
+@deebeeeff · <a href="./prompts/mj-midjourney-8-1-dark-fantasy-art-nouveau.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 3:4</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-i-m-continuing-my-daily-sharing-excellent.md"><img src="./assets/previews/mj-i-m-continuing-my-daily-sharing-excellent.webp" alt="I M Continuing My Daily Sharing Excellent" width="100%"></a><br><a href="./prompts/mj-i-m-continuing-my-daily-sharing-excellent.md"><strong>I M Continuing My Daily Sharing Excellent</strong></a><br>
+@TimeTravelWalls · <a href="./prompts/mj-i-m-continuing-my-daily-sharing-excellent.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-cinematic-realistic-serene-moonlight-dusk-eerie-clouds.md"><img src="./assets/previews/mj-cinematic-realistic-serene-moonlight-dusk-eerie-clouds.webp" alt="Cinematic Realistic Serene Moonlight Dusk Eerie Clouds" width="100%"></a><br><a href="./prompts/mj-cinematic-realistic-serene-moonlight-dusk-eerie-clouds.md"><strong>Cinematic Realistic Serene Moonlight Dusk Eerie Clouds</strong></a><br>
+@deebeeeff · <a href="./prompts/mj-cinematic-realistic-serene-moonlight-dusk-eerie-clouds.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 4:3</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-create-highly-detailed-3d-gaming-character-out.md"><img src="./assets/previews/mj-create-highly-detailed-3d-gaming-character-out.webp" alt="Create Highly Detailed 3D Gaming Character Out" width="100%"></a><br><a href="./prompts/mj-create-highly-detailed-3d-gaming-character-out.md"><strong>Create Highly Detailed 3D Gaming Character Out</strong></a><br>
+@mdmadeit · <a href="./prompts/mj-create-highly-detailed-3d-gaming-character-out.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-cottagecore-california-plein-air-peaceful-watercolor-narrow.md"><img src="./assets/previews/mj-cottagecore-california-plein-air-peaceful-watercolor-narrow.webp" alt="Cottagecore California Plein Air Peaceful Watercolor Narrow" width="100%"></a><br><a href="./prompts/mj-cottagecore-california-plein-air-peaceful-watercolor-narrow.md"><strong>Cottagecore California Plein Air Peaceful Watercolor Narrow</strong></a><br>
+@deebeeeff · <a href="./prompts/mj-cottagecore-california-plein-air-peaceful-watercolor-narrow.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 3:2</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-black-amp-white-gore-punk-black-white.md"><img src="./assets/previews/mj-black-amp-white-gore-punk-black-white.webp" alt="Black Amp White Gore Punk Black White" width="100%"></a><br><a href="./prompts/mj-black-amp-white-gore-punk-black-white.md"><strong>Black Amp White Gore Punk Black White</strong></a><br>
+@texasdutch1 · <a href="./prompts/mj-black-amp-white-gore-punk-black-white.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 4:5</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-juemare-gosh-i-remember-this-here-is.md"><img src="./assets/previews/mj-juemare-gosh-i-remember-this-here-is.webp" alt="Juemare Gosh I Remember This Here Is" width="100%"></a><br><a href="./prompts/mj-juemare-gosh-i-remember-this-here-is.md"><strong>Juemare Gosh I Remember This Here Is</strong></a><br>
+@deebeeeff · <a href="./prompts/mj-juemare-gosh-i-remember-this-here-is.md">完整提示词</a><br><sub>Midjourney Baseline · 3:4</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-midjourney-dark-fantasy-art-nouveau-fantastic-realism.md"><img src="./assets/previews/mj-midjourney-dark-fantasy-art-nouveau-fantastic-realism.webp" alt="Midjourney Dark Fantasy Art Nouveau Fantastic Realism" width="100%"></a><br><a href="./prompts/mj-midjourney-dark-fantasy-art-nouveau-fantastic-realism.md"><strong>Midjourney Dark Fantasy Art Nouveau Fantastic Realism</strong></a><br>
+@deebeeeff · <a href="./prompts/mj-midjourney-dark-fantasy-art-nouveau-fantastic-realism.md">完整提示词</a><br><sub>Midjourney Baseline · 3:4</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-serene-mountain-lake-oil-painting-golden-hour.md"><img src="./assets/previews/mj-serene-mountain-lake-oil-painting-golden-hour.webp" alt="Serene Mountain Lake Oil Painting Golden Hour" width="100%"></a><br><a href="./prompts/mj-serene-mountain-lake-oil-painting-golden-hour.md"><strong>Serene Mountain Lake Oil Painting Golden Hour</strong></a><br>
+@MarcusDJohnson7 · <a href="./prompts/mj-serene-mountain-lake-oil-painting-golden-hour.md">完整提示词</a><br><sub>Midjourney Baseline · 16:9</sub>
+</td>
+</tr>
+</table>
 
 ## 社区与参数配方（--sref / --hd）
 
-### 1. [柔光 CCD 宋制古风人像](./prompts/mj-song-dynasty-ccd.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Private boudoir in the inner chambers; soft-light CCD, blown highlights, heavy blur; full-body shot, Song-dynasty ancient style; vermilion lips and p…</summary>
-
-~~~~text
-Private boudoir in the inner chambers; soft-light CCD, blown highlights, heavy blur; full-body shot, Song-dynasty ancient style; vermilion lips and pearly teeth, swaying and graceful; beauty lives in the bone, not the skin. --ar 9:16
-~~~~
-
-</details>
-
-**模型基线:** Community X Source · portrait · ccd · x-source · **来源:** [@BubbleBrain](https://x.com/BubbleBrain/status/2102248515355505134) · [详情页](./prompts/mj-song-dynasty-ccd.md)
-
----
-
-### 2. [使用 --sref 与 --sw 锁死系列品牌视觉风格模板](./prompts/mj82-sref-brand-consistency.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Minimalist ceramic matcha bowl and bamboo whisk on warm travertine stone, morning studio beam, matching series lighting and palette --ar 4:5 --sref &lt;…</summary>
-
-~~~~text
-Minimalist ceramic matcha bowl and bamboo whisk on warm travertine stone, morning studio beam, matching series lighting and palette --ar 4:5 --sref <YOUR_MOODBOARD_IMAGE_URL> --sw 800 --v 8.2 --style raw
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Parameter Recipe · --sref · --sw 800 · --v 8.2 · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-sref-brand-consistency.md)
-
----
-
-### 3. [原生 2K HD 高地风暴云光风景大片](./prompts/mj82-hd-native-2k-landscape.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Large-format landscape photograph of the Isle of Skye basalt ridges under breaking storm clouds, dramatic silver sunbeams sweeping across wet heather…</summary>
-
-~~~~text
-Large-format landscape photograph of the Isle of Skye basalt ridges under breaking storm clouds, dramatic silver sunbeams sweeping across wet heather valleys, Hasselblad X2D 100C sharpness, deep atmospheric depth --ar 16:9 --v 8.2 --hd --style raw
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Parameter Recipe · --hd · --v 8.2 · landscape · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-hd-native-2k-landscape.md)
-
----
-
-### 4. [三视图风格化角色设定图模板](./prompts/mj82-character-turnaround-sheet.md)
-
-<details>
-<summary><strong>查看提示词</strong> — Clean character concept turnaround sheet showing front, side, and back orthographic views of a young alpine courier wearing a waxed canvas parka, bra…</summary>
-
-~~~~text
-Clean character concept turnaround sheet showing front, side, and back orthographic views of a young alpine courier wearing a waxed canvas parka, brass compass satchel, and leather boots, neutral studio grey background, consistent proportions and costume details --ar 16:9 --v 8.2
-~~~~
-
-</details>
-
-**模型基线:** Midjourney V8.2 Parameter Recipe · character-sheet · --v 8.2 · game-art · **来源:** BeatAPI V8.2 Blueprint · [详情页](./prompts/mj82-character-turnaround-sheet.md)
-
----
-
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-character-illustration-ar-16-9-v-8.md"><img src="./assets/previews/mj-character-illustration-ar-16-9-v-8.webp" alt="Character Illustration Ar 16 9 V 8" width="100%"></a><br><a href="./prompts/mj-character-illustration-ar-16-9-v-8.md"><strong>Character Illustration Ar 16 9 V 8</strong></a><br>
+@airina_xyz · <a href="./prompts/mj-character-illustration-ar-16-9-v-8.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9 · --sref</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-exploring-style-sref-229435892-midjourney-8-1.md"><img src="./assets/previews/mj-exploring-style-sref-229435892-midjourney-8-1.webp" alt="Exploring Style Sref 229435892 Midjourney 8 1" width="100%"></a><br><a href="./prompts/mj-exploring-style-sref-229435892-midjourney-8-1.md"><strong>Exploring Style Sref 229435892 Midjourney 8 1</strong></a><br>
+@michaelrabone · <a href="./prompts/mj-exploring-style-sref-229435892-midjourney-8-1.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9 · --sref</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-tulip-glossy-brush-strokes-low-angle-shot.md"><img src="./assets/previews/mj-tulip-glossy-brush-strokes-low-angle-shot.webp" alt="Tulip Glossy Brush Strokes Low Angle Shot" width="100%"></a><br><a href="./prompts/mj-tulip-glossy-brush-strokes-low-angle-shot.md"><strong>Tulip Glossy Brush Strokes Low Angle Shot</strong></a><br>
+@PromptlyAI_YT · <a href="./prompts/mj-tulip-glossy-brush-strokes-low-angle-shot.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 4:5 · --sref</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-2-midjourney-styles-glass-amp-paper-glass.md"><img src="./assets/previews/mj-2-midjourney-styles-glass-amp-paper-glass.webp" alt="2 Midjourney Styles Glass Amp Paper Glass" width="100%"></a><br><a href="./prompts/mj-2-midjourney-styles-glass-amp-paper-glass.md"><strong>2 Midjourney Styles Glass Amp Paper Glass</strong></a><br>
+@michaelrabone · <a href="./prompts/mj-2-midjourney-styles-glass-amp-paper-glass.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 1:1 · --sref</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-d-designer-thank-you-it-has-70s.md"><img src="./assets/previews/mj-d-designer-thank-you-it-has-70s.webp" alt="D Designer Thank You It Has 70S" width="100%"></a><br><a href="./prompts/mj-d-designer-thank-you-it-has-70s.md"><strong>D Designer Thank You It Has 70S</strong></a><br>
+@michaelrabone · <a href="./prompts/mj-d-designer-thank-you-it-has-70s.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9 · --sref</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-share-ottoman-empire-c-30-ar-2.md"><img src="./assets/previews/mj-share-ottoman-empire-c-30-ar-2.webp" alt="Share Ottoman Empire C 30 Ar 2" width="100%"></a><br><a href="./prompts/mj-share-ottoman-empire-c-30-ar-2.md"><strong>Share Ottoman Empire C 30 Ar 2</strong></a><br>
+@gizakdag · <a href="./prompts/mj-share-ottoman-empire-c-30-ar-2.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 2:3 · --sref</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-imagine-character-design-sheet-highly-detailed-pixar.md"><img src="./assets/previews/mj-imagine-character-design-sheet-highly-detailed-pixar.webp" alt="Imagine Character Design Sheet Highly Detailed Pixar" width="100%"></a><br><a href="./prompts/mj-imagine-character-design-sheet-highly-detailed-pixar.md"><strong>Imagine Character Design Sheet Highly Detailed Pixar</strong></a><br>
+@airina_xyz · <a href="./prompts/mj-imagine-character-design-sheet-highly-detailed-pixar.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9 · --sref</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-gundam-movie-poster-ar-16-9-raw.md"><img src="./assets/previews/mj-gundam-movie-poster-ar-16-9-raw.webp" alt="Gundam Movie Poster Ar 16 9 Raw" width="100%"></a><br><a href="./prompts/mj-gundam-movie-poster-ar-16-9-raw.md"><strong>Gundam Movie Poster Ar 16 9 Raw</strong></a><br>
+@michaelrabone · <a href="./prompts/mj-gundam-movie-poster-ar-16-9-raw.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9 · --sref</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-lloydcreates-fashion-editorial-supermodel-absurdres-light-sha.md"><img src="./assets/previews/mj-lloydcreates-fashion-editorial-supermodel-absurdres-light-sha.webp" alt="Lloydcreates Fashion Editorial Supermodel Absurdres Light Shadow" width="100%"></a><br><a href="./prompts/mj-lloydcreates-fashion-editorial-supermodel-absurdres-light-sha.md"><strong>Lloydcreates Fashion Editorial Supermodel Absurdres Light Shadow</strong></a><br>
+@neuroautomata · <a href="./prompts/mj-lloydcreates-fashion-editorial-supermodel-absurdres-light-sha.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9 · --sref</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="./prompts/mj-jov-boris-i-almost-shut-down-my.md"><img src="./assets/previews/mj-jov-boris-i-almost-shut-down-my.webp" alt="Jov Boris I Almost Shut Down My" width="100%"></a><br><a href="./prompts/mj-jov-boris-i-almost-shut-down-my.md"><strong>Jov Boris I Almost Shut Down My</strong></a><br>
+@michaelrabone · <a href="./prompts/mj-jov-boris-i-almost-shut-down-my.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 4:3 · --sref</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-exploring-style-sref-154272847-midjourney-8-1.md"><img src="./assets/previews/mj-exploring-style-sref-154272847-midjourney-8-1.webp" alt="Exploring Style Sref 154272847 Midjourney 8 1" width="100%"></a><br><a href="./prompts/mj-exploring-style-sref-154272847-midjourney-8-1.md"><strong>Exploring Style Sref 154272847 Midjourney 8 1</strong></a><br>
+@michaelrabone · <a href="./prompts/mj-exploring-style-sref-154272847-midjourney-8-1.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 16:9 · --sref</sub>
+</td>
+<td width="33%" valign="top">
+<a href="./prompts/mj-thank-u-g-kim-artisin-ai-qt.md"><img src="./assets/previews/mj-thank-u-g-kim-artisin-ai-qt.webp" alt="Thank U G Kim Artisin Ai Qt" width="100%"></a><br><a href="./prompts/mj-thank-u-g-kim-artisin-ai-qt.md"><strong>Thank U G Kim Artisin Ai Qt</strong></a><br>
+@jothekkatelier · <a href="./prompts/mj-thank-u-g-kim-artisin-ai-qt.md">完整提示词</a><br><sub>Midjourney V8.x Baseline · 3:4 · --sref</sub>
+</td>
+</tr>
+</table>
 
 ## 需要官方可编程 API 批量出图？（Midjourney 暂无官方公开 API）
 
@@ -428,14 +361,14 @@ Midjourney 目前仍以网页/社区交互为主、没有官方开发者 API，�
 
 ## BeatAPI 预占位与常青开源矩阵
 
-- [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — Seedance 2.5 baseline → 3.0 video prompt tracker
-- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — Claude Opus 5.5 / Fable 5.2 creative coding baseline → 5.6
-- [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — Nano Banana 2.1 / Pro baseline → Nano Banana 3 / Pro 2 (`paper-volcano`)
-- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — Midjourney V8.2 prompt blueprints → V9 release tracker
-- [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — Gemini 4 Neon / Argon creative coding baseline → Krypton
-- [Awesome 3D Prompts (Evergreen)](https://github.com/BeatAPI/awesome-3d-prompts) — 300+ source-backed 3D prompts for Blender, Three.js & WebGL
+- [Awesome Seedance 3.0 Prompts](https://github.com/BeatAPI/awesome-seedance-3-prompts) — 60 self-hosted Seedance 2.5 baseline → 3.0 video prompts
+- [Awesome Opus 5.6 Videos](https://github.com/BeatAPI/awesome-opus-5-6-videos) — 60 self-hosted Claude Opus 5.5 / Fable 5.2 creative coding videos → 5.6
+- [Awesome Nano Banana 3 Prompts](https://github.com/BeatAPI/awesome-nano-banana-3-prompts) — 60 self-hosted Nano Banana 2.1 / Pro baseline → Nano Banana 3 / Pro 2 (`paper-volcano`)
+- [Awesome Midjourney V9 Prompts](https://github.com/BeatAPI/awesome-midjourney-v9-prompts) — 60 self-hosted Midjourney V8.x visual prompts → V9 release tracker
+- [Awesome Gemini 4 Krypton Videos](https://github.com/BeatAPI/awesome-gemini-4-krypton-videos) — 54+ self-hosted Gemini 4 Neon / Argon creative coding demos → Krypton
+- [Awesome 3D Prompts (Evergreen)](https://github.com/BeatAPI/awesome-3d-prompts) — 300+ self-hosted 3D prompts for Blender, Three.js & WebGL
 - [Awesome MiniMax H3 Prompts](https://github.com/BeatAPI/awesome-minimax-h3-prompts) — 550+ MiniMax H3 video generation prompts
 
 ## 版权与署名说明
 
-由 BeatAPI 整理维护。模板类 Prompt 采用 MIT 协议，社区来源条目保留原作者署名与版权。本仓库与 Midjourney, Inc. 无官方隶属关系，详见 [LICENSE.md](./LICENSE.md)。
+全部 60 张预览图均自托管在本仓库内并保留原作者署名，无外部图床链接。与 Midjourney, Inc. 无隶属关系，详见 [LICENSE.md](./LICENSE.md)。

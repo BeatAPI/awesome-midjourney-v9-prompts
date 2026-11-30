@@ -38,7 +38,7 @@
     "title": "Awesome Midjourney V9 Prompts",
     "tagline": "Curated **Midjourney V9** prompt tracker and **V8.2** baseline blueprints — editorial photography, typography posters, product renders, architecture, and `--sref` / `--ar` recipes by [BeatAPI](https://beatapi.io).",
     "statusBadge": "Pre-Release Tracker · Official Office Hours Target: Mid-December 2026 · V8.2 Baselines Ready",
-    "statusNote": "During Midjourney's **Nov 4 & Nov 11, 2026 Office Hours**, leadership confirmed V9 is in deep internal testing with a target launch within ~30 days (mid-December 2026), bringing a new full-resolution base model, dedicated upscaler, and Thinking Mode (with potential ~2× per-image compute cost). All 24 prompts below are **V8.2 baselines & parameter blueprints** ready to benchmark on V9 Day 1.",
+    "statusNote": "During Midjourney's **Nov 4 & Nov 11, 2026 Office Hours**, leadership confirmed V9 is in deep internal testing with a target launch within ~30 days (mid-December 2026), bringing a new full-resolution base model, dedicated upscaler, and Thinking Mode (with potential ~2× per-image compute cost). All 60 visual examples below are **BeatAPI self-hosted Midjourney V8.x baselines** ready to benchmark on V9 Day 1.",
     "ctaLinks": [
       {
         "label": "Need an Image API? Explore BeatAPI Models",
@@ -96,13 +96,13 @@
       "Keep `--style raw` when you want neutral photographic realism without heavy stylization.",
       "For automated batch image generation via API (since Midjourney has no official API), run the same prompt text (without `--v` flags) on [BeatAPI](https://beatapi.io/model?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)."
     ],
-    "credits": "Curated by BeatAPI. Blueprint prompts are MIT-licensed; community-sourced entries link directly to their creators and retain original rights. Not affiliated with Midjourney, Inc. See [LICENSE.md](./LICENSE.md)."
+    "credits": "All 60 preview images are self-hosted inside this repository with creator handle attribution. Not affiliated with Midjourney, Inc. See [LICENSE.md](./LICENSE.md)."
   },
   "zh": {
     "title": "Awesome Midjourney V9 Prompts（中文版）",
     "tagline": "由 [BeatAPI](https://beatapi.io) 维护的 **Midjourney V9** 发布追踪与 **V8.2** 商业级提示词基线库——覆盖时尚摄影、文字海报、产品包装、建筑室内与 `--sref` / `--ar` 参数配方。",
     "statusBadge": "预发布追踪中 · 官方 Office Hours 目标 12 月中旬发布 · V8.2 基线已就绪",
-    "statusNote": "在 2026 年 11 月 4 日与 11 日 Midjourney 官方 **Office Hours** 中，团队确认 V9 正在深度内测，目标约 30 天内（12 月中旬前后）整版发布，带来全新底模、独立放大器与 **Thinking Mode**（同时预警单图算力成本可能翻倍）。下方 24 条均为 **V8.2 基线与参数配方**，V9 上线当天即可直接改 `--v 9` 实测对照。",
+    "statusNote": "在 2026 年 11 月 4 日与 11 日 Midjourney 官方 **Office Hours** 中，团队确认 V9 正在深度内测，目标约 30 天内（12 月中旬前后）整版发布。下方 60 条实拍图例与完整 Prompt（含 `--sref` / `--ar` 参数）全部自托管于本仓库，无任何第三方外链，V9 上线当天即可改 `--v 9` 直接对比。",
     "ctaLinks": [
       {
         "label": "需要可编程生图 API？看 BeatAPI 模型库",
@@ -160,6 +160,6 @@
       "商业摄影与建筑静物建议保留 `--style raw`，减少过度艺术滤镜。",
       "若需代码/API 自动化批量生成，去掉 `--v` 参数后可直接传入 [BeatAPI 生图 API](https://beatapi.io/zh/model?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) 对比效果与成本。"
     ],
-    "credits": "由 BeatAPI 整理维护。模板类 Prompt 采用 MIT 协议，社区来源条目保留原作者署名与版权。本仓库与 Midjourney, Inc. 无官方隶属关系，详见 [LICENSE.md](./LICENSE.md)。"
+    "credits": "全部 60 张预览图均自托管在本仓库内并保留原作者署名，无外部图床链接。与 Midjourney, Inc. 无隶属关系，详见 [LICENSE.md](./LICENSE.md)。"
   }
 }
