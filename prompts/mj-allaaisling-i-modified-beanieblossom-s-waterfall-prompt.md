@@ -1,6 +1,6 @@
 # Allaaisling I Modified Beanieblossom S Waterfall Prompt
 
-<img src="../assets/previews/mj-allaaisling-i-modified-beanieblossom-s-waterfall-prompt.webp" alt="Allaaisling I Modified Beanieblossom S Waterfall Prompt" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-allaaisling-i-modified-beanieblossom-s-waterfall-prompt.webp" alt="Allaaisling I Modified Beanieblossom S Waterfall Prompt" width="720" />
 
 ## Metadata
 

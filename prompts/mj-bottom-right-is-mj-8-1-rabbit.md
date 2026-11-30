@@ -1,6 +1,6 @@
 # Bottom Right Is Mj 8 1 Rabbit
 
-<img src="../assets/previews/mj-bottom-right-is-mj-8-1-rabbit.webp" alt="Bottom Right Is Mj 8 1 Rabbit" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-bottom-right-is-mj-8-1-rabbit.webp" alt="Bottom Right Is Mj 8 1 Rabbit" width="720" />
 
 ## Metadata
 

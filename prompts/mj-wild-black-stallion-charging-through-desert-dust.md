@@ -1,6 +1,6 @@
 # Wild Black Stallion Charging Through Desert Dust
 
-<img src="../assets/previews/mj-wild-black-stallion-charging-through-desert-dust.webp" alt="Wild Black Stallion Charging Through Desert Dust" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-wild-black-stallion-charging-through-desert-dust.webp" alt="Wild Black Stallion Charging Through Desert Dust" width="720" />
 
 ## Metadata
 

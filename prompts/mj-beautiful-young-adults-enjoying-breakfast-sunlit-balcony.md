@@ -1,6 +1,6 @@
 # Beautiful Young Adults Enjoying Breakfast Sunlit Balcony
 
-<img src="../assets/previews/mj-beautiful-young-adults-enjoying-breakfast-sunlit-balcony.webp" alt="Beautiful Young Adults Enjoying Breakfast Sunlit Balcony" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-beautiful-young-adults-enjoying-breakfast-sunlit-balcony.webp" alt="Beautiful Young Adults Enjoying Breakfast Sunlit Balcony" width="720" />
 
 ## Metadata
 

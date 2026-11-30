@@ -1,6 +1,6 @@
 # Fluffy Little Monster Hiding Under Childs Bed
 
-<img src="../assets/previews/mj-fluffy-little-monster-hiding-under-childs-bed.webp" alt="Fluffy Little Monster Hiding Under Childs Bed" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-fluffy-little-monster-hiding-under-childs-bed.webp" alt="Fluffy Little Monster Hiding Under Childs Bed" width="720" />
 
 ## Metadata
 

@@ -1,6 +1,6 @@
 # Good Morning My Friends Quiet Private Morning
 
-<img src="../assets/previews/mj-good-morning-my-friends-quiet-private-morning.webp" alt="Good Morning My Friends Quiet Private Morning" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-good-morning-my-friends-quiet-private-morning.webp" alt="Good Morning My Friends Quiet Private Morning" width="720" />
 
 ## Metadata
 

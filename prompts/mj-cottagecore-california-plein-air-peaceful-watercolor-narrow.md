@@ -1,6 +1,6 @@
 # Cottagecore California Plein Air Peaceful Watercolor Narrow
 
-<img src="../assets/previews/mj-cottagecore-california-plein-air-peaceful-watercolor-narrow.webp" alt="Cottagecore California Plein Air Peaceful Watercolor Narrow" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-cottagecore-california-plein-air-peaceful-watercolor-narrow.webp" alt="Cottagecore California Plein Air Peaceful Watercolor Narrow" width="720" />
 
 ## Metadata
 

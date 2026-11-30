@@ -1,6 +1,6 @@
 # Midjourney Dua Lipa Expired Kodak 35Mm Black
 
-<img src="../assets/previews/mj-midjourney-dua-lipa-expired-kodak-35mm-black.webp" alt="Midjourney Dua Lipa Expired Kodak 35Mm Black" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-midjourney-dua-lipa-expired-kodak-35mm-black.webp" alt="Midjourney Dua Lipa Expired Kodak 35Mm Black" width="720" />
 
 ## Metadata
 

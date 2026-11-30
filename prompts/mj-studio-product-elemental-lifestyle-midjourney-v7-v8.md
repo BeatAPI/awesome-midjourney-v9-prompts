@@ -1,6 +1,6 @@
 # Studio Product Elemental Lifestyle Midjourney V7 V8
 
-<img src="../assets/previews/mj-studio-product-elemental-lifestyle-midjourney-v7-v8.webp" alt="Studio Product Elemental Lifestyle Midjourney V7 V8" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-studio-product-elemental-lifestyle-midjourney-v7-v8.webp" alt="Studio Product Elemental Lifestyle Midjourney V7 V8" width="720" />
 
 ## Metadata
 

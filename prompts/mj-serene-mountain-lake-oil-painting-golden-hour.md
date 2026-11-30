@@ -1,6 +1,6 @@
 # Serene Mountain Lake Oil Painting Golden Hour
 
-<img src="../assets/previews/mj-serene-mountain-lake-oil-painting-golden-hour.webp" alt="Serene Mountain Lake Oil Painting Golden Hour" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-serene-mountain-lake-oil-painting-golden-hour.webp" alt="Serene Mountain Lake Oil Painting Golden Hour" width="720" />
 
 ## Metadata
 

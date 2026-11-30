@@ -1,6 +1,6 @@
 # Adorable Fluffy Cat Lounging Sunbeam Windowsill Saturday
 
-<img src="../assets/previews/mj-adorable-fluffy-cat-lounging-sunbeam-windowsill-saturday.webp" alt="Adorable Fluffy Cat Lounging Sunbeam Windowsill Saturday" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-adorable-fluffy-cat-lounging-sunbeam-windowsill-saturday.webp" alt="Adorable Fluffy Cat Lounging Sunbeam Windowsill Saturday" width="720" />
 
 ## Metadata
 

@@ -1,6 +1,6 @@
 # Character Illustration Ar 16 9 V 8
 
-<img src="../assets/previews/mj-character-illustration-ar-16-9-v-8.webp" alt="Character Illustration Ar 16 9 V 8" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-character-illustration-ar-16-9-v-8.webp" alt="Character Illustration Ar 16 9 V 8" width="720" />
 
 ## Metadata
 

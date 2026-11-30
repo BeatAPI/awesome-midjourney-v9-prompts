@@ -1,6 +1,6 @@
 # 2D Color Inked Walter Walt Hargrove 78
 
-<img src="../assets/previews/mj-2d-color-inked-walter-walt-hargrove-78.webp" alt="2D Color Inked Walter Walt Hargrove 78" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-2d-color-inked-walter-walt-hargrove-78.webp" alt="2D Color Inked Walter Walt Hargrove 78" width="720" />
 
 ## Metadata
 

@@ -1,6 +1,6 @@
 # Jov Boris I Almost Shut Down My
 
-<img src="../assets/previews/mj-jov-boris-i-almost-shut-down-my.webp" alt="Jov Boris I Almost Shut Down My" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-jov-boris-i-almost-shut-down-my.webp" alt="Jov Boris I Almost Shut Down My" width="720" />
 
 ## Metadata
 

@@ -1,6 +1,6 @@
 # Version 2 Lovecraftian Moth Based Emperor Moth
 
-<img src="../assets/previews/mj-version-2-lovecraftian-moth-based-emperor-moth.webp" alt="Version 2 Lovecraftian Moth Based Emperor Moth" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-version-2-lovecraftian-moth-based-emperor-moth.webp" alt="Version 2 Lovecraftian Moth Based Emperor Moth" width="720" />
 
 ## Metadata
 

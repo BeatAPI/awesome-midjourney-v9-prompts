@@ -1,6 +1,6 @@
 # Thank U G Kim Artisin Ai Qt
 
-<img src="../assets/previews/mj-thank-u-g-kim-artisin-ai-qt.webp" alt="Thank U G Kim Artisin Ai Qt" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-thank-u-g-kim-artisin-ai-qt.webp" alt="Thank U G Kim Artisin Ai Qt" width="720" />
 
 ## Metadata
 

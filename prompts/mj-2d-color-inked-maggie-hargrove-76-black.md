@@ -1,6 +1,6 @@
 # 2D Color Inked Maggie Hargrove 76 Black
 
-<img src="../assets/previews/mj-2d-color-inked-maggie-hargrove-76-black.webp" alt="2D Color Inked Maggie Hargrove 76 Black" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-2d-color-inked-maggie-hargrove-76-black.webp" alt="2D Color Inked Maggie Hargrove 76 Black" width="720" />
 
 ## Metadata
 

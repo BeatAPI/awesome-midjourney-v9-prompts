@@ -1,6 +1,6 @@
 # Secluded Waterfall Cascading Into Moss Covered Pool
 
-<img src="../assets/previews/mj-secluded-waterfall-cascading-into-moss-covered-pool.webp" alt="Secluded Waterfall Cascading Into Moss Covered Pool" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-secluded-waterfall-cascading-into-moss-covered-pool.webp" alt="Secluded Waterfall Cascading Into Moss Covered Pool" width="720" />
 
 ## Metadata
 

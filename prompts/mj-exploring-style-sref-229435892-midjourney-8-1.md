@@ -1,6 +1,6 @@
 # Exploring Style Sref 229435892 Midjourney 8 1
 
-<img src="../assets/previews/mj-exploring-style-sref-229435892-midjourney-8-1.webp" alt="Exploring Style Sref 229435892 Midjourney 8 1" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-exploring-style-sref-229435892-midjourney-8-1.webp" alt="Exploring Style Sref 229435892 Midjourney 8 1" width="720" />
 
 ## Metadata
 

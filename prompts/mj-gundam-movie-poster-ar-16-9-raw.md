@@ -1,6 +1,6 @@
 # Gundam Movie Poster Ar 16 9 Raw
 
-<img src="../assets/previews/mj-gundam-movie-poster-ar-16-9-raw.webp" alt="Gundam Movie Poster Ar 16 9 Raw" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-gundam-movie-poster-ar-16-9-raw.webp" alt="Gundam Movie Poster Ar 16 9 Raw" width="720" />
 
 ## Metadata
 

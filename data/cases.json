@@ -13,7 +13,8 @@
     ],
     "author": "@airina_xyz",
     "localPreview": "./assets/previews/mj-character-illustration-ar-16-9-v-8.webp",
-    "prompt": "character illustration --ar 16:9 --v 8.1 --sref 1454399580 2110644361 355261447\n\nThin limbs, oversized heads, playful proportions, and warm limited palettes that make every character instantly memorable.\n\nThe style feels whimsical without becoming overly childish — almost like classic French illustration mixed with modern indie animation.\n\nGreat for children’s publishing, whimsical branding, family animation, educational media, stylized fashion characters, comics, and cozy narrative worlds."
+    "prompt": "character illustration --ar 16:9 --v 8.1 --sref 1454399580 2110644361 355261447\n\nThin limbs, oversized heads, playful proportions, and warm limited palettes that make every character instantly memorable.\n\nThe style feels whimsical without becoming overly childish — almost like classic French illustration mixed with modern indie animation.\n\nGreat for children’s publishing, whimsical branding, family animation, educational media, stylized fashion characters, comics, and cozy narrative worlds.",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-character-illustration-ar-16-9-v-8.webp"
   },
   {
     "id": "mj-exploring-style-sref-229435892-midjourney-8-1",
@@ -29,7 +30,8 @@
     ],
     "author": "@michaelrabone",
     "localPreview": "./assets/previews/mj-exploring-style-sref-229435892-midjourney-8-1.webp",
-    "prompt": "Japanese Optimus Prime Movie Poster --ar 16:9 --raw --sref 229435892 --sw 100 --stylize 300 --hd --v 8.1"
+    "prompt": "Japanese Optimus Prime Movie Poster --ar 16:9 --raw --sref 229435892 --sw 100 --stylize 300 --hd --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-exploring-style-sref-229435892-midjourney-8-1.webp"
   },
   {
     "id": "mj-tulip-glossy-brush-strokes-low-angle-shot",
@@ -45,7 +47,8 @@
     ],
     "author": "@PromptlyAI_YT",
     "localPreview": "./assets/previews/mj-tulip-glossy-brush-strokes-low-angle-shot.webp",
-    "prompt": "Tulip, glossy brush strokes, low angle shot, --ar 4:5 --exp 10 --sref 2847416475 --sw 35 --hd --v 8.1"
+    "prompt": "Tulip, glossy brush strokes, low angle shot, --ar 4:5 --exp 10 --sref 2847416475 --sw 35 --hd --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-tulip-glossy-brush-strokes-low-angle-shot.webp"
   },
   {
     "id": "mj-2-midjourney-styles-glass-amp-paper-glass",
@@ -61,7 +64,8 @@
     ],
     "author": "@michaelrabone",
     "localPreview": "./assets/previews/mj-2-midjourney-styles-glass-amp-paper-glass.webp",
-    "prompt": "2 Midjourney Styles - Glass &amp; Paper\n\nGlass Style:\nPac-Man Ghost --sref 4095131043\n--ar 1:1 --sw 100 --stylize 300 --v 8.1\n\nPaper Style:\nPac-Man Ghost --sref 2499912115\n--ar 1:1 --sw 100 --stylize 300 --v 8.1"
+    "prompt": "2 Midjourney Styles - Glass &amp; Paper\n\nGlass Style:\nPac-Man Ghost --sref 4095131043\n--ar 1:1 --sw 100 --stylize 300 --v 8.1\n\nPaper Style:\nPac-Man Ghost --sref 2499912115\n--ar 1:1 --sw 100 --stylize 300 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-2-midjourney-styles-glass-amp-paper-glass.webp"
   },
   {
     "id": "mj-d-designer-thank-you-it-has-70s",
@@ -77,7 +81,8 @@
     ],
     "author": "@michaelrabone",
     "localPreview": "./assets/previews/mj-d-designer-thank-you-it-has-70s.webp",
-    "prompt": "Polaroid Chihuahua --ar 16:9 --raw --sref 3201136951 --sw 100 --stylize 300 --v 8.1"
+    "prompt": "Polaroid Chihuahua --ar 16:9 --raw --sref 3201136951 --sw 100 --stylize 300 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-d-designer-thank-you-it-has-70s.webp"
   },
   {
     "id": "mj-share-ottoman-empire-c-30-ar-2",
@@ -93,7 +98,8 @@
     ],
     "author": "@gizakdag",
     "localPreview": "./assets/previews/mj-share-ottoman-empire-c-30-ar-2.webp",
-    "prompt": "ottoman empire --c 30 --ar 2:3 --exp 20 --sref 508514375 --p --sw 500 --s 400 --hd --v 8.1"
+    "prompt": "ottoman empire --c 30 --ar 2:3 --exp 20 --sref 508514375 --p --sw 500 --s 400 --hd --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-share-ottoman-empire-c-30-ar-2.webp"
   },
   {
     "id": "mj-imagine-character-design-sheet-highly-detailed-pixar",
@@ -109,7 +115,8 @@
     ],
     "author": "@airina_xyz",
     "localPreview": "./assets/previews/mj-imagine-character-design-sheet-highly-detailed-pixar.webp",
-    "prompt": "Character design sheet A highly detailed Pixar-style 3d animated character design sheet for Bastien (45 years old, French): A janitor at the Louvre who secretly paints hyper-realistic portraits of the museum’s night guards when they think no one is looking. Slightly hunched, expressive hands, wears gray, unremarkable cleaning uniforms --ar 16:9 --v 8.1 --sref random random random"
+    "prompt": "Character design sheet A highly detailed Pixar-style 3d animated character design sheet for Bastien (45 years old, French): A janitor at the Louvre who secretly paints hyper-realistic portraits of the museum’s night guards when they think no one is looking. Slightly hunched, expressive hands, wears gray, unremarkable cleaning uniforms --ar 16:9 --v 8.1 --sref random random random",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-imagine-character-design-sheet-highly-detailed-pixar.webp"
   },
   {
     "id": "mj-gundam-movie-poster-ar-16-9-raw",
@@ -125,7 +132,8 @@
     ],
     "author": "@michaelrabone",
     "localPreview": "./assets/previews/mj-gundam-movie-poster-ar-16-9-raw.webp",
-    "prompt": "Gundam Movie Poster --ar 16:9 --raw --sref 229435892 --sw 100 --stylize 300 --hd --v 8.1"
+    "prompt": "Gundam Movie Poster --ar 16:9 --raw --sref 229435892 --sw 100 --stylize 300 --hd --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-gundam-movie-poster-ar-16-9-raw.webp"
   },
   {
     "id": "mj-lloydcreates-fashion-editorial-supermodel-absurdres-light-sha",
@@ -141,7 +149,8 @@
     ],
     "author": "@neuroautomata",
     "localPreview": "./assets/previews/mj-lloydcreates-fashion-editorial-supermodel-absurdres-light-sha.webp",
-    "prompt": ", fashion editorial, supermodel, absurdres, light, shadow, negative space, angles\n--sref 1978207735::2 2048681619::1 500515344::1 1952961388::1 3444711140::4\n--sw 100 --sv 6 --v 8.1 --ar 16:9 --hd"
+    "prompt": ", fashion editorial, supermodel, absurdres, light, shadow, negative space, angles\n--sref 1978207735::2 2048681619::1 500515344::1 1952961388::1 3444711140::4\n--sw 100 --sv 6 --v 8.1 --ar 16:9 --hd",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-lloydcreates-fashion-editorial-supermodel-absurdres-light-sha.webp"
   },
   {
     "id": "mj-jov-boris-i-almost-shut-down-my",
@@ -157,7 +166,8 @@
     ],
     "author": "@michaelrabone",
     "localPreview": "./assets/previews/mj-jov-boris-i-almost-shut-down-my.webp",
-    "prompt": "Massive alien industrial mining vehicle minimalist science fiction magazine cover photography --ar 4:3 --raw --sref 2341954900 --sw 100 --stylize 300 --hd --v 8.1"
+    "prompt": "Massive alien industrial mining vehicle minimalist science fiction magazine cover photography --ar 4:3 --raw --sref 2341954900 --sw 100 --stylize 300 --hd --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-jov-boris-i-almost-shut-down-my.webp"
   },
   {
     "id": "mj-exploring-style-sref-154272847-midjourney-8-1",
@@ -173,7 +183,8 @@
     ],
     "author": "@michaelrabone",
     "localPreview": "./assets/previews/mj-exploring-style-sref-154272847-midjourney-8-1.webp",
-    "prompt": "Expired Kodak 35mm photo of Zendaya in Dune movie, golden hour, bokeh, desert dust, desert wind, cinematic, 35mm film grain and dust --ar 16:9 --exp 50 --raw --sref 154272847 --sw 100 --stylize 150 --hd --v 8.1"
+    "prompt": "Expired Kodak 35mm photo of Zendaya in Dune movie, golden hour, bokeh, desert dust, desert wind, cinematic, 35mm film grain and dust --ar 16:9 --exp 50 --raw --sref 154272847 --sw 100 --stylize 150 --hd --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-exploring-style-sref-154272847-midjourney-8-1.webp"
   },
   {
     "id": "mj-thank-u-g-kim-artisin-ai-qt",
@@ -189,7 +200,8 @@
     ],
     "author": "@jothekkatelier",
     "localPreview": "./assets/previews/mj-thank-u-g-kim-artisin-ai-qt.webp",
-    "prompt": "A gigantic hand of God , creating an epic cinematic scene against a desert background, in the style of an action movie --ar 3:4 --exp 10 --sref 6239499459 --stylize 500 --hd  --v 8.1"
+    "prompt": "A gigantic hand of God , creating an epic cinematic scene against a desert background, in the style of an action movie --ar 3:4 --exp 10 --sref 6239499459 --stylize 500 --hd  --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-thank-u-g-kim-artisin-ai-qt.webp"
   },
   {
     "id": "mj-pug-sitting-still-busy-subway-train-while",
@@ -203,7 +215,8 @@
     "tags": [],
     "author": "@michaelrabone",
     "localPreview": "./assets/previews/mj-pug-sitting-still-busy-subway-train-while.webp",
-    "prompt": "Pug sitting still in a busy subway train while everyone else around the pug are blurred in motion symbolising stillness in chaos, ambient lighting, blur, light trails, long exposure photography, Fujifilm Provia 35mm film --ar 3:2 --raw --s 150 --v 8.1"
+    "prompt": "Pug sitting still in a busy subway train while everyone else around the pug are blurred in motion symbolising stillness in chaos, ambient lighting, blur, light trails, long exposure photography, Fujifilm Provia 35mm film --ar 3:2 --raw --s 150 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-pug-sitting-still-busy-subway-train-while.webp"
   },
   {
     "id": "mj-midjourney-cillian-murphy-35mm-duotone-photo-cillian",
@@ -217,7 +230,8 @@
     "tags": [],
     "author": "@michaelrabone",
     "localPreview": "./assets/previews/mj-midjourney-cillian-murphy-35mm-duotone-photo-cillian.webp",
-    "prompt": "35mm duotone photo of Cillian Murphy standing in the desert with old abandoned petrol station in background, bright golden hour, bokeh, damaged 35mm film aesthetics --ar 16:9 --exp 50 --raw --stylize 50 --hd --v 8.1"
+    "prompt": "35mm duotone photo of Cillian Murphy standing in the desert with old abandoned petrol station in background, bright golden hour, bokeh, damaged 35mm film aesthetics --ar 16:9 --exp 50 --raw --stylize 50 --hd --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-midjourney-cillian-murphy-35mm-duotone-photo-cillian.webp"
   },
   {
     "id": "mj-raised-by-wolves-black-white-photography-feral",
@@ -231,7 +245,8 @@
     "tags": [],
     "author": "@michaelrabone",
     "localPreview": "./assets/previews/mj-raised-by-wolves-black-white-photography-feral.webp",
-    "prompt": "Raised by Wolves\n\nBlack and white photography of a feral girl standing in the middle of a pack of wolves under a big bright moon, cinematic, 35mm film --ar 16:9 --raw --stylize 150 --v 8.1"
+    "prompt": "Raised by Wolves\n\nBlack and white photography of a feral girl standing in the middle of a pack of wolves under a big bright moon, cinematic, 35mm film --ar 16:9 --raw --stylize 150 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-raised-by-wolves-black-white-photography-feral.webp"
   },
   {
     "id": "mj-version-2-lovecraftian-moth-based-emperor-moth",
@@ -245,7 +260,8 @@
     "tags": [],
     "author": "@michaelrabone",
     "localPreview": "./assets/previews/mj-version-2-lovecraftian-moth-based-emperor-moth.webp",
-    "prompt": "Version 2\n\nLovecraftian moth based on the emperor moth. A giant black and white moth. Its fur is made of tentacles with eyes. Its wings form a giant complex ornate pattern with kaleidoscopic otherworldly illusions --ar 16:9 --raw --stylize 300 --hd --v 8.1"
+    "prompt": "Version 2\n\nLovecraftian moth based on the emperor moth. A giant black and white moth. Its fur is made of tentacles with eyes. Its wings form a giant complex ornate pattern with kaleidoscopic otherworldly illusions --ar 16:9 --raw --stylize 300 --hd --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-version-2-lovecraftian-moth-based-emperor-moth.webp"
   },
   {
     "id": "mj-tectonic-i-encaustic-wax-ground-tectonic-layer",
@@ -259,7 +275,8 @@
     "tags": [],
     "author": "@Kremhead",
     "localPreview": "./assets/previews/mj-tectonic-i-encaustic-wax-ground-tectonic-layer.webp",
-    "prompt": "Tectonic I\n\nEncaustic wax ground, tectonic layer compression, hot pigment bleed between strata, charcoal impasto dragging, ash and pitch palette, monolith surface under extreme lateral force, slow rupture not explosion, chiaroscuro pressure gradient --ar 3:4 --hd --v 8.1"
+    "prompt": "Tectonic I\n\nEncaustic wax ground, tectonic layer compression, hot pigment bleed between strata, charcoal impasto dragging, ash and pitch palette, monolith surface under extreme lateral force, slow rupture not explosion, chiaroscuro pressure gradient --ar 3:4 --hd --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-tectonic-i-encaustic-wax-ground-tectonic-layer.webp"
   },
   {
     "id": "mj-majestic-chestnut-horse-beneath-storm-clouds-open",
@@ -273,7 +290,8 @@
     "tags": [],
     "author": "@JasonHeatony7",
     "localPreview": "./assets/previews/mj-majestic-chestnut-horse-beneath-storm-clouds-open.webp",
-    "prompt": "Majestic chestnut horse beneath storm clouds in open prairie, lightning in distance, powerful stance, hyper-realistic textures --ar 2:3 --v 8.1"
+    "prompt": "Majestic chestnut horse beneath storm clouds in open prairie, lightning in distance, powerful stance, hyper-realistic textures --ar 2:3 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-majestic-chestnut-horse-beneath-storm-clouds-open.webp"
   },
   {
     "id": "mj-white-horse-standing-shallow-mountain-river-beneath",
@@ -287,7 +305,8 @@
     "tags": [],
     "author": "@JasonHeatony7",
     "localPreview": "./assets/previews/mj-white-horse-standing-shallow-mountain-river-beneath.webp",
-    "prompt": "White horse standing in shallow mountain river beneath foggy pine forests, soft morning light, realistic fur detail, cinematic atmosphere --ar 2:3 --v 8.1"
+    "prompt": "White horse standing in shallow mountain river beneath foggy pine forests, soft morning light, realistic fur detail, cinematic atmosphere --ar 2:3 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-white-horse-standing-shallow-mountain-river-beneath.webp"
   },
   {
     "id": "mj-wild-black-stallion-charging-through-desert-dust",
@@ -301,7 +320,8 @@
     "tags": [],
     "author": "@JasonHeatony7",
     "localPreview": "./assets/previews/mj-wild-black-stallion-charging-through-desert-dust.webp",
-    "prompt": "Wild black stallion charging through desert dust at golden hour, cinematic realism, wind-blown mane, dramatic lighting, ultra-detailed --ar 2:3 --v 8.1"
+    "prompt": "Wild black stallion charging through desert dust at golden hour, cinematic realism, wind-blown mane, dramatic lighting, ultra-detailed --ar 2:3 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-wild-black-stallion-charging-through-desert-dust.webp"
   },
   {
     "id": "mj-twin-young-women-both-wearing-retro-1970s",
@@ -315,7 +335,8 @@
     "tags": [],
     "author": "@michaelrabone",
     "localPreview": "./assets/previews/mj-twin-young-women-both-wearing-retro-1970s.webp",
-    "prompt": "Twin young women both wearing retro 1970s goldfish bowl astronaut helmets, eyes closed, light freckles, soft lighting, faded black and white photography, shallow depth of field, cinematic fine art, calm and serene mood --ar 16:9 --raw --s 75 --v 8.1"
+    "prompt": "Twin young women both wearing retro 1970s goldfish bowl astronaut helmets, eyes closed, light freckles, soft lighting, faded black and white photography, shallow depth of field, cinematic fine art, calm and serene mood --ar 16:9 --raw --s 75 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-twin-young-women-both-wearing-retro-1970s.webp"
   },
   {
     "id": "mj-2d-color-inked-walter-walt-hargrove-78",
@@ -329,7 +350,8 @@
     "tags": [],
     "author": "@ImperfectEngel",
     "localPreview": "./assets/previews/mj-2d-color-inked-walter-walt-hargrove-78.webp",
-    "prompt": "2d color inked WALTER \"WALT\" HARGROVE (78) - black man, retired auto mechanic, gentle giant with weathered hands and quiet strength. --ar 4:5 --profile s1neng8 --stylize 1000 --v 8.1"
+    "prompt": "2d color inked WALTER \"WALT\" HARGROVE (78) - black man, retired auto mechanic, gentle giant with weathered hands and quiet strength. --ar 4:5 --profile s1neng8 --stylize 1000 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-2d-color-inked-walter-walt-hargrove-78.webp"
   },
   {
     "id": "mj-2d-color-inked-maggie-hargrove-76-black",
@@ -343,7 +365,8 @@
     "tags": [],
     "author": "@ImperfectEngel",
     "localPreview": "./assets/previews/mj-2d-color-inked-maggie-hargrove-76-black.webp",
-    "prompt": "2d color inked MAGGIE HARGROVE (76) - black woman, kind and happy housewife --ar 4:5 --raw --profile s1neng8 --stylize 1000 --v 8.1"
+    "prompt": "2d color inked MAGGIE HARGROVE (76) - black woman, kind and happy housewife --ar 4:5 --raw --profile s1neng8 --stylize 1000 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-2d-color-inked-maggie-hargrove-76-black.webp"
   },
   {
     "id": "mj-bottom-right-is-mj-8-1-rabbit",
@@ -357,7 +380,8 @@
     "tags": [],
     "author": "@deebeeeff",
     "localPreview": "./assets/previews/mj-bottom-right-is-mj-8-1-rabbit.webp",
-    "prompt": "Rabbit --ar 9:16 --profile 362c2i1 s5mpvm3 892ua48 mnxoi7i llzup9v u1yscdb 6pktpka f31jlp1 8hhmjfp fey4r6j 5uz2kfv 2hwt1bg xtg2pxc z5cd14f w6z9nwr aapeo7t klxqom5 tkxiiz4 eynj9qn dbkgol8 elwgxit t5cdf2v sf5lk2z 9j9citp 9nv6snq jk7jdw4 dc6okxb 827b1ig yljbrjx wsakreq pz8oy84 yagbqan 6lf6sa2 ufpt5t5 nj4ajrt --v 8.1"
+    "prompt": "Rabbit --ar 9:16 --profile 362c2i1 s5mpvm3 892ua48 mnxoi7i llzup9v u1yscdb 6pktpka f31jlp1 8hhmjfp fey4r6j 5uz2kfv 2hwt1bg xtg2pxc z5cd14f w6z9nwr aapeo7t klxqom5 tkxiiz4 eynj9qn dbkgol8 elwgxit t5cdf2v sf5lk2z 9j9citp 9nv6snq jk7jdw4 dc6okxb 827b1ig yljbrjx wsakreq pz8oy84 yagbqan 6lf6sa2 ufpt5t5 nj4ajrt --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-bottom-right-is-mj-8-1-rabbit.webp"
   },
   {
     "id": "mj-35mm-duotone-photo-dua-lipa-wearing-elegant",
@@ -371,7 +395,8 @@
     "tags": [],
     "author": "@michaelrabone",
     "localPreview": "./assets/previews/mj-35mm-duotone-photo-dua-lipa-wearing-elegant.webp",
-    "prompt": "35mm duotone photo of Dua Lipa wearing elegant white lace dress standing with her hair blowing in the desert wind, old abandoned petrol station in background, bright golden hour, bokeh, damaged 35mm film aesthetics --ar 16:9 --exp 50 --raw --stylize 50 --v 8.1"
+    "prompt": "35mm duotone photo of Dua Lipa wearing elegant white lace dress standing with her hair blowing in the desert wind, old abandoned petrol station in background, bright golden hour, bokeh, damaged 35mm film aesthetics --ar 16:9 --exp 50 --raw --stylize 50 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-35mm-duotone-photo-dua-lipa-wearing-elegant.webp"
   },
   {
     "id": "mj-cinematic-film-still-colossal-bioluminescent-titan-emerging",
@@ -385,7 +410,8 @@
     "tags": [],
     "author": "@NeuralAIInsight",
     "localPreview": "./assets/previews/mj-cinematic-film-still-colossal-bioluminescent-titan-emerging.webp",
-    "prompt": "Cinematic film still, a colossal bioluminescent titan emerging from a harbour at night, lower body still submerged, glowing blue-teal veins pulsing along its dark chitinous skin, rain falling heavy through the beams of military searchlights catching each drop individually, city skyscrapers reflected in the churning black water below, emergency broadcast sirens implied by distant red light strobing across low cloud ceiling, wet concrete foreground with deep puddles mirroring the titan above, a single news helicopter spotlight catching the titan's face from below right, Guillermo del Toro Pacific Rim aesthetic, Guillermo Navarro director of photography, deep navy and electric teal palette with hot amber searchlight cutting through, anamorphic lens flare on every light source, cinematic depth of field --ar 16:9 --hd --v 8.1"
+    "prompt": "Cinematic film still, a colossal bioluminescent titan emerging from a harbour at night, lower body still submerged, glowing blue-teal veins pulsing along its dark chitinous skin, rain falling heavy through the beams of military searchlights catching each drop individually, city skyscrapers reflected in the churning black water below, emergency broadcast sirens implied by distant red light strobing across low cloud ceiling, wet concrete foreground with deep puddles mirroring the titan above, a single news helicopter spotlight catching the titan's face from below right, Guillermo del Toro Pacific Rim aesthetic, Guillermo Navarro director of photography, deep navy and electric teal palette with hot amber searchlight cutting through, anamorphic lens flare on every light source, cinematic depth of field --ar 16:9 --hd --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-cinematic-film-still-colossal-bioluminescent-titan-emerging.webp"
   },
   {
     "id": "mj-midjourney-dua-lipa-expired-kodak-35mm-black",
@@ -399,7 +425,8 @@
     "tags": [],
     "author": "@michaelrabone",
     "localPreview": "./assets/previews/mj-midjourney-dua-lipa-expired-kodak-35mm-black.webp",
-    "prompt": "Expired Kodak 35mm black and white street portrait of Dua Lipa in New York, golden hour, bokeh, street life, vivid contrasts, damaged film aesthetics, film grain and dust, depth of field --ar 16:9 --exp 50 --raw --stylize 50 --hd --v 8.1"
+    "prompt": "Expired Kodak 35mm black and white street portrait of Dua Lipa in New York, golden hour, bokeh, street life, vivid contrasts, damaged film aesthetics, film grain and dust, depth of field --ar 16:9 --exp 50 --raw --stylize 50 --hd --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-midjourney-dua-lipa-expired-kodak-35mm-black.webp"
   },
   {
     "id": "mj-lovecraftian-moth-based-emperor-moth-giant-blue",
@@ -413,7 +440,8 @@
     "tags": [],
     "author": "@michaelrabone",
     "localPreview": "./assets/previews/mj-lovecraftian-moth-based-emperor-moth-giant-blue.webp",
-    "prompt": "Lovecraftian moth based on the emperor moth. A giant blue and gold moth. Its fur is made of tentacles with eyes. Its wings display complex ornate patterned and otherworldly illusions glowing in the night. Crowds of people are watching --ar 16:9 --raw --stylize 300 --hd --v 8.1"
+    "prompt": "Lovecraftian moth based on the emperor moth. A giant blue and gold moth. Its fur is made of tentacles with eyes. Its wings display complex ornate patterned and otherworldly illusions glowing in the night. Crowds of people are watching --ar 16:9 --raw --stylize 300 --hd --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-lovecraftian-moth-based-emperor-moth-giant-blue.webp"
   },
   {
     "id": "mj-adorable-fluffy-cat-lounging-sunbeam-windowsill-saturday",
@@ -427,7 +455,8 @@
     "tags": [],
     "author": "@JasonHeatony7",
     "localPreview": "./assets/previews/mj-adorable-fluffy-cat-lounging-sunbeam-windowsill-saturday.webp",
-    "prompt": "adorable fluffy cat lounging in a sunbeam on a windowsill Saturday morning, content expression, houseplants around, warm cozy light, hyper realistic fur detail, cute and wholesome --ar 4:5 --v 8.1 --hd --s 100"
+    "prompt": "adorable fluffy cat lounging in a sunbeam on a windowsill Saturday morning, content expression, houseplants around, warm cozy light, hyper realistic fur detail, cute and wholesome --ar 4:5 --v 8.1 --hd --s 100",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-adorable-fluffy-cat-lounging-sunbeam-windowsill-saturday.webp"
   },
   {
     "id": "mj-ultra-realistic-portrait-beautiful-korean-woman-slumped",
@@ -441,7 +470,8 @@
     "tags": [],
     "author": "@ToroJushiAi",
     "localPreview": "./assets/previews/mj-ultra-realistic-portrait-beautiful-korean-woman-slumped.webp",
-    "prompt": "Ultra-realistic portrait of a beautiful Korean woman slumped forward over a wooden classroom desk, both arms folded on the surface, head resting sideways on her arms with eyes half-closed in drowsy contentment. Late afternoon golden hour in an authentic Korean classroom. Camera at desk level, shooting at a slight upward angle to frame her face intimately close.\nWearing an oversized pale grey university hoodie with a faded graphic print, half-tucked into high-waisted cream wide-leg trousers. White ankle socks, white sneakers. A single small pearl stud earring. Long dark brown hair loose — several strands fallen across her cheek and spread softly over the desk surface. An open textbook and mechanical pencil rest beside her arm.\nWarm amber sunlight streaming through tall windows falls directly across her face and desk — golden rim light catching in her hair, warm glow pooling on her cheekbone. Dust motes drifting slowly in the beam. Korean classroom: wooden desks, chalk-dusted green board, Korean writing, old wall clock, stacked textbooks, worn polished flooring.\n35mm analog film grain, Kodak Portra 400 — pale grey hoodie rendering with beautiful Portra desaturation, warm honey skin tones. Hyper-realistic skin texture, strand-level hair detail. Shallow depth of field, background classroom softly blurred. Mood: tender exhaustion, quiet youth, nostalgic Korean drama still frame. 2:3\n\nMidjourney 8.1\nbeautiful Korean woman slumped asleep on wooden classroom desk, head resting sideways on folded arms, eyes half-closed drowsy, oversized pale grey university hoodie faded print, high-waisted cream wide-leg trousers, long dark brown hair loose strands across face and desk, single pearl stud earring, open textbook beside her, late afternoon golden hour Korean classroom, amber window light warm glow across cheek, dust motes, desk-level camera slight upward angle, intimate framing, 35mm analog film grain Kodak Portra 400, warm honey tones muted greens, shallow depth of field, nostalgic Korean drama still, cinematic hyper-realistic --ar 2:3 --v 8.1 --style raw --s 250"
+    "prompt": "Ultra-realistic portrait of a beautiful Korean woman slumped forward over a wooden classroom desk, both arms folded on the surface, head resting sideways on her arms with eyes half-closed in drowsy contentment. Late afternoon golden hour in an authentic Korean classroom. Camera at desk level, shooting at a slight upward angle to frame her face intimately close.\nWearing an oversized pale grey university hoodie with a faded graphic print, half-tucked into high-waisted cream wide-leg trousers. White ankle socks, white sneakers. A single small pearl stud earring. Long dark brown hair loose — several strands fallen across her cheek and spread softly over the desk surface. An open textbook and mechanical pencil rest beside her arm.\nWarm amber sunlight streaming through tall windows falls directly across her face and desk — golden rim light catching in her hair, warm glow pooling on her cheekbone. Dust motes drifting slowly in the beam. Korean classroom: wooden desks, chalk-dusted green board, Korean writing, old wall clock, stacked textbooks, worn polished flooring.\n35mm analog film grain, Kodak Portra 400 — pale grey hoodie rendering with beautiful Portra desaturation, warm honey skin tones. Hyper-realistic skin texture, strand-level hair detail. Shallow depth of field, background classroom softly blurred. Mood: tender exhaustion, quiet youth, nostalgic Korean drama still frame. 2:3\n\nMidjourney 8.1\nbeautiful Korean woman slumped asleep on wooden classroom desk, head resting sideways on folded arms, eyes half-closed drowsy, oversized pale grey university hoodie faded print, high-waisted cream wide-leg trousers, long dark brown hair loose strands across face and desk, single pearl stud earring, open textbook beside her, late afternoon golden hour Korean classroom, amber window light warm glow across cheek, dust motes, desk-level camera slight upward angle, intimate framing, 35mm analog film grain Kodak Portra 400, warm honey tones muted greens, shallow depth of field, nostalgic Korean drama still, cinematic hyper-realistic --ar 2:3 --v 8.1 --style raw --s 250",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-ultra-realistic-portrait-beautiful-korean-woman-slumped.webp"
   },
   {
     "id": "mj-mesmerizing-da-de-los-muertos-celebration-unfolding",
@@ -455,7 +485,8 @@
     "tags": [],
     "author": "@JasonHeatony7",
     "localPreview": "./assets/previews/mj-mesmerizing-da-de-los-muertos-celebration-unfolding.webp",
-    "prompt": "A mesmerizing Día de los Muertos celebration unfolding through the streets of an ancient Mexican town at midnight, elegant skeletal dancers in richly embroidered traditional garments spinning beneath glowing papel picado banners and endless candlelight, ornate sugar skull face designs with vibrant marigold petals woven into crowns and costumes, musicians playing beside towering altars covered in candles, roses, incense smoke, and offerings, swirling dresses creating dramatic motion and color, glowing lanterns reflecting across cobblestone streets, cinematic atmosphere filled with warm amber light, deep shadows, drifting smoke, intricate skull details, emotional celebration of life and death, ultra-detailed textures, vibrant Mexican folk artistry blended with dark fantasy realism, masterpiece composition, cinematic 8k --ar 2:3 --v 8.1"
+    "prompt": "A mesmerizing Día de los Muertos celebration unfolding through the streets of an ancient Mexican town at midnight, elegant skeletal dancers in richly embroidered traditional garments spinning beneath glowing papel picado banners and endless candlelight, ornate sugar skull face designs with vibrant marigold petals woven into crowns and costumes, musicians playing beside towering altars covered in candles, roses, incense smoke, and offerings, swirling dresses creating dramatic motion and color, glowing lanterns reflecting across cobblestone streets, cinematic atmosphere filled with warm amber light, deep shadows, drifting smoke, intricate skull details, emotional celebration of life and death, ultra-detailed textures, vibrant Mexican folk artistry blended with dark fantasy realism, masterpiece composition, cinematic 8k --ar 2:3 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-mesmerizing-da-de-los-muertos-celebration-unfolding.webp"
   },
   {
     "id": "mj-fluffy-little-monster-hiding-under-childs-bed",
@@ -469,7 +500,8 @@
     "tags": [],
     "author": "@JasonHeatony7",
     "localPreview": "./assets/previews/mj-fluffy-little-monster-hiding-under-childs-bed.webp",
-    "prompt": "A fluffy little monster hiding under a child’s bed with only its glowing oversized eyes and fuzzy paws visible from the shadows, messy bedroom filled with toys and moonlight spilling through the window, instead of scary the creature looks shy and adorable, tiny crooked horns, oversized ears, colorful patchy fur, soft ambient blue lighting, cinematic nighttime atmosphere, whimsical fantasy realism, cozy childhood imagination vibe, ultra-detailed textures, dust particles glowing in moonbeams, warm emotional storytelling, playful and charming mood, realistic 8k --ar 2:3 --v 8.1"
+    "prompt": "A fluffy little monster hiding under a child’s bed with only its glowing oversized eyes and fuzzy paws visible from the shadows, messy bedroom filled with toys and moonlight spilling through the window, instead of scary the creature looks shy and adorable, tiny crooked horns, oversized ears, colorful patchy fur, soft ambient blue lighting, cinematic nighttime atmosphere, whimsical fantasy realism, cozy childhood imagination vibe, ultra-detailed textures, dust particles glowing in moonbeams, warm emotional storytelling, playful and charming mood, realistic 8k --ar 2:3 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-fluffy-little-monster-hiding-under-childs-bed.webp"
   },
   {
     "id": "mj-lone-radiant-figure-standing-atop-windswept-cliff",
@@ -483,7 +515,8 @@
     "tags": [],
     "author": "@JasonHeatony7",
     "localPreview": "./assets/previews/mj-lone-radiant-figure-standing-atop-windswept-cliff.webp",
-    "prompt": "A lone radiant figure standing atop a windswept cliff beneath colossal storm clouds, glowing golden light pouring from within their chest and eyes while violent thunderheads spiral around them, symbolic contrast between inner warmth and external chaos, torrential rain illuminated by divine sunbeams breaking through the darkness, flowing garments whipping in hurricane-force winds, dramatic lightning branching across the sky, emotional cinematic realism, atmosphere of resilience and silent strength, glowing particles drifting through storm mist, ultra-detailed textures, powerful contrast of gold, silver, deep blue, and charcoal tones, immense environmental scale, volumetric lighting, haunting beauty, masterpiece composition, realistic 8k --ar 2:3 --v 8.1"
+    "prompt": "A lone radiant figure standing atop a windswept cliff beneath colossal storm clouds, glowing golden light pouring from within their chest and eyes while violent thunderheads spiral around them, symbolic contrast between inner warmth and external chaos, torrential rain illuminated by divine sunbeams breaking through the darkness, flowing garments whipping in hurricane-force winds, dramatic lightning branching across the sky, emotional cinematic realism, atmosphere of resilience and silent strength, glowing particles drifting through storm mist, ultra-detailed textures, powerful contrast of gold, silver, deep blue, and charcoal tones, immense environmental scale, volumetric lighting, haunting beauty, masterpiece composition, realistic 8k --ar 2:3 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-lone-radiant-figure-standing-atop-windswept-cliff.webp"
   },
   {
     "id": "mj-impossibly-massive-abandoned-cathedral-carved-directly-into",
@@ -497,7 +530,8 @@
     "tags": [],
     "author": "@JasonHeatony7",
     "localPreview": "./assets/previews/mj-impossibly-massive-abandoned-cathedral-carved-directly-into.webp",
-    "prompt": "An impossibly massive abandoned cathedral carved directly into the walls of a frozen arctic canyon, colossal gothic arches buried beneath ancient translucent ice layers glowing from trapped blue bioluminescence deep within the glacier, towering statues of forgotten celestial kings partially entombed in frost with cracked faces and frozen tears, enormous hanging chandeliers made from jagged crystal icicles reflecting pale moonlight across polished frozen floors, swirling snow drifting through shattered stained-glass windows depicting cosmic storms and dying stars, distant shadowy figures barely visible inside the cathedral haze, cinematic atmospheric depth, haunting silence, ultra-detailed frozen textures, dramatic volumetric lighting, hyper-realistic environmental storytelling, extreme scale, dark fantasy realism, masterpiece composition, realistic 8k --ar 2:3 --v 8.1"
+    "prompt": "An impossibly massive abandoned cathedral carved directly into the walls of a frozen arctic canyon, colossal gothic arches buried beneath ancient translucent ice layers glowing from trapped blue bioluminescence deep within the glacier, towering statues of forgotten celestial kings partially entombed in frost with cracked faces and frozen tears, enormous hanging chandeliers made from jagged crystal icicles reflecting pale moonlight across polished frozen floors, swirling snow drifting through shattered stained-glass windows depicting cosmic storms and dying stars, distant shadowy figures barely visible inside the cathedral haze, cinematic atmospheric depth, haunting silence, ultra-detailed frozen textures, dramatic volumetric lighting, hyper-realistic environmental storytelling, extreme scale, dark fantasy realism, masterpiece composition, realistic 8k --ar 2:3 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-impossibly-massive-abandoned-cathedral-carved-directly-into.webp"
   },
   {
     "id": "mj-colossal-cosmic-eye-floating-above-surreal-fantasy",
@@ -511,7 +545,8 @@
     "tags": [],
     "author": "@NeoSynthVision",
     "localPreview": "./assets/previews/mj-colossal-cosmic-eye-floating-above-surreal-fantasy.webp",
-    "prompt": "colossal cosmic eye floating above a surreal fantasy valley, galaxies and nebulae swirling inside the iris, glowing celestial reflections, mystical pathway leading into the pupil, tiny human silhouettes walking toward enlightenment, enchanted trees twisting around the scene, luminous flowers, moonlit mountains, dreamy river reflections, ethereal starlight atmosphere, ultra detailed fantasy realism, vibrant cosmic colors, magical cinematic lighting, spiritual surrealism, intricate textures, awe inspiring composition, perfect anatomy, detailed hands, 5 fingers, wearing tactical gloves --ar 9:16 --v 8.1 --stylize 750 --chaos 18 --quality 2"
+    "prompt": "colossal cosmic eye floating above a surreal fantasy valley, galaxies and nebulae swirling inside the iris, glowing celestial reflections, mystical pathway leading into the pupil, tiny human silhouettes walking toward enlightenment, enchanted trees twisting around the scene, luminous flowers, moonlit mountains, dreamy river reflections, ethereal starlight atmosphere, ultra detailed fantasy realism, vibrant cosmic colors, magical cinematic lighting, spiritual surrealism, intricate textures, awe inspiring composition, perfect anatomy, detailed hands, 5 fingers, wearing tactical gloves --ar 9:16 --v 8.1 --stylize 750 --chaos 18 --quality 2",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-colossal-cosmic-eye-floating-above-surreal-fantasy.webp"
   },
   {
     "id": "mj-striking-tattooed-woman-standing-beneath-glowing-neon",
@@ -525,7 +560,8 @@
     "tags": [],
     "author": "@JasonHeatony7",
     "localPreview": "./assets/previews/mj-striking-tattooed-woman-standing-beneath-glowing-neon.webp",
-    "prompt": "A striking tattooed woman standing beneath glowing neon lights in a vibrant futuristic city street after fresh rain, intricate black and crimson tattoos flowing across her arms, neck, and shoulders like living artwork, confident piercing eyes, wet leather jacket layered with elegant jewelry and modern street fashion, bright cinematic reflections shimmering across clean puddles, warm golden and electric cyan lighting illuminating the environment, luminous storefronts and colorful holographic signs filling the background, soft drifting mist and glowing atmosphere, hyper-detailed skin texture and tattoo linework, realistic flowing hair catching the light, ultra-realistic cinematic photography, rich vibrant contrast, immersive bright cyberpunk realism, masterpiece detail --ar 2:3 --v 8.1"
+    "prompt": "A striking tattooed woman standing beneath glowing neon lights in a vibrant futuristic city street after fresh rain, intricate black and crimson tattoos flowing across her arms, neck, and shoulders like living artwork, confident piercing eyes, wet leather jacket layered with elegant jewelry and modern street fashion, bright cinematic reflections shimmering across clean puddles, warm golden and electric cyan lighting illuminating the environment, luminous storefronts and colorful holographic signs filling the background, soft drifting mist and glowing atmosphere, hyper-detailed skin texture and tattoo linework, realistic flowing hair catching the light, ultra-realistic cinematic photography, rich vibrant contrast, immersive bright cyberpunk realism, masterpiece detail --ar 2:3 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-striking-tattooed-woman-standing-beneath-glowing-neon.webp"
   },
   {
     "id": "mj-good-morning-my-friends-quiet-private-morning",
@@ -539,7 +575,8 @@
     "tags": [],
     "author": "@tisch_eins",
     "localPreview": "./assets/previews/mj-good-morning-my-friends-quiet-private-morning.webp",
-    "prompt": "Barefoot in a bright apartment, a young woman carries a wooden tray with coffee, orange juice, and toast, light satin robe, slightly damp hair, soft smile, warm light falling across wooden floors, quiet hallway, linen curtains, natural movement, cheerful private morning atmosphere --ar 4:5 --v 8.1"
+    "prompt": "Barefoot in a bright apartment, a young woman carries a wooden tray with coffee, orange juice, and toast, light satin robe, slightly damp hair, soft smile, warm light falling across wooden floors, quiet hallway, linen curtains, natural movement, cheerful private morning atmosphere --ar 4:5 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-good-morning-my-friends-quiet-private-morning.webp"
   },
   {
     "id": "mj-realistic-skin-camera-lens-light-midjourney-8",
@@ -553,7 +590,8 @@
     "tags": [],
     "author": "@michaelrabone",
     "localPreview": "./assets/previews/mj-realistic-skin-camera-lens-light-midjourney-8.webp",
-    "prompt": "Portrait of Gandalf. Real human detailed natural looking skin and textures, visible pores, freckles, fine lines, small blemishes, subtle acne and pimple marks, scars, pore level detail, skin grain, real skin tones, peach fuzz facial hair softly catching the light, and realistic highlights on the skin. Natural outdoor lighting emphasise facial features. Photo taken on full-frame Canon DSLR camera with 85mm f/1.4 lens. --ar 16:9 --raw --stylize 150 --hd --v 8.1"
+    "prompt": "Portrait of Gandalf. Real human detailed natural looking skin and textures, visible pores, freckles, fine lines, small blemishes, subtle acne and pimple marks, scars, pore level detail, skin grain, real skin tones, peach fuzz facial hair softly catching the light, and realistic highlights on the skin. Natural outdoor lighting emphasise facial features. Photo taken on full-frame Canon DSLR camera with 85mm f/1.4 lens. --ar 16:9 --raw --stylize 150 --hd --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-realistic-skin-camera-lens-light-midjourney-8.webp"
   },
   {
     "id": "mj-cozy-breakfast-nook-young-woman-curled-into",
@@ -567,7 +605,8 @@
     "tags": [],
     "author": "@tisch_eins",
     "localPreview": "./assets/previews/mj-cozy-breakfast-nook-young-woman-curled-into.webp",
-    "prompt": "A cozy breakfast nook with a young woman curled into a wooden chair, coffee and croissant on the table, one knee drawn up, loose knit sweater, bare legs, wildflowers in a small vase, warm sunlight across the wall, relaxed flirtatious expression, intimate domestic morning scene --ar 4:5 --v 8.1"
+    "prompt": "A cozy breakfast nook with a young woman curled into a wooden chair, coffee and croissant on the table, one knee drawn up, loose knit sweater, bare legs, wildflowers in a small vase, warm sunlight across the wall, relaxed flirtatious expression, intimate domestic morning scene --ar 4:5 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-cozy-breakfast-nook-young-woman-curled-into.webp"
   },
   {
     "id": "mj-front-lightly-fogged-bathroom-mirror-young-woman",
@@ -581,7 +620,8 @@
     "tags": [],
     "author": "@tisch_eins",
     "localPreview": "./assets/previews/mj-front-lightly-fogged-bathroom-mirror-young-woman.webp",
-    "prompt": "In front of a lightly fogged bathroom mirror, a young woman dries her damp hair with a towel after showering, towel wrap, open skincare items on the sink, toothbrush glass, soft daylight, realistic moisture on skin, gentle smile, clean private morning routine, fresh uplifting mood --ar 4:5 --v 8.1\n\nWhat does your morning mood look like today?"
+    "prompt": "In front of a lightly fogged bathroom mirror, a young woman dries her damp hair with a towel after showering, towel wrap, open skincare items on the sink, toothbrush glass, soft daylight, realistic moisture on skin, gentle smile, clean private morning routine, fresh uplifting mood --ar 4:5 --v 8.1\n\nWhat does your morning mood look like today?",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-front-lightly-fogged-bathroom-mirror-young-woman.webp"
   },
   {
     "id": "mj-israa-ali2077-thank-you-prompt-midjourney-v8",
@@ -595,7 +635,8 @@
     "tags": [],
     "author": "@JasonHeatony7",
     "localPreview": "./assets/previews/mj-israa-ali2077-thank-you-prompt-midjourney-v8.webp",
-    "prompt": "Hyper photorealistic photograph, 8K, ultra detailed skin texture with visible pores, subsurface scattering, wet skin with realistic water droplets and rivulets, accurate water physics and refraction, subtle film grain, 35mm anamorphic lens, strong cinematic backlighting, dramatic rim lighting. A beautiful woman standing in a violent thunderstorm at night, arms outstretched, head tilted back, intense lightning illuminating her from behind with lens flare, heavy rain, dark turbulent storm clouds. She wears an elegant dress of overlapping golden leaf shreds and metallic flakes clinging and draping over her chest, torso, and hips - a tattered yet luxurious golden gown with full modest coverage. Partially detached gold leaf sheets flutter in wind and rain, revealing glimpses of wet skin underneath. Gold fragments catch lightning dramatically with warm metallic reflections, ultra realistic wet peeling gold leaf material details, intense storm atmosphere, cinematic fashion photography --ar 3:4 --v 8.1"
+    "prompt": "Hyper photorealistic photograph, 8K, ultra detailed skin texture with visible pores, subsurface scattering, wet skin with realistic water droplets and rivulets, accurate water physics and refraction, subtle film grain, 35mm anamorphic lens, strong cinematic backlighting, dramatic rim lighting. A beautiful woman standing in a violent thunderstorm at night, arms outstretched, head tilted back, intense lightning illuminating her from behind with lens flare, heavy rain, dark turbulent storm clouds. She wears an elegant dress of overlapping golden leaf shreds and metallic flakes clinging and draping over her chest, torso, and hips - a tattered yet luxurious golden gown with full modest coverage. Partially detached gold leaf sheets flutter in wind and rain, revealing glimpses of wet skin underneath. Gold fragments catch lightning dramatically with warm metallic reflections, ultra realistic wet peeling gold leaf material details, intense storm atmosphere, cinematic fashion photography --ar 3:4 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-israa-ali2077-thank-you-prompt-midjourney-v8.webp"
   },
   {
     "id": "mj-share-midjourney-v8-1-impossibly-intricate-spider",
@@ -609,7 +650,8 @@
     "tags": [],
     "author": "@JasonHeatony7",
     "localPreview": "./assets/previews/mj-share-midjourney-v8-1-impossibly-intricate-spider.webp",
-    "prompt": "Midjourney V8.1\n\nimpossibly intricate spider perched within the center of a colossal geometric web woven from crystalline silk and microscopic metallic strands, hyper-detailed exoskeleton covered in ornate engraved patterns, iridescent chitin reflecting subtle hues of emerald, obsidian, sapphire, and molten gold, dozens of glimmering multifaceted eyes with razor-sharp reflections, delicate articulated legs tipped with fine translucent hairs and tiny hooked claws, biomechanical-meets-natural design with elegant symmetry, glowing dew drops suspended across the web like tiny planets, dark atmospheric background with cinematic bokeh and volumetric mist, ultra-detailed macro realism, layered textures, dramatic contrast lighting, haunting beauty, cinematic depth of field, masterpiece fantasy realism, realistic 8k --ar 2:3 --v 8.1"
+    "prompt": "Midjourney V8.1\n\nimpossibly intricate spider perched within the center of a colossal geometric web woven from crystalline silk and microscopic metallic strands, hyper-detailed exoskeleton covered in ornate engraved patterns, iridescent chitin reflecting subtle hues of emerald, obsidian, sapphire, and molten gold, dozens of glimmering multifaceted eyes with razor-sharp reflections, delicate articulated legs tipped with fine translucent hairs and tiny hooked claws, biomechanical-meets-natural design with elegant symmetry, glowing dew drops suspended across the web like tiny planets, dark atmospheric background with cinematic bokeh and volumetric mist, ultra-detailed macro realism, layered textures, dramatic contrast lighting, haunting beauty, cinematic depth of field, masterpiece fantasy realism, realistic 8k --ar 2:3 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-share-midjourney-v8-1-impossibly-intricate-spider.webp"
   },
   {
     "id": "mj-midjourney-8-1-dark-fantasy-art-nouveau",
@@ -623,7 +665,8 @@
     "tags": [],
     "author": "@deebeeeff",
     "localPreview": "./assets/previews/mj-midjourney-8-1-dark-fantasy-art-nouveau.webp",
-    "prompt": "Dark fantasy. Art nouveau. Fantastic realism. Mysterious. Oil paint. On canvas. A boy --ar 3:4 --profile yagbqan dbkgol8 6lf6sa2 --v 8.1"
+    "prompt": "Dark fantasy. Art nouveau. Fantastic realism. Mysterious. Oil paint. On canvas. A boy --ar 3:4 --profile yagbqan dbkgol8 6lf6sa2 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-midjourney-8-1-dark-fantasy-art-nouveau.webp"
   },
   {
     "id": "mj-i-m-continuing-my-daily-sharing-excellent",
@@ -637,7 +680,8 @@
     "tags": [],
     "author": "@TimeTravelWalls",
     "localPreview": "./assets/previews/mj-i-m-continuing-my-daily-sharing-excellent.webp",
-    "prompt": "I'm continuing my daily sharing of excellent portrait prompts try this in Midjourney 8.1 for best results...\n\nFantasy, Elven detailed environmental color portrait photograph of a beautiful actress , pictorial, visual, vivid, accurate, detailed, filmic, photorealistic --ar 16:9 --raw --stylize 250 --weird 1 --v 8.1"
+    "prompt": "I'm continuing my daily sharing of excellent portrait prompts try this in Midjourney 8.1 for best results...\n\nFantasy, Elven detailed environmental color portrait photograph of a beautiful actress , pictorial, visual, vivid, accurate, detailed, filmic, photorealistic --ar 16:9 --raw --stylize 250 --weird 1 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-i-m-continuing-my-daily-sharing-excellent.webp"
   },
   {
     "id": "mj-allaaisling-i-modified-beanieblossom-s-waterfall-prompt",
@@ -651,7 +695,8 @@
     "tags": [],
     "author": "@deebeeeff",
     "localPreview": "./assets/previews/mj-allaaisling-i-modified-beanieblossom-s-waterfall-prompt.webp",
-    "prompt": "A small herd of horses, including foals, stand next to a moss-covered pool deep within a temperate rainforest. Some of them are standing, while others are bent over drinking from the pool. Mist hangs heavy in the air, obscuring the surrounding foliage. Rendered in a monochromatic palette of blues and greens with a hint of orange, with subtle shifts in tone to suggest depth and texture. Evokes a sense of tranquility and hidden mystery. --ar 3:4 --profile 362c2i1 s5mpvm3 892ua48 llzup9v u1yscdb f31jlp1 6pktpka 8hhmjfp fey4r6j 5uz2kfv 2hwt1bg z5cd14f w6z9nwr aapeo7t klxqom5 eynj9qn tkxiiz4 dbkgol8 elwgxit t5cdf2v sf5lk2z 9nv6snq jk7jdw4 dc6okxb 827b1ig yljbrjx wsakreq pz8oy84 yagbqan 6lf6sa2 ufpt5t5 --v 8.1"
+    "prompt": "A small herd of horses, including foals, stand next to a moss-covered pool deep within a temperate rainforest. Some of them are standing, while others are bent over drinking from the pool. Mist hangs heavy in the air, obscuring the surrounding foliage. Rendered in a monochromatic palette of blues and greens with a hint of orange, with subtle shifts in tone to suggest depth and texture. Evokes a sense of tranquility and hidden mystery. --ar 3:4 --profile 362c2i1 s5mpvm3 892ua48 llzup9v u1yscdb f31jlp1 6pktpka 8hhmjfp fey4r6j 5uz2kfv 2hwt1bg z5cd14f w6z9nwr aapeo7t klxqom5 eynj9qn tkxiiz4 dbkgol8 elwgxit t5cdf2v sf5lk2z 9nv6snq jk7jdw4 dc6okxb 827b1ig yljbrjx wsakreq pz8oy84 yagbqan 6lf6sa2 ufpt5t5 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-allaaisling-i-modified-beanieblossom-s-waterfall-prompt.webp"
   },
   {
     "id": "mj-secluded-waterfall-cascading-into-moss-covered-pool",
@@ -665,7 +710,8 @@
     "tags": [],
     "author": "@deebeeeff",
     "localPreview": "./assets/previews/mj-secluded-waterfall-cascading-into-moss-covered-pool.webp",
-    "prompt": "A secluded waterfall cascading into a moss-covered pool deep within a temperate rainforest. Mist hangs heavy in the air, obscuring the surrounding foliage. Rendered in a monochromatic palette of blues and greens with a hint of orange, with subtle shifts in tone to suggest depth and texture. Evokes a sense of tranquility and hidden mystery. --ar 3:4 --profile 362c2i1 s5mpvm3 892ua48 llzup9v u1yscdb f31jlp1 6pktpka 8hhmjfp fey4r6j 5uz2kfv 2hwt1bg z5cd14f w6z9nwr aapeo7t klxqom5 eynj9qn tkxiiz4 dbkgol8 elwgxit t5cdf2v sf5lk2z 9nv6snq jk7jdw4 dc6okxb 827b1ig yljbrjx wsakreq pz8oy84 yagbqan 6lf6sa2 ufpt5t5 --v 8.1"
+    "prompt": "A secluded waterfall cascading into a moss-covered pool deep within a temperate rainforest. Mist hangs heavy in the air, obscuring the surrounding foliage. Rendered in a monochromatic palette of blues and greens with a hint of orange, with subtle shifts in tone to suggest depth and texture. Evokes a sense of tranquility and hidden mystery. --ar 3:4 --profile 362c2i1 s5mpvm3 892ua48 llzup9v u1yscdb f31jlp1 6pktpka 8hhmjfp fey4r6j 5uz2kfv 2hwt1bg z5cd14f w6z9nwr aapeo7t klxqom5 eynj9qn tkxiiz4 dbkgol8 elwgxit t5cdf2v sf5lk2z 9nv6snq jk7jdw4 dc6okxb 827b1ig yljbrjx wsakreq pz8oy84 yagbqan 6lf6sa2 ufpt5t5 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-secluded-waterfall-cascading-into-moss-covered-pool.webp"
   },
   {
     "id": "mj-unique-outdoor-sofa-color-fabric-sits-amidst",
@@ -679,7 +725,8 @@
     "tags": [],
     "author": "@ruyterbarretto",
     "localPreview": "./assets/previews/mj-unique-outdoor-sofa-color-fabric-sits-amidst.webp",
-    "prompt": "a unique outdoor sofa in [COLOR] fabric, sits amidst a field of blooming wildflowers. the sofa features soft, light colored cushioning and several [COLOR]-toned pillows. the flowers carpeting the ground are predominantly [COLOR] shades wildflowers, scattered across rolling green hills. in the far background, a tranquil body of water is visible under a sky that transitions from pale pink to light blue, suggesting either dawn or dusk. --ar 9:16 --raw --profile 6za18wv --stylize 50 --v 8.1"
+    "prompt": "a unique outdoor sofa in [COLOR] fabric, sits amidst a field of blooming wildflowers. the sofa features soft, light colored cushioning and several [COLOR]-toned pillows. the flowers carpeting the ground are predominantly [COLOR] shades wildflowers, scattered across rolling green hills. in the far background, a tranquil body of water is visible under a sky that transitions from pale pink to light blue, suggesting either dawn or dusk. --ar 9:16 --raw --profile 6za18wv --stylize 50 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-unique-outdoor-sofa-color-fabric-sits-amidst.webp"
   },
   {
     "id": "mj-beautiful-young-adults-enjoying-breakfast-sunlit-balcony",
@@ -693,7 +740,8 @@
     "tags": [],
     "author": "@tisch_eins",
     "localPreview": "./assets/previews/mj-beautiful-young-adults-enjoying-breakfast-sunlit-balcony.webp",
-    "prompt": "Beautiful young adults enjoying breakfast on a sunlit balcony, happy faces, relaxed flirtatious poses, croissant on a small plate, fresh berries, orange juice, ceramic coffee cups, linen napkin lifted slightly by a light breeze, city rooftops beyond the railing touched by sunrise, tasteful fitted morning outfits, natural skin and fabric texture, editorial food and lifestyle composition, uplifting morning atmosphere --ar 4:5 --v 8.1"
+    "prompt": "Beautiful young adults enjoying breakfast on a sunlit balcony, happy faces, relaxed flirtatious poses, croissant on a small plate, fresh berries, orange juice, ceramic coffee cups, linen napkin lifted slightly by a light breeze, city rooftops beyond the railing touched by sunrise, tasteful fitted morning outfits, natural skin and fabric texture, editorial food and lifestyle composition, uplifting morning atmosphere --ar 4:5 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-beautiful-young-adults-enjoying-breakfast-sunlit-balcony.webp"
   },
   {
     "id": "mj-step1-midjourney-v8-1-prompt-additional-refs",
@@ -707,7 +755,8 @@
     "tags": [],
     "author": "@0xInk_",
     "localPreview": "./assets/previews/mj-step1-midjourney-v8-1-prompt-additional-refs.webp",
-    "prompt": "Step1\n\nMidjourney V8.1 prompt + additional refs\n\nExtreme low angle looking up, a young woman taking a selfie with one arm extended toward camera gripping the phone, fisheye perspective from below - her hand and forearm huge in the foreground distorted by the lens. Short choppy silver blue hair with messy bangs falling over her forehead, dark skin, looking down at camera with a confident expression. White cropped baby tee with a small graphic print tied in a knot at the front showing midriff, belly button piercing, white string bikini bottoms. Free hand resting on her hip. Clean white background. Fashion editorial illustration - bold confident ink linework, painterly flat color, no cartoon effects, no motion blur, no speed lines. Scribble hatching in shadows under her chin, on her neck, on the underside of her extended arm, in the fabric knot folds, under the t-shirt hem. Thick silhouette outlines varying with pen pressure on hair edges, t-shirt knot, bikini strings, extended fingers gripping phone. Flat color planes on white fabric with warm cream shadow value cuts, no blending. Dark skin as flat warm brown tone with deeper cooler shadow planes. Muted desaturated palette - white, silver blue hair, warm brown skin. High contrast front studio lighting. Film grain. Craig McDean/Willy Vanderperre editorial reinterpreted as hand painted illustration with 3D volume. --ar 58:77 --stylize 250 --v 8.1"
+    "prompt": "Step1\n\nMidjourney V8.1 prompt + additional refs\n\nExtreme low angle looking up, a young woman taking a selfie with one arm extended toward camera gripping the phone, fisheye perspective from below - her hand and forearm huge in the foreground distorted by the lens. Short choppy silver blue hair with messy bangs falling over her forehead, dark skin, looking down at camera with a confident expression. White cropped baby tee with a small graphic print tied in a knot at the front showing midriff, belly button piercing, white string bikini bottoms. Free hand resting on her hip. Clean white background. Fashion editorial illustration - bold confident ink linework, painterly flat color, no cartoon effects, no motion blur, no speed lines. Scribble hatching in shadows under her chin, on her neck, on the underside of her extended arm, in the fabric knot folds, under the t-shirt hem. Thick silhouette outlines varying with pen pressure on hair edges, t-shirt knot, bikini strings, extended fingers gripping phone. Flat color planes on white fabric with warm cream shadow value cuts, no blending. Dark skin as flat warm brown tone with deeper cooler shadow planes. Muted desaturated palette - white, silver blue hair, warm brown skin. High contrast front studio lighting. Film grain. Craig McDean/Willy Vanderperre editorial reinterpreted as hand painted illustration with 3D volume. --ar 58:77 --stylize 250 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-step1-midjourney-v8-1-prompt-additional-refs.webp"
   },
   {
     "id": "mj-cinematic-realistic-serene-moonlight-dusk-eerie-clouds",
@@ -721,7 +770,8 @@
     "tags": [],
     "author": "@deebeeeff",
     "localPreview": "./assets/previews/mj-cinematic-realistic-serene-moonlight-dusk-eerie-clouds.webp",
-    "prompt": "Cinematic, realistic. Serene. Moonlight. Dusk. Eerie clouds. Wide shot. Unsplash, photo, photorealistic 3d render. Fujifilm superia x-tra. 20mm. \"the grand entrance to a royal estate. The gates stand open wide, and the gardens expand on either side of the great hall\" --ar 4:3 --v 8.1"
+    "prompt": "Cinematic, realistic. Serene. Moonlight. Dusk. Eerie clouds. Wide shot. Unsplash, photo, photorealistic 3d render. Fujifilm superia x-tra. 20mm. \"the grand entrance to a royal estate. The gates stand open wide, and the gardens expand on either side of the great hall\" --ar 4:3 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-cinematic-realistic-serene-moonlight-dusk-eerie-clouds.webp"
   },
   {
     "id": "mj-create-highly-detailed-3d-gaming-character-out",
@@ -735,7 +785,8 @@
     "tags": [],
     "author": "@mdmadeit",
     "localPreview": "./assets/previews/mj-create-highly-detailed-3d-gaming-character-out.webp",
-    "prompt": "create a highly detailed 3d gaming character out of a AAA fighting game of Michael Jackson wearing a black jacket, black fedora, and high water black slacks, and Prince on a white screen posed as if they were about to fight facing each other, full body --ar 16:9 --v 8.1 --profile i7hfbz3"
+    "prompt": "create a highly detailed 3d gaming character out of a AAA fighting game of Michael Jackson wearing a black jacket, black fedora, and high water black slacks, and Prince on a white screen posed as if they were about to fight facing each other, full body --ar 16:9 --v 8.1 --profile i7hfbz3",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-create-highly-detailed-3d-gaming-character-out.webp"
   },
   {
     "id": "mj-cottagecore-california-plein-air-peaceful-watercolor-narrow",
@@ -749,7 +800,8 @@
     "tags": [],
     "author": "@deebeeeff",
     "localPreview": "./assets/previews/mj-cottagecore-california-plein-air-peaceful-watercolor-narrow.webp",
-    "prompt": "Cottagecore. California plein air. Peaceful. Watercolor. Narrow brush, detailed, wet, vignette. Warm firelight. Dusk. A fire in a stone fireplace --ar 3:2 --v 8.1"
+    "prompt": "Cottagecore. California plein air. Peaceful. Watercolor. Narrow brush, detailed, wet, vignette. Warm firelight. Dusk. A fire in a stone fireplace --ar 3:2 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-cottagecore-california-plein-air-peaceful-watercolor-narrow.webp"
   },
   {
     "id": "mj-black-amp-white-gore-punk-black-white",
@@ -763,7 +815,8 @@
     "tags": [],
     "author": "@texasdutch1",
     "localPreview": "./assets/previews/mj-black-amp-white-gore-punk-black-white.webp",
-    "prompt": "Black&amp; White gore punk.\n\nA black and white dragon , blending styles of gorepunk and chiaroscuro for dramatic and bold contrasts. Incorporate a hint of sepia for a vintage feel --ar 4:5 --v 8.1\n\nShow me your Dragons !"
+    "prompt": "Black&amp; White gore punk.\n\nA black and white dragon , blending styles of gorepunk and chiaroscuro for dramatic and bold contrasts. Incorporate a hint of sepia for a vintage feel --ar 4:5 --v 8.1\n\nShow me your Dragons !",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-black-amp-white-gore-punk-black-white.webp"
   },
   {
     "id": "mj-studio-product-reflection-midjourney-v7-v8-product",
@@ -777,7 +830,8 @@
     "tags": [],
     "author": "@AllaAisling",
     "localPreview": "./assets/previews/mj-studio-product-reflection-midjourney-v7-v8-product.webp",
-    "prompt": "Studio: Product Reflection with Midjourney v7 and v8\n\n[PRODUCT] on perfect water mirror surface, millimetre of still water, reflection pixel-perfect, overcast diffused sky creating tonal subtlety, zen minimalism, infinite depth illusion, editorial calm.\n\nStylization 100, no --p used, --ar 4:3"
+    "prompt": "Studio: Product Reflection with Midjourney v7 and v8\n\n[PRODUCT] on perfect water mirror surface, millimetre of still water, reflection pixel-perfect, overcast diffused sky creating tonal subtlety, zen minimalism, infinite depth illusion, editorial calm.\n\nStylization 100, no --p used, --ar 4:3",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-studio-product-reflection-midjourney-v7-v8-product.webp"
   },
   {
     "id": "mj-studio-product-elemental-lifestyle-midjourney-v7-v8",
@@ -791,7 +845,8 @@
     "tags": [],
     "author": "@AllaAisling",
     "localPreview": "./assets/previews/mj-studio-product-elemental-lifestyle-midjourney-v7-v8.webp",
-    "prompt": "Studio: Product Elemental Lifestyle, with Midjourney v7 and v8\n\n[PRODUCT] half-buried in [volcanic black sand, white quartz sand, terracotta desert earth, etc.], horizon behind, elemental provenance narrative, wide angle close-focus, organic raw material implied.\n\nStylization 100, no --p used, --ar 4:3"
+    "prompt": "Studio: Product Elemental Lifestyle, with Midjourney v7 and v8\n\n[PRODUCT] half-buried in [volcanic black sand, white quartz sand, terracotta desert earth, etc.], horizon behind, elemental provenance narrative, wide angle close-focus, organic raw material implied.\n\nStylization 100, no --p used, --ar 4:3",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-studio-product-elemental-lifestyle-midjourney-v7-v8.webp"
   },
   {
     "id": "mj-object-faberge-egg-material-jewels-precious-metals",
@@ -805,7 +860,8 @@
     "tags": [],
     "author": "@deebeeeff",
     "localPreview": "./assets/previews/mj-object-faberge-egg-material-jewels-precious-metals.webp",
-    "prompt": "OBJECT=a Faberge Egg\nMATERIAL=jewels and precious metals CONNECTOR_INSTRUCTION=in BASE_MATERIAL=a white ceramic egg cup on a small sunny kitchen table\n\nCreate an image of a [OBJECT], made entirely of different types of [MATERIAL], using the various natural colors of the [MATERIAL] to create the [OBJECT]'s beautiful patterns. Do not use any painted colors or other items to create the [OBJECT]. Place the finished [OBJECT][CONNECTOR_INSTRUCTION] a [BASE_MATERIAL] base, as a display piece. --ar 9:16 --ar 9:16 --raw --stylize 0 --v 8"
+    "prompt": "OBJECT=a Faberge Egg\nMATERIAL=jewels and precious metals CONNECTOR_INSTRUCTION=in BASE_MATERIAL=a white ceramic egg cup on a small sunny kitchen table\n\nCreate an image of a [OBJECT], made entirely of different types of [MATERIAL], using the various natural colors of the [MATERIAL] to create the [OBJECT]'s beautiful patterns. Do not use any painted colors or other items to create the [OBJECT]. Place the finished [OBJECT][CONNECTOR_INSTRUCTION] a [BASE_MATERIAL] base, as a display piece. --ar 9:16 --ar 9:16 --raw --stylize 0 --v 8",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-object-faberge-egg-material-jewels-precious-metals.webp"
   },
   {
     "id": "mj-incarnadine-ar-4-5-v-8-1",
@@ -819,7 +875,8 @@
     "tags": [],
     "author": "@tisch_eins",
     "localPreview": "./assets/previews/mj-incarnadine-ar-4-5-v-8-1.webp",
-    "prompt": "Incarnadine --ar 4:5 --v 8.1"
+    "prompt": "Incarnadine --ar 4:5 --v 8.1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-incarnadine-ar-4-5-v-8-1.webp"
   },
   {
     "id": "mj-juemare-gosh-i-remember-this-here-is",
@@ -833,7 +890,8 @@
     "tags": [],
     "author": "@deebeeeff",
     "localPreview": "./assets/previews/mj-juemare-gosh-i-remember-this-here-is.webp",
-    "prompt": "A kitsune fox: Kitsune art features the mythical Japanese nine-tailed fox, symbolizing intelligence, magic, and shape-shifting abilities. These artworks often depict graceful, spiritual foxes with multiple tails in enchanted, autumnal, or traditional Japanese settings, often incorporating elements like foxfire, masks, and jewels. Popular styles include digital fantasy, anime, and minimalist, with themes of transformation, folklore, and divinity. --ar 3:4 --profile 9nv6snq dmnc3tf nj4ajrt 362c2i1 dbkgol8 6lf6sa2 yagbqan 827b1ig 5uz2kfv 8hhmjfp eynj9qn fey4r6j klxqom5 f31jlp1"
+    "prompt": "A kitsune fox: Kitsune art features the mythical Japanese nine-tailed fox, symbolizing intelligence, magic, and shape-shifting abilities. These artworks often depict graceful, spiritual foxes with multiple tails in enchanted, autumnal, or traditional Japanese settings, often incorporating elements like foxfire, masks, and jewels. Popular styles include digital fantasy, anime, and minimalist, with themes of transformation, folklore, and divinity. --ar 3:4 --profile 9nv6snq dmnc3tf nj4ajrt 362c2i1 dbkgol8 6lf6sa2 yagbqan 827b1ig 5uz2kfv 8hhmjfp eynj9qn fey4r6j klxqom5 f31jlp1",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-juemare-gosh-i-remember-this-here-is.webp"
   },
   {
     "id": "mj-midjourney-dark-fantasy-art-nouveau-fantastic-realism",
@@ -847,7 +905,8 @@
     "tags": [],
     "author": "@deebeeeff",
     "localPreview": "./assets/previews/mj-midjourney-dark-fantasy-art-nouveau-fantastic-realism.webp",
-    "prompt": "Dark fantasy. Art nouveau. Fantastic realism. Mysterious. Oil paint. On canvas. Dragon --ar 3:4 --profile 36hsqnh yagbqan 6lf6sa2 dbkgol8 --v 7"
+    "prompt": "Dark fantasy. Art nouveau. Fantastic realism. Mysterious. Oil paint. On canvas. Dragon --ar 3:4 --profile 36hsqnh yagbqan 6lf6sa2 dbkgol8 --v 7",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-midjourney-dark-fantasy-art-nouveau-fantastic-realism.webp"
   },
   {
     "id": "mj-serene-mountain-lake-oil-painting-golden-hour",
@@ -861,6 +920,7 @@
     "tags": [],
     "author": "@MarcusDJohnson7",
     "localPreview": "./assets/previews/mj-serene-mountain-lake-oil-painting-golden-hour.webp",
-    "prompt": "'serene mountain lake, oil painting, golden hour'. It spits four variants. Upscale with U1-U4 buttons, vary via V1-V4. Tweak with --ar 16:9 for widescreen, --v 6 for newest engine, --stylize 600 for artfulnes..."
+    "prompt": "'serene mountain lake, oil painting, golden hour'. It spits four variants. Upscale with U1-U4 buttons, vary via V1-V4. Tweak with --ar 16:9 for widescreen, --v 6 for newest engine, --stylize 600 for artfulnes...",
+    "mediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-serene-mountain-lake-oil-painting-golden-hour.webp"
   }
 ]

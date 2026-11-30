@@ -1,6 +1,6 @@
 # Colossal Cosmic Eye Floating Above Surreal Fantasy
 
-<img src="../assets/previews/mj-colossal-cosmic-eye-floating-above-surreal-fantasy.webp" alt="Colossal Cosmic Eye Floating Above Surreal Fantasy" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-colossal-cosmic-eye-floating-above-surreal-fantasy.webp" alt="Colossal Cosmic Eye Floating Above Surreal Fantasy" width="720" />
 
 ## Metadata
 

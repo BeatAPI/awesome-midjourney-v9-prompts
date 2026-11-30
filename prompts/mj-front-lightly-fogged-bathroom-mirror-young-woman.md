@@ -1,6 +1,6 @@
 # Front Lightly Fogged Bathroom Mirror Young Woman
 
-<img src="../assets/previews/mj-front-lightly-fogged-bathroom-mirror-young-woman.webp" alt="Front Lightly Fogged Bathroom Mirror Young Woman" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-front-lightly-fogged-bathroom-mirror-young-woman.webp" alt="Front Lightly Fogged Bathroom Mirror Young Woman" width="720" />
 
 ## Metadata
 

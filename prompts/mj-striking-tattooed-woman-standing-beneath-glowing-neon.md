@@ -1,6 +1,6 @@
 # Striking Tattooed Woman Standing Beneath Glowing Neon
 
-<img src="../assets/previews/mj-striking-tattooed-woman-standing-beneath-glowing-neon.webp" alt="Striking Tattooed Woman Standing Beneath Glowing Neon" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-striking-tattooed-woman-standing-beneath-glowing-neon.webp" alt="Striking Tattooed Woman Standing Beneath Glowing Neon" width="720" />
 
 ## Metadata
 

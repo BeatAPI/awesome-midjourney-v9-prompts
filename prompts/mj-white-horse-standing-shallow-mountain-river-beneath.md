@@ -1,6 +1,6 @@
 # White Horse Standing Shallow Mountain River Beneath
 
-<img src="../assets/previews/mj-white-horse-standing-shallow-mountain-river-beneath.webp" alt="White Horse Standing Shallow Mountain River Beneath" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-white-horse-standing-shallow-mountain-river-beneath.webp" alt="White Horse Standing Shallow Mountain River Beneath" width="720" />
 
 ## Metadata
 

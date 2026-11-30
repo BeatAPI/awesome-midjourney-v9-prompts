@@ -1,6 +1,6 @@
 # Midjourney Cillian Murphy 35Mm Duotone Photo Cillian
 
-<img src="../assets/previews/mj-midjourney-cillian-murphy-35mm-duotone-photo-cillian.webp" alt="Midjourney Cillian Murphy 35Mm Duotone Photo Cillian" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-midjourney-cillian-murphy-35mm-duotone-photo-cillian.webp" alt="Midjourney Cillian Murphy 35Mm Duotone Photo Cillian" width="720" />
 
 ## Metadata
 

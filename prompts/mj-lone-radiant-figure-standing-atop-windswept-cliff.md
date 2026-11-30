@@ -1,6 +1,6 @@
 # Lone Radiant Figure Standing Atop Windswept Cliff
 
-<img src="../assets/previews/mj-lone-radiant-figure-standing-atop-windswept-cliff.webp" alt="Lone Radiant Figure Standing Atop Windswept Cliff" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-lone-radiant-figure-standing-atop-windswept-cliff.webp" alt="Lone Radiant Figure Standing Atop Windswept Cliff" width="720" />
 
 ## Metadata
 

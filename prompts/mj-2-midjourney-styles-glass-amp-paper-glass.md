@@ -1,6 +1,6 @@
 # 2 Midjourney Styles Glass Amp Paper Glass
 
-<img src="../assets/previews/mj-2-midjourney-styles-glass-amp-paper-glass.webp" alt="2 Midjourney Styles Glass Amp Paper Glass" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-2-midjourney-styles-glass-amp-paper-glass.webp" alt="2 Midjourney Styles Glass Amp Paper Glass" width="720" />
 
 ## Metadata
 

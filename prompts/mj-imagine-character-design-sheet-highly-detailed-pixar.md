@@ -1,6 +1,6 @@
 # Imagine Character Design Sheet Highly Detailed Pixar
 
-<img src="../assets/previews/mj-imagine-character-design-sheet-highly-detailed-pixar.webp" alt="Imagine Character Design Sheet Highly Detailed Pixar" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-imagine-character-design-sheet-highly-detailed-pixar.webp" alt="Imagine Character Design Sheet Highly Detailed Pixar" width="720" />
 
 ## Metadata
 

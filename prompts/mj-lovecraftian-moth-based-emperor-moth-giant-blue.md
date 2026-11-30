@@ -1,6 +1,6 @@
 # Lovecraftian Moth Based Emperor Moth Giant Blue
 
-<img src="../assets/previews/mj-lovecraftian-moth-based-emperor-moth-giant-blue.webp" alt="Lovecraftian Moth Based Emperor Moth Giant Blue" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-lovecraftian-moth-based-emperor-moth-giant-blue.webp" alt="Lovecraftian Moth Based Emperor Moth Giant Blue" width="720" />
 
 ## Metadata
 

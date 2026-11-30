@@ -1,6 +1,6 @@
 # Pug Sitting Still Busy Subway Train While
 
-<img src="../assets/previews/mj-pug-sitting-still-busy-subway-train-while.webp" alt="Pug Sitting Still Busy Subway Train While" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-pug-sitting-still-busy-subway-train-while.webp" alt="Pug Sitting Still Busy Subway Train While" width="720" />
 
 ## Metadata
 

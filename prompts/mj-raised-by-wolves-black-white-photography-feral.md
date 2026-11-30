@@ -1,6 +1,6 @@
 # Raised By Wolves Black White Photography Feral
 
-<img src="../assets/previews/mj-raised-by-wolves-black-white-photography-feral.webp" alt="Raised By Wolves Black White Photography Feral" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-raised-by-wolves-black-white-photography-feral.webp" alt="Raised By Wolves Black White Photography Feral" width="720" />
 
 ## Metadata
 

@@ -1,6 +1,6 @@
 # Cinematic Realistic Serene Moonlight Dusk Eerie Clouds
 
-<img src="../assets/previews/mj-cinematic-realistic-serene-moonlight-dusk-eerie-clouds.webp" alt="Cinematic Realistic Serene Moonlight Dusk Eerie Clouds" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-cinematic-realistic-serene-moonlight-dusk-eerie-clouds.webp" alt="Cinematic Realistic Serene Moonlight Dusk Eerie Clouds" width="720" />
 
 ## Metadata
 

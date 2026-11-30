@@ -1,6 +1,6 @@
 # Share Ottoman Empire C 30 Ar 2
 
-<img src="../assets/previews/mj-share-ottoman-empire-c-30-ar-2.webp" alt="Share Ottoman Empire C 30 Ar 2" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-share-ottoman-empire-c-30-ar-2.webp" alt="Share Ottoman Empire C 30 Ar 2" width="720" />
 
 ## Metadata
 

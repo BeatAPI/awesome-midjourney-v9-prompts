@@ -1,6 +1,6 @@
 # Realistic Skin Camera Lens Light Midjourney 8
 
-<img src="../assets/previews/mj-realistic-skin-camera-lens-light-midjourney-8.webp" alt="Realistic Skin Camera Lens Light Midjourney 8" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-realistic-skin-camera-lens-light-midjourney-8.webp" alt="Realistic Skin Camera Lens Light Midjourney 8" width="720" />
 
 ## Metadata
 

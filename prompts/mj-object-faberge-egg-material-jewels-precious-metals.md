@@ -1,6 +1,6 @@
 # Object Faberge Egg Material Jewels Precious Metals
 
-<img src="../assets/previews/mj-object-faberge-egg-material-jewels-precious-metals.webp" alt="Object Faberge Egg Material Jewels Precious Metals" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-object-faberge-egg-material-jewels-precious-metals.webp" alt="Object Faberge Egg Material Jewels Precious Metals" width="720" />
 
 ## Metadata
 

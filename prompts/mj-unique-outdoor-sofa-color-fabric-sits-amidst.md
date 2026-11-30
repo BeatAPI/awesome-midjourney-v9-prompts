@@ -1,6 +1,6 @@
 # Unique Outdoor Sofa Color Fabric Sits Amidst
 
-<img src="../assets/previews/mj-unique-outdoor-sofa-color-fabric-sits-amidst.webp" alt="Unique Outdoor Sofa Color Fabric Sits Amidst" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-unique-outdoor-sofa-color-fabric-sits-amidst.webp" alt="Unique Outdoor Sofa Color Fabric Sits Amidst" width="720" />
 
 ## Metadata
 

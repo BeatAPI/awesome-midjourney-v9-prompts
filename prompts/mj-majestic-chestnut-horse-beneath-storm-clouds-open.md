@@ -1,6 +1,6 @@
 # Majestic Chestnut Horse Beneath Storm Clouds Open
 
-<img src="../assets/previews/mj-majestic-chestnut-horse-beneath-storm-clouds-open.webp" alt="Majestic Chestnut Horse Beneath Storm Clouds Open" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-majestic-chestnut-horse-beneath-storm-clouds-open.webp" alt="Majestic Chestnut Horse Beneath Storm Clouds Open" width="720" />
 
 ## Metadata
 

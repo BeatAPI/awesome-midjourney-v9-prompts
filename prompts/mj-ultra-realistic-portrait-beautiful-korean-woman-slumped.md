@@ -1,6 +1,6 @@
 # Ultra Realistic Portrait Beautiful Korean Woman Slumped
 
-<img src="../assets/previews/mj-ultra-realistic-portrait-beautiful-korean-woman-slumped.webp" alt="Ultra Realistic Portrait Beautiful Korean Woman Slumped" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-ultra-realistic-portrait-beautiful-korean-woman-slumped.webp" alt="Ultra Realistic Portrait Beautiful Korean Woman Slumped" width="720" />
 
 ## Metadata
 

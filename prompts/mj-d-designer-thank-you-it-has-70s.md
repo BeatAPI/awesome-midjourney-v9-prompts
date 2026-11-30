@@ -1,6 +1,6 @@
 # D Designer Thank You It Has 70S
 
-<img src="../assets/previews/mj-d-designer-thank-you-it-has-70s.webp" alt="D Designer Thank You It Has 70S" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-d-designer-thank-you-it-has-70s.webp" alt="D Designer Thank You It Has 70S" width="720" />
 
 ## Metadata
 

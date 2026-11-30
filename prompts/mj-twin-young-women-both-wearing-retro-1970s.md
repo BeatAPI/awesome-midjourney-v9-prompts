@@ -1,6 +1,6 @@
 # Twin Young Women Both Wearing Retro 1970S
 
-<img src="../assets/previews/mj-twin-young-women-both-wearing-retro-1970s.webp" alt="Twin Young Women Both Wearing Retro 1970S" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-twin-young-women-both-wearing-retro-1970s.webp" alt="Twin Young Women Both Wearing Retro 1970S" width="720" />
 
 ## Metadata
 

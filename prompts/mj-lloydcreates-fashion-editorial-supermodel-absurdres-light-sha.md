@@ -1,6 +1,6 @@
 # Lloydcreates Fashion Editorial Supermodel Absurdres Light Shadow
 
-<img src="../assets/previews/mj-lloydcreates-fashion-editorial-supermodel-absurdres-light-sha.webp" alt="Lloydcreates Fashion Editorial Supermodel Absurdres Light Shadow" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-lloydcreates-fashion-editorial-supermodel-absurdres-light-sha.webp" alt="Lloydcreates Fashion Editorial Supermodel Absurdres Light Shadow" width="720" />
 
 ## Metadata
 

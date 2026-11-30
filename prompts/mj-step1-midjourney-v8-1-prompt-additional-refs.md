@@ -1,6 +1,6 @@
 # Step1 Midjourney V8 1 Prompt Additional Refs
 
-<img src="../assets/previews/mj-step1-midjourney-v8-1-prompt-additional-refs.webp" alt="Step1 Midjourney V8 1 Prompt Additional Refs" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-step1-midjourney-v8-1-prompt-additional-refs.webp" alt="Step1 Midjourney V8 1 Prompt Additional Refs" width="720" />
 
 ## Metadata
 

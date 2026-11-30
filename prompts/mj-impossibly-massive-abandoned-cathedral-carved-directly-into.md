@@ -1,6 +1,6 @@
 # Impossibly Massive Abandoned Cathedral Carved Directly Into
 
-<img src="../assets/previews/mj-impossibly-massive-abandoned-cathedral-carved-directly-into.webp" alt="Impossibly Massive Abandoned Cathedral Carved Directly Into" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-impossibly-massive-abandoned-cathedral-carved-directly-into.webp" alt="Impossibly Massive Abandoned Cathedral Carved Directly Into" width="720" />
 
 ## Metadata
 

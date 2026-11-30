@@ -1,6 +1,6 @@
 # Incarnadine Ar 4 5 V 8 1
 
-<img src="../assets/previews/mj-incarnadine-ar-4-5-v-8-1.webp" alt="Incarnadine Ar 4 5 V 8 1" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-incarnadine-ar-4-5-v-8-1.webp" alt="Incarnadine Ar 4 5 V 8 1" width="720" />
 
 ## Metadata
 

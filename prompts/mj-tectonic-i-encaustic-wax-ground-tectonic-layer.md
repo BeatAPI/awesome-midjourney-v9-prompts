@@ -1,6 +1,6 @@
 # Tectonic I Encaustic Wax Ground Tectonic Layer
 
-<img src="../assets/previews/mj-tectonic-i-encaustic-wax-ground-tectonic-layer.webp" alt="Tectonic I Encaustic Wax Ground Tectonic Layer" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-tectonic-i-encaustic-wax-ground-tectonic-layer.webp" alt="Tectonic I Encaustic Wax Ground Tectonic Layer" width="720" />
 
 ## Metadata
 

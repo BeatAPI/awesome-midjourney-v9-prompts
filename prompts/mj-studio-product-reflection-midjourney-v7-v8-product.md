@@ -1,6 +1,6 @@
 # Studio Product Reflection Midjourney V7 V8 Product
 
-<img src="../assets/previews/mj-studio-product-reflection-midjourney-v7-v8-product.webp" alt="Studio Product Reflection Midjourney V7 V8 Product" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-studio-product-reflection-midjourney-v7-v8-product.webp" alt="Studio Product Reflection Midjourney V7 V8 Product" width="720" />
 
 ## Metadata
 

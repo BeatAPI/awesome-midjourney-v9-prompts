@@ -1,6 +1,6 @@
 # Israa Ali2077 Thank You Prompt Midjourney V8
 
-<img src="../assets/previews/mj-israa-ali2077-thank-you-prompt-midjourney-v8.webp" alt="Israa Ali2077 Thank You Prompt Midjourney V8" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-israa-ali2077-thank-you-prompt-midjourney-v8.webp" alt="Israa Ali2077 Thank You Prompt Midjourney V8" width="720" />
 
 ## Metadata
 

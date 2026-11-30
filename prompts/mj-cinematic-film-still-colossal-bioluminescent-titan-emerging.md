@@ -1,6 +1,6 @@
 # Cinematic Film Still Colossal Bioluminescent Titan Emerging
 
-<img src="../assets/previews/mj-cinematic-film-still-colossal-bioluminescent-titan-emerging.webp" alt="Cinematic Film Still Colossal Bioluminescent Titan Emerging" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-cinematic-film-still-colossal-bioluminescent-titan-emerging.webp" alt="Cinematic Film Still Colossal Bioluminescent Titan Emerging" width="720" />
 
 ## Metadata
 

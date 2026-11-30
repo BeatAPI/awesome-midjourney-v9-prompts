@@ -1,6 +1,6 @@
 # I M Continuing My Daily Sharing Excellent
 
-<img src="../assets/previews/mj-i-m-continuing-my-daily-sharing-excellent.webp" alt="I M Continuing My Daily Sharing Excellent" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-i-m-continuing-my-daily-sharing-excellent.webp" alt="I M Continuing My Daily Sharing Excellent" width="720" />
 
 ## Metadata
 

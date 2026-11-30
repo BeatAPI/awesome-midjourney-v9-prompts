@@ -1,6 +1,6 @@
 # Tulip Glossy Brush Strokes Low Angle Shot
 
-<img src="../assets/previews/mj-tulip-glossy-brush-strokes-low-angle-shot.webp" alt="Tulip Glossy Brush Strokes Low Angle Shot" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-tulip-glossy-brush-strokes-low-angle-shot.webp" alt="Tulip Glossy Brush Strokes Low Angle Shot" width="720" />
 
 ## Metadata
 

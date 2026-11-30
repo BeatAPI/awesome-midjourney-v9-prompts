@@ -1,6 +1,6 @@
 # Midjourney 8 1 Dark Fantasy Art Nouveau
 
-<img src="../assets/previews/mj-midjourney-8-1-dark-fantasy-art-nouveau.webp" alt="Midjourney 8 1 Dark Fantasy Art Nouveau" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-midjourney-8-1-dark-fantasy-art-nouveau.webp" alt="Midjourney 8 1 Dark Fantasy Art Nouveau" width="720" />
 
 ## Metadata
 

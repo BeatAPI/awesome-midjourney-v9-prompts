@@ -1,6 +1,6 @@
 # Juemare Gosh I Remember This Here Is
 
-<img src="../assets/previews/mj-juemare-gosh-i-remember-this-here-is.webp" alt="Juemare Gosh I Remember This Here Is" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-juemare-gosh-i-remember-this-here-is.webp" alt="Juemare Gosh I Remember This Here Is" width="720" />
 
 ## Metadata
 

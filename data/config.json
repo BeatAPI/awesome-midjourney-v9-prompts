@@ -161,5 +161,6 @@
       "若需代码/API 自动化批量生成，去掉 `--v` 参数后可直接传入 [BeatAPI 生图 API](https://beatapi.io/zh/model?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) 对比效果与成本。"
     ],
     "credits": "全部 60 张预览图均自托管在本仓库内并保留原作者署名，无外部图床链接。与 Midjourney, Inc. 无隶属关系，详见 [LICENSE.md](./LICENSE.md)。"
-  }
+  },
+  "heroMediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/readme-hero.webp"
 }

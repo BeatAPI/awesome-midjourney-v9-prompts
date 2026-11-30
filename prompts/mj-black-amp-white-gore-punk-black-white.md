@@ -1,6 +1,6 @@
 # Black Amp White Gore Punk Black White
 
-<img src="../assets/previews/mj-black-amp-white-gore-punk-black-white.webp" alt="Black Amp White Gore Punk Black White" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-black-amp-white-gore-punk-black-white.webp" alt="Black Amp White Gore Punk Black White" width="720" />
 
 ## Metadata
 

@@ -1,6 +1,6 @@
 # Mesmerizing Da De Los Muertos Celebration Unfolding
 
-<img src="../assets/previews/mj-mesmerizing-da-de-los-muertos-celebration-unfolding.webp" alt="Mesmerizing Da De Los Muertos Celebration Unfolding" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-mesmerizing-da-de-los-muertos-celebration-unfolding.webp" alt="Mesmerizing Da De Los Muertos Celebration Unfolding" width="720" />
 
 ## Metadata
 

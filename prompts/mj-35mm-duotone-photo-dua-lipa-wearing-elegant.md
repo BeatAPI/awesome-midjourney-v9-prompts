@@ -1,6 +1,6 @@
 # 35Mm Duotone Photo Dua Lipa Wearing Elegant
 
-<img src="../assets/previews/mj-35mm-duotone-photo-dua-lipa-wearing-elegant.webp" alt="35Mm Duotone Photo Dua Lipa Wearing Elegant" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-35mm-duotone-photo-dua-lipa-wearing-elegant.webp" alt="35Mm Duotone Photo Dua Lipa Wearing Elegant" width="720" />
 
 ## Metadata
 

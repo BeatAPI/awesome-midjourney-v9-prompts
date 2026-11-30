@@ -1,6 +1,6 @@
 # Share Midjourney V8 1 Impossibly Intricate Spider
 
-<img src="../assets/previews/mj-share-midjourney-v8-1-impossibly-intricate-spider.webp" alt="Share Midjourney V8 1 Impossibly Intricate Spider" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-share-midjourney-v8-1-impossibly-intricate-spider.webp" alt="Share Midjourney V8 1 Impossibly Intricate Spider" width="720" />
 
 ## Metadata
 

@@ -1,6 +1,6 @@
 # Midjourney Dark Fantasy Art Nouveau Fantastic Realism
 
-<img src="../assets/previews/mj-midjourney-dark-fantasy-art-nouveau-fantastic-realism.webp" alt="Midjourney Dark Fantasy Art Nouveau Fantastic Realism" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-midjourney-dark-fantasy-art-nouveau-fantastic-realism.webp" alt="Midjourney Dark Fantasy Art Nouveau Fantastic Realism" width="720" />
 
 ## Metadata
 

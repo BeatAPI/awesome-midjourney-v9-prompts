@@ -1,6 +1,6 @@
 # Cozy Breakfast Nook Young Woman Curled Into
 
-<img src="../assets/previews/mj-cozy-breakfast-nook-young-woman-curled-into.webp" alt="Cozy Breakfast Nook Young Woman Curled Into" width="720" />
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj-cozy-breakfast-nook-young-woman-curled-into.webp" alt="Cozy Breakfast Nook Young Woman Curled Into" width="720" />
 
 ## Metadata
 
