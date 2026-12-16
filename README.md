@@ -25,16 +25,16 @@ Curated **Midjourney V9** prompts and creator-shared community outputs — showc
 
 ## Contents
 
-- [Typography & Posters](#typography-posters) (9)
-- [Thinking Mode & Concept Art](#thinking-mode-concept-art) (24)
-- [Editorial & Commercial Photography](#editorial-commercial-photography) (22)
-- [Craft Objects, Still Life & Print Artifacts](#craft-objects-still-life-print-artifacts) (9)
-- [Architecture & Interiors](#architecture-interiors) (16)
-- [Stylized & --sref Recipes](#stylized-sref-recipes) (27)
+- [Typography & Posters](#typography--posters) (9)
+- [Thinking Mode & Concept Art](#thinking-mode--concept-art) (24)
+- [Editorial & Commercial Photography](#editorial--commercial-photography) (22)
+- [Craft Objects, Still Life & Print Artifacts](#craft-objects-still-life--print-artifacts) (9)
+- [Architecture & Interiors](#architecture--interiors) (16)
+- [Stylized & --sref Recipes](#stylized----sref-recipes) (27)
 - [Browse full prompt table](./prompts/README.md) (107)
 - [How to use these prompts](#how-to-use-these-prompts)
-- [More BeatAPI Prompt & Coding Galleries](#more-beatapi-prompt-coding-galleries)
-- [Credits & License](#credits-license)
+- [More BeatAPI Prompt & Coding Galleries](#more-beatapi-prompt--coding-galleries)
+- [Credits & License](#credits--license)
 
 ## Typography & Posters
 

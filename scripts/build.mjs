@@ -14,7 +14,7 @@ function escHtml(s = '') {
 }
 
 function anchorId(s) {
-  return String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  return String(s).trim().toLowerCase().replace(/[^\p{L}\p{N}\s_-]/gu, '').replace(/ /g, '-');
 }
 
 function renderVisualGrid(items, lang) {
