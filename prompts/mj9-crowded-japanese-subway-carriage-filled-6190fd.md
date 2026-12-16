@@ -7,13 +7,12 @@
 ## Metadata
 
 - **Collection:** Awesome Midjourney V9 Prompts
-- **Category:** Stylized, --sref & --tile Recipes
+- **Category:** Stylized & --sref Recipes
 - **Model:** Midjourney V9
 - **Aspect Ratio:** 1:1
 - **Preview Dimensions:** 1024 × 1024 px (WebP)
 - **Original Creator:** [@Artedeingenio](https://x.com/Artedeingenio)
 - **Original X Post:** [View source post](https://x.com/Artedeingenio/status/2131712682612990084/photo/2)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-crowded-japanese-subway-carriage-filled-6190fd)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ a crowded Japanese subway carriage filled with wonderfully bizarre passengers, e
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

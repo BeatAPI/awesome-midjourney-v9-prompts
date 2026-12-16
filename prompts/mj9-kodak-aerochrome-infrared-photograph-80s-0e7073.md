@@ -14,7 +14,6 @@
 - **V9 Flags:** `--raw`
 - **Original Creator:** [@artlapinsch](https://x.com/artlapinsch)
 - **Original X Post:** [View source post](https://x.com/artlapinsch/status/2131441389841908129)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-kodak-aerochrome-infrared-photograph-80s-0e7073)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ kodak aerochrome infrared photograph of an 80s soccer player looking into the ca
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

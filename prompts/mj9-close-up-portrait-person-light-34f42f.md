@@ -13,7 +13,6 @@
 - **Preview Dimensions:** 896 × 1344 px (WebP)
 - **Original Creator:** [@bri_guy_ai](https://x.com/bri_guy_ai)
 - **Original X Post:** [View source post](https://x.com/bri_guy_ai/status/2132489457680924954)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-close-up-portrait-person-light-34f42f)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ a close up portrait of a person with light skin, dark braided hair, and striking
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

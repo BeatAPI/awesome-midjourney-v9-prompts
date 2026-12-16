@@ -14,7 +14,6 @@
 - **V9 Flags:** `--sref`, `--hd`, `--raw`
 - **Original Creator:** [@heathergreen](https://x.com/heathergreen)
 - **Original X Post:** [View source post](https://x.com/heathergreen/status/2132536098496876815)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-graphic-design-featuring-text-don-c392f8)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ A graphic design featuring the text "DON'T BE LIKE THE REST OF THEM DARLING" sta
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

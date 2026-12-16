@@ -13,7 +13,6 @@
 - **Preview Dimensions:** 897 × 1600 px (WebP)
 - **Original Creator:** [@themacrosift](https://x.com/themacrosift)
 - **Original X Post:** [View source post](https://x.com/themacrosift/status/2130750260935012587)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-hyperrealistic-portrait-sinister-woman-pie-6476e4)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ A hyperrealistic portrait of a sinister woman with piercing white eyes, sculpted
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

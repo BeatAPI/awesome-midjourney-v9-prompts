@@ -14,7 +14,6 @@
 - **V9 Flags:** `--thinking`, `--hd`, `--raw`
 - **Original Creator:** [@michaelrabone](https://x.com/michaelrabone)
 - **Original X Post:** [View source post](https://x.com/michaelrabone/status/2130920725422751887)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-gandalf-wearing-wizard-hat-lord-f83764)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ Gandalf wearing wizard hat in Lord of the Rings. Real human detailed natural loo
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

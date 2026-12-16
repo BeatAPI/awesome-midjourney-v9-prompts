@@ -14,7 +14,6 @@
 - **V9 Flags:** `--hd`, `--raw`, `--profile`
 - **Original Creator:** [@youseememiami](https://x.com/youseememiami)
 - **Original X Post:** [View source post](https://x.com/youseememiami/status/2132996139997659233)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-beautiful-woman-face-split-half-6f1d1d)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ A beautiful woman's face is split in half, with bright rainbow colors on the lef
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

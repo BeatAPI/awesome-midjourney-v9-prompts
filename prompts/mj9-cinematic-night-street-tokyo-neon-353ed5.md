@@ -14,7 +14,6 @@
 - **V9 Flags:** `--hd`, `--raw`, `--profile`
 - **Original Creator:** [@jamesyeung18](https://x.com/jamesyeung18)
 - **Original X Post:** [View source post](https://x.com/jamesyeung18/status/2131717382729277779)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-cinematic-night-street-tokyo-neon-353ed5)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ Cinematic night street in Tokyo, neon light from signs on buildings, reflection 
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

@@ -14,7 +14,6 @@
 - **V9 Flags:** `--thinking`, `--hd`, `--raw`
 - **Original Creator:** [@youseememiami](https://x.com/youseememiami)
 - **Original X Post:** [View source post](https://x.com/youseememiami/status/2132105078832017474)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-avant-garde-weird-fashion-editorial-explod-dc3508)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ Avant-garde weird fashion editorial. Exploding minds. Gorgeous sexy woman, hyper
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

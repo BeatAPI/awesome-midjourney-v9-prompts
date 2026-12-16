@@ -14,7 +14,6 @@
 - **V9 Flags:** `--thinking`, `--hd`
 - **Original Creator:** [@JasonHeatony7](https://x.com/JasonHeatony7)
 - **Original X Post:** [View source post](https://x.com/JasonHeatony7/status/2131211428472201242)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-birth-jesus-holy-night-newborn-938cd4)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ The birth of Jesus on a holy night, newborn baby Jesus wrapped in soft white swa
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

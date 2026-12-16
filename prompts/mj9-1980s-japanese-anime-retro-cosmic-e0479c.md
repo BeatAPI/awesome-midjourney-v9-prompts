@@ -7,14 +7,13 @@
 ## Metadata
 
 - **Collection:** Awesome Midjourney V9 Prompts
-- **Category:** Stylized, --sref & --tile Recipes
+- **Category:** Stylized & --sref Recipes
 - **Model:** Midjourney V9 · --thinking
 - **Aspect Ratio:** 16:9
 - **Preview Dimensions:** 1600 × 896 px (WebP)
 - **V9 Flags:** `--thinking`
 - **Original Creator:** [@92digitalartArt](https://x.com/92digitalartArt)
 - **Original X Post:** [View source post](https://x.com/92digitalartArt/status/2131703383740260826)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-1980s-japanese-anime-retro-cosmic-e0479c)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

@@ -13,7 +13,6 @@
 - **Preview Dimensions:** 928 × 1232 px (WebP)
 - **Original Creator:** [@LvPza](https://x.com/LvPza)
 - **Original X Post:** [View source post](https://x.com/LvPza/status/2132737233480548771)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-street-photography-hangzhou-fashion-west-e6285f)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ Street photography in Hangzhou, fashion, West Lake illusory
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

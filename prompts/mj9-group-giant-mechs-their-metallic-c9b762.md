@@ -13,7 +13,6 @@
 - **Preview Dimensions:** 1024 × 1024 px (WebP)
 - **Original Creator:** [@Alin_Reaper05](https://x.com/Alin_Reaper05)
 - **Original X Post:** [View source post](https://x.com/Alin_Reaper05/status/2130916631790465429/photo/2)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-group-giant-mechs-their-metallic-c9b762)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ A group of giant mechs, their metallic bodies covered in intricate designs and g
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

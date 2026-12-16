@@ -14,7 +14,6 @@
 - **V9 Flags:** `--sref`, `--hd`, `--raw`
 - **Original Creator:** [@michaelrabone](https://x.com/michaelrabone)
 - **Original X Post:** [View source post](https://x.com/michaelrabone/status/2132460615968985373)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-charlize-theron-kodak-35mm-film-5983fe)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ Charlize Theron, Kodak 35mm film, long exposure, motion, sunset, coast, creative
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

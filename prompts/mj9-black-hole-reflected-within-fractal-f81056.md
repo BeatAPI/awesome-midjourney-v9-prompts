@@ -7,14 +7,13 @@
 ## Metadata
 
 - **Collection:** Awesome Midjourney V9 Prompts
-- **Category:** Stylized, --sref & --tile Recipes
+- **Category:** Stylized & --sref Recipes
 - **Model:** Midjourney V9 · --sref --raw
 - **Aspect Ratio:** 16:9
 - **Preview Dimensions:** 1024 × 573 px (WebP)
 - **V9 Flags:** `--sref`, `--raw`, `--profile`
 - **Original Creator:** [@mberndtgen](https://x.com/mberndtgen)
 - **Original X Post:** [View source post](https://x.com/mberndtgen/status/2131388288355152115)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-black-hole-reflected-within-fractal-f81056)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ a black hole reflected within a Fractal Infinity Mirror, creating endlessly repe
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

@@ -14,7 +14,6 @@
 - **V9 Flags:** `--hd`, `--raw`, `--profile`
 - **Original Creator:** [@heathergreen](https://x.com/heathergreen)
 - **Original X Post:** [View source post](https://x.com/heathergreen/status/2132898486450303289)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-striking-graphic-design-poster-featuring-e-8ab6d6)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ A striking graphic-design poster featuring the exact text "ALL THIS WILL FADE AW
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

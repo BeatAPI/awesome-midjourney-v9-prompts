@@ -7,13 +7,12 @@
 ## Metadata
 
 - **Collection:** Awesome Midjourney V9 Prompts
-- **Category:** Stylized, --sref & --tile Recipes
+- **Category:** Stylized & --sref Recipes
 - **Model:** Midjourney V9
 - **Aspect Ratio:** 16:9
 - **Preview Dimensions:** 1280 × 720 px (WebP)
 - **Original Creator:** [@itsamineazizi](https://x.com/itsamineazizi)
 - **Original X Post:** [View source post](https://x.com/itsamineazizi/status/2130780280273154339)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-marker-sketch-long-wavy-paper-cbe6da)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ Marker sketch: a long wavy paper scroll of scribbles flows into an easel and bec
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

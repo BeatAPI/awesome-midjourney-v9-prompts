@@ -13,7 +13,6 @@
 - **Preview Dimensions:** 1024 × 1024 px (WebP)
 - **Original Creator:** [@Artedeingenio](https://x.com/Artedeingenio)
 - **Original X Post:** [View source post](https://x.com/Artedeingenio/status/2131313018554474516/photo/2)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-picturesque-galician-fishing-village-atlan-e4f16e)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ a picturesque Galician fishing village on the Atlantic coast, traditional stone 
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

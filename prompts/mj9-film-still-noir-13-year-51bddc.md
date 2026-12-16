@@ -13,7 +13,6 @@
 - **Preview Dimensions:** 1456 × 816 px (WebP)
 - **Original Creator:** [@deebeeeff](https://x.com/deebeeeff)
 - **Original X Post:** [View source post](https://x.com/deebeeeff/status/2132471560313413660)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-film-still-noir-13-year-51bddc)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ film still. noir, a 13 year old boy sitting at a table in an empty cafe at night
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

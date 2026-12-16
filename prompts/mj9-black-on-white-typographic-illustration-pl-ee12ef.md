@@ -14,7 +14,6 @@
 - **V9 Flags:** `--hd`, `--profile`
 - **Original Creator:** [@umesh_ai](https://x.com/umesh_ai)
 - **Original X Post:** [View source post](https://x.com/umesh_ai/status/2130874051778502736)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-black-on-white-typographic-illustration-pl-ee12ef)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ Black-on-white typographic illustration, plain white background. The phrase "BUR
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

@@ -7,13 +7,12 @@
 ## Metadata
 
 - **Collection:** Awesome Midjourney V9 Prompts
-- **Category:** Stylized, --sref & --tile Recipes
+- **Category:** Stylized & --sref Recipes
 - **Model:** Midjourney V9
 - **Aspect Ratio:** 3:4
 - **Preview Dimensions:** 928 × 1232 px (WebP)
 - **Original Creator:** [@AllaAisling](https://x.com/AllaAisling)
 - **Original X Post:** [View source post](https://x.com/AllaAisling/status/2131499766001357233/photo/3)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-experimental-fine-art-portrait-astronaut-80f815)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ An experimental fine art portrait of an astronaut wearing a reflective space hel
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

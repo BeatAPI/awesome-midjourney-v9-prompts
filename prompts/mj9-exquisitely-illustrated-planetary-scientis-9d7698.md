@@ -13,7 +13,6 @@
 - **Preview Dimensions:** 928 × 1232 px (WebP)
 - **Original Creator:** [@Artedeingenio](https://x.com/Artedeingenio)
 - **Original X Post:** [View source post](https://x.com/Artedeingenio/status/2131329187881349439/photo/4)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-exquisitely-illustrated-planetary-scientis-9d7698)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ an exquisitely illustrated planetary scientist's field notebook page documenting
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

@@ -14,7 +14,6 @@
 - **V9 Flags:** `--sref`, `--hd`, `--profile`
 - **Original Creator:** [@Ror_Fly](https://x.com/Ror_Fly)
 - **Original X Post:** [View source post](https://x.com/Ror_Fly/status/2132510900917530955)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-dynamic-cropped-vertical-framing-long-4e3ba8)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ dynamic cropped vertical framing, long distance macro telephoto mecha-orchid hum
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

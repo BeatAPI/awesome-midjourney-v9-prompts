@@ -13,7 +13,6 @@
 - **Preview Dimensions:** 1024 × 1024 px (WebP)
 - **Original Creator:** [@Alin_Reaper05](https://x.com/Alin_Reaper05)
 - **Original X Post:** [View source post](https://x.com/Alin_Reaper05/status/2130916631790465429/photo/5)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-fantasy-video-game-style-scene-two-9ba43a)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ A fantasy video game-style scene of two large monsters with glowing orange eyes 
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

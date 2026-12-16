@@ -7,14 +7,13 @@
 ## Metadata
 
 - **Collection:** Awesome Midjourney V9 Prompts
-- **Category:** Stylized, --sref & --tile Recipes
+- **Category:** Stylized & --sref Recipes
 - **Model:** Midjourney V9 · --profile
 - **Aspect Ratio:** 9:16
 - **Preview Dimensions:** 816 × 1456 px (WebP)
 - **V9 Flags:** `--profile`
 - **Original Creator:** [@deebeeeff](https://x.com/deebeeeff)
 - **Original X Post:** [View source post](https://x.com/deebeeeff/status/2132579523627749384)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-heartwarming-norman-rockwell-inspired-chri-b336ed)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ A heartwarming Norman Rockwell-inspired Christmas oil painting of a little girl 
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

@@ -7,14 +7,13 @@
 ## Metadata
 
 - **Collection:** Awesome Midjourney V9 Prompts
-- **Category:** Stylized, --sref & --tile Recipes
+- **Category:** Stylized & --sref Recipes
 - **Model:** Midjourney V9 · --sref --hd
 - **Aspect Ratio:** 3:4
 - **Preview Dimensions:** 1278 × 1600 px (WebP)
 - **V9 Flags:** `--sref`, `--hd`, `--raw`
 - **Original Creator:** [@heathergreen](https://x.com/heathergreen)
 - **Original X Post:** [View source post](https://x.com/heathergreen/status/2131403885965185144)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-adorable-pink-dragon-small-red-7b423d)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ An adorable pink dragon with small red heart-shaped tips on its horns, big spark
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

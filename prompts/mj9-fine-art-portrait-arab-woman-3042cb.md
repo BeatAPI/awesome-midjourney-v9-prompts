@@ -14,7 +14,6 @@
 - **V9 Flags:** `--hd`, `--raw`
 - **Original Creator:** [@diegopetroncari](https://x.com/diegopetroncari)
 - **Original X Post:** [View source post](https://x.com/diegopetroncari/status/2130771502232383766)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-fine-art-portrait-arab-woman-3042cb)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ Fine art portrait of an Arab woman with warm brown skin and dark expressive eyes
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

@@ -7,14 +7,13 @@
 ## Metadata
 
 - **Collection:** Awesome Midjourney V9 Prompts
-- **Category:** Stylized, --sref & --tile Recipes
+- **Category:** Stylized & --sref Recipes
 - **Model:** Midjourney V9 · --thinking --sref
 - **Aspect Ratio:** 21:9
 - **Preview Dimensions:** 1600 × 682 px (WebP)
 - **V9 Flags:** `--thinking`, `--sref`, `--hd`, `--raw`
 - **Original Creator:** [@seeksteve](https://x.com/seeksteve)
 - **Original X Post:** [View source post](https://x.com/seeksteve/status/2130767707935268955)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-monkey-holding-bazooka-walks-down-938535)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ the monkey holding bazooka walks down the street, vhs footage still, 90's USA ha
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

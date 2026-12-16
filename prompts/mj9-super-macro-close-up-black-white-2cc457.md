@@ -14,7 +14,6 @@
 - **V9 Flags:** `--thinking`, `--hd`, `--raw`
 - **Original Creator:** [@michaelrabone](https://x.com/michaelrabone)
 - **Original X Post:** [View source post](https://x.com/michaelrabone/status/2131698083427975645)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-super-macro-close-up-black-white-2cc457)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ Super macro close-up black and white photo of a snail with water droplets --ar 3
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

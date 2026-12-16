@@ -7,14 +7,13 @@
 ## Metadata
 
 - **Collection:** Awesome Midjourney V9 Prompts
-- **Category:** Stylized, --sref & --tile Recipes
+- **Category:** Stylized & --sref Recipes
 - **Model:** Midjourney V9 · --sref --hd
 - **Aspect Ratio:** 4:3
 - **Preview Dimensions:** 1200 × 898 px (WebP)
 - **V9 Flags:** `--sref`, `--hd`
 - **Original Creator:** [@heathergreen](https://x.com/heathergreen)
 - **Original X Post:** [View source post](https://x.com/heathergreen/status/2131724455214825655)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-glowing-fantasy-illustration-glittery-cute-121452)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ Glowing fantasy illustration, glittery, a cute elephant shown in elegant side pr
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

@@ -13,7 +13,6 @@
 - **Preview Dimensions:** 816 × 1456 px (WebP)
 - **Original Creator:** [@UBQDHdYKB065819](https://x.com/UBQDHdYKB065819)
 - **Original X Post:** [View source post](https://x.com/UBQDHdYKB065819/status/2133013952229753053)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-elegant-woman-terracotta-colored-dress-sit-f2a8d7)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ An elegant woman in a terracotta-colored dress sitting at a stone table in a sun
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

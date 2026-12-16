@@ -14,7 +14,6 @@
 - **V9 Flags:** `--profile`
 - **Original Creator:** [@bri_guy_ai](https://x.com/bri_guy_ai)
 - **Original X Post:** [View source post](https://x.com/bri_guy_ai/status/2132936698271064444)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-woman-wearing-white-cropped-top-63f1ea)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ a woman wearing a white cropped top and white shorts bottoms. has long, wavy hai
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

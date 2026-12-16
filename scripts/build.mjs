@@ -65,12 +65,11 @@ function buildPromptFile(item) {
   if (item.sourceUrl) {
     lines.push(`- **Original X Post:** [View source post](${item.sourceUrl})`);
   }
-  lines.push(`- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/${item.slug})`);
   lines.push('', '## Original Prompt', '', '~~~~text', item.prompt, '~~~~', '');
   lines.push(
     '---',
     '',
-    `Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)`,
+    `Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)`,
     '',
   );
   return lines.join('\n');
@@ -106,7 +105,7 @@ function buildReadme(lang) {
     '',
     c.tagline,
     '',
-    `**${cases.length} ${isZh ? '条真实 Midjourney V9 自托管案例' : 'verified Midjourney V9 visual cases'}** · ` +
+    `**${cases.length} ${isZh ? '条创作者公开 Midjourney V9 案例' : 'creator-shared Midjourney V9 visual cases'}** · ` +
       c.ctaLinks.map((l) => `**[${l.label}](${l.url})**`).join(' · '),
     '',
     `> **${c.statusBadge}**`,
@@ -159,7 +158,7 @@ function buildReadme(lang) {
     '- [Awesome Seedream 5.5 Prompts](https://github.com/BeatAPI/awesome-seedream-5-5-prompts) — Seedream 5.5 editorial & bilingual typography prompts ([Live gallery](https://beatapi.io/seedream-5-5-prompts))',
     '- [Awesome MiniMax H3 Prompts](https://github.com/BeatAPI/awesome-minimax-h3-prompts) — 550+ MiniMax H3 video generation prompts ([Live gallery](https://beatapi.io/minimax-h3-prompts))',
     '- [Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts) — 300+ self-hosted 3D prompts for Blender, Three.js & WebGL ([Live gallery](https://beatapi.io/gpt-6-astra-3d-prompts))',
-    '- [BeatAPI Midjourney V9 Ecosystem](https://beatapi.io/midjourney-api) — [`midjourney-api`](https://github.com/BeatAPI/midjourney-api) · [`midjourney-mcp`](https://github.com/BeatAPI/midjourney-mcp) · [`midjourney-comfyui`](https://github.com/BeatAPI/midjourney-comfyui) · [`n8n-nodes-midjourney`](https://github.com/BeatAPI/n8n-nodes-midjourney)',
+    '- [BeatAPI Midjourney V9 Ecosystem](https://beatapi.io/midjourney-api?variant=mj-v9) — [`midjourney-api`](https://github.com/BeatAPI/midjourney-api) · [`midjourney-mcp`](https://github.com/BeatAPI/midjourney-mcp) · [`midjourney-comfyui`](https://github.com/BeatAPI/midjourney-comfyui) · [`n8n-nodes-midjourney`](https://github.com/BeatAPI/n8n-nodes-midjourney)',
     '',
     `## ${isZh ? '版权与署名说明' : 'Credits & License'}`,
     '',
@@ -172,9 +171,9 @@ function buildReadme(lang) {
 
 function buildPromptsIndex() {
   const lines = [
-    `# All ${cases.length} Verified Midjourney V9 Prompts`,
+    `# All ${cases.length} Creator-Shared Midjourney V9 Prompts`,
     '',
-    `Complete machine-readable catalog: [\`data/cases.json\`](../data/cases.json) · [Live Gallery on BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Back to README](../README.md)`,
+    `Complete machine-readable catalog: [\`data/cases.json\`](../data/cases.json) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [Back to README](../README.md)`,
     '',
     '| # | Title | Category | Model & Flags | Creator | Source | File |',
     '| --- | --- | --- | --- | --- | --- | --- |',
@@ -200,4 +199,4 @@ await writeFile(new URL('README.md', promptsDir), buildPromptsIndex(), 'utf8');
 await writeFile(new URL('README.md', root), buildReadme('en'), 'utf8');
 await writeFile(new URL('README.zh-CN.md', root), buildReadme('zh'), 'utf8');
 
-console.log(`Built ${config.repoName}: ${cases.length} verified Midjourney V9 visual cases`);
+console.log(`Built ${config.repoName}: ${cases.length} creator-shared Midjourney V9 visual cases`);

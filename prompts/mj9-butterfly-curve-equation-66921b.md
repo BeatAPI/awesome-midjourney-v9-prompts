@@ -14,7 +14,6 @@
 - **V9 Flags:** `--thinking`, `--raw`
 - **Original Creator:** [@youseememiami](https://x.com/youseememiami)
 - **Original X Post:** [View source post](https://x.com/youseememiami/status/2132106169829220413)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-butterfly-curve-equation-66921b)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ r=e^cos(θ)-2cos(4θ)+sin⁵(θ/12); x=r·sin(θ); y=r·cos(θ); θ∈[0,12π] -
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

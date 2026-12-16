@@ -14,7 +14,6 @@
 - **V9 Flags:** `--profile`
 - **Original Creator:** [@lin_evelyn24051](https://x.com/lin_evelyn24051)
 - **Original X Post:** [View source post](https://x.com/lin_evelyn24051/status/2131309935996670286)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-poetic-contemporary-winter-landscape-rende-edcb73)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ Poetic contemporary winter landscape rendered as an exquisite handcrafted patina
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

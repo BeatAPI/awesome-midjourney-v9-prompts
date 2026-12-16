@@ -14,7 +14,6 @@
 - **V9 Flags:** `--thinking`, `--hd`, `--raw`
 - **Original Creator:** [@youseememiami](https://x.com/youseememiami)
 - **Original X Post:** [View source post](https://x.com/youseememiami/status/2131376583998927210)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-hd-photo-fluorescent-lit-office-break-ee3f3b)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ HD photo, fluorescent-lit office break room, Death taking a coffee break while r
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

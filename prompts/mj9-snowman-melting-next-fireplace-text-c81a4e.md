@@ -13,7 +13,6 @@
 - **Preview Dimensions:** 1278 × 1600 px (WebP)
 - **Original Creator:** [@Shinebynous](https://x.com/Shinebynous)
 - **Original X Post:** [View source post](https://x.com/Shinebynous/status/2131901274148745299)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-snowman-melting-next-fireplace-text-c81a4e)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ Snowman melting next to a fireplace, text "THIS WAS A MISTAKE", full illustratio
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

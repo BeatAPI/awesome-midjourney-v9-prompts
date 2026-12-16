@@ -14,7 +14,6 @@
 - **V9 Flags:** `--sref`, `--hd`, `--profile`
 - **Original Creator:** [@VIBEQUIRKLABS](https://x.com/VIBEQUIRKLABS)
 - **Original X Post:** [View source post](https://x.com/VIBEQUIRKLABS/status/2131239443466195287)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-high-view-photograph-city-layout-hollywood-c01ba1)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ High-view photograph of the city layout: Hollywood Boulevard sign street, Los An
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

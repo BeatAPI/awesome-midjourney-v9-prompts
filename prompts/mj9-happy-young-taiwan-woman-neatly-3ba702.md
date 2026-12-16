@@ -13,7 +13,6 @@
 - **Preview Dimensions:** 816 × 1456 px (WebP)
 - **Original Creator:** [@BubbleBrain](https://x.com/BubbleBrain)
 - **Original X Post:** [View source post](https://x.com/BubbleBrain/status/2131225057536139659)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-happy-young-taiwan-woman-neatly-3ba702)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ a happy young taiwan woman with neatly styled short hair, the wind in her hair, 
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

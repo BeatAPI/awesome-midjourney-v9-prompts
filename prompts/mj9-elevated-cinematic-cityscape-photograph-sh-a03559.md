@@ -14,7 +14,6 @@
 - **V9 Flags:** `--sref`, `--hd`, `--profile`
 - **Original Creator:** [@VIBEQUIRKLABS](https://x.com/VIBEQUIRKLABS)
 - **Original X Post:** [View source post](https://x.com/VIBEQUIRKLABS/status/2132487378786988331)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-elevated-cinematic-cityscape-photograph-sh-a03559)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ Elevated cinematic cityscape photograph: Shimokitazawa vintage shop alleys, Toky
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

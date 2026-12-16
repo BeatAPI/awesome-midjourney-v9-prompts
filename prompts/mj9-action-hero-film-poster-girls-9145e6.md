@@ -13,7 +13,6 @@
 - **Preview Dimensions:** 960 × 1200 px (WebP)
 - **Original Creator:** [@ARTAIARTIST](https://x.com/ARTAIARTIST)
 - **Original X Post:** [View source post](https://x.com/ARTAIARTIST/status/2131461289398731008/photo/1)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-action-hero-film-poster-girls-9145e6)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ An action hero film poster, with girls dancing in the background, hero holding a
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

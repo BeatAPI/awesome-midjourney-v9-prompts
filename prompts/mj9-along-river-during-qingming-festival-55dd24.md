@@ -14,7 +14,6 @@
 - **V9 Flags:** `--thinking`
 - **Original Creator:** [@Moneychin1990](https://x.com/Moneychin1990)
 - **Original X Post:** [View source post](https://x.com/Moneychin1990/status/2130802744911139126)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-along-river-during-qingming-festival-55dd24)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ Along the River During the Qingming Festival, wooden rainbow bridge crowded with
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

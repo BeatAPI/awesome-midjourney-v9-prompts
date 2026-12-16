@@ -13,7 +13,6 @@
 - **Preview Dimensions:** 1067 × 1600 px (WebP)
 - **Original Creator:** [@binyuan_ai](https://x.com/binyuan_ai)
 - **Original X Post:** [View source post](https://x.com/binyuan_ai/status/2131269898831852001)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-haute-couture-editorial-east-asian-4b43c4)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ Haute couture editorial, an East Asian model standing in a dark lacquered hall, 
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

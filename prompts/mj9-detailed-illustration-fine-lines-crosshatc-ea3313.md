@@ -7,13 +7,12 @@
 ## Metadata
 
 - **Collection:** Awesome Midjourney V9 Prompts
-- **Category:** Stylized, --sref & --tile Recipes
+- **Category:** Stylized & --sref Recipes
 - **Model:** Midjourney V9
 - **Aspect Ratio:** 4:3
 - **Preview Dimensions:** 1232 × 928 px (WebP)
 - **Original Creator:** [@canyonmoongal](https://x.com/canyonmoongal)
 - **Original X Post:** [View source post](https://x.com/canyonmoongal/status/2130807803644379478)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-detailed-illustration-fine-lines-crosshatc-ea3313)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ detailed illustration, fine lines and crosshatching, bizarre sci-fi rugged exopl
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

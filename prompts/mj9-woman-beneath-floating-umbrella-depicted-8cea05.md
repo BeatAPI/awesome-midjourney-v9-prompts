@@ -13,7 +13,6 @@
 - **Preview Dimensions:** 1344 × 896 px (WebP)
 - **Original Creator:** [@LudovicCreator](https://x.com/LudovicCreator)
 - **Original X Post:** [View source post](https://x.com/LudovicCreator/status/2131388554949296360/photo/1)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-woman-beneath-floating-umbrella-depicted-8cea05)
 
 ## Original Prompt
 
@@ -23,4 +22,4 @@ A woman beneath a floating umbrella depicted in a Neon Noir Dreamscape Paradox, 
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

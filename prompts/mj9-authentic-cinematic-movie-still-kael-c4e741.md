@@ -14,7 +14,6 @@
 - **V9 Flags:** `--hd`
 - **Original Creator:** [@92digitalartArt](https://x.com/92digitalartArt)
 - **Original X Post:** [View source post](https://x.com/92digitalartArt/status/2131415967964033516)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-authentic-cinematic-movie-still-kael-c4e741)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ An authentic cinematic movie still of Kael, a noble battle-scarred male guardian
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

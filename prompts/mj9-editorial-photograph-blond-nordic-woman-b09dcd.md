@@ -14,7 +14,6 @@
 - **V9 Flags:** `--hd`, `--raw`
 - **Original Creator:** [@diegopetroncari](https://x.com/diegopetroncari)
 - **Original X Post:** [View source post](https://x.com/diegopetroncari/status/2130771425586024552)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-editorial-photograph-blond-nordic-woman-b09dcd)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ Editorial photograph, a blond Nordic woman with a strong face and pale eyes, dra
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

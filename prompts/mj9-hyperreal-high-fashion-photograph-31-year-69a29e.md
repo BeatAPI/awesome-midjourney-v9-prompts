@@ -14,7 +14,6 @@
 - **V9 Flags:** `--raw`
 - **Original Creator:** [@MathisYanis](https://x.com/MathisYanis)
 - **Original X Post:** [View source post](https://x.com/MathisYanis/status/2132547815763030121)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-hyperreal-high-fashion-photograph-31-year-69a29e)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ Hyperreal high-fashion photograph of a 31-year-old Senegalese Wolof woman on a b
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

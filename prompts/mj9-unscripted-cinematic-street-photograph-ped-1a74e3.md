@@ -14,7 +14,6 @@
 - **V9 Flags:** `--thinking`, `--sref`, `--hd`, `--profile`
 - **Original Creator:** [@VIBEQUIRKLABS](https://x.com/VIBEQUIRKLABS)
 - **Original X Post:** [View source post](https://x.com/VIBEQUIRKLABS/status/2132483935833674194)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-unscripted-cinematic-street-photograph-ped-1a74e3)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ Unscripted cinematic street photograph from pedestrian distance: Omotesando bout
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)

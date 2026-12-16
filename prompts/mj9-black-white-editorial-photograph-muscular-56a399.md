@@ -14,7 +14,6 @@
 - **V9 Flags:** `--hd`, `--raw`
 - **Original Creator:** [@diegopetroncari](https://x.com/diegopetroncari)
 - **Original X Post:** [View source post](https://x.com/diegopetroncari/status/2130771271969349667)
-- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-black-white-editorial-photograph-muscular-56a399)
 
 ## Original Prompt
 
@@ -24,4 +23,4 @@ Black and white editorial photograph, muscular shirtless Nordic man with blond h
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)
