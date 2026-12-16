@@ -1,0 +1,27 @@
+# O'Neill Cylinder Space Habitat Cross-Section
+
+> 奥尼尔圆筒巨型太空殖民地广角剖面摄影
+
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj9-high-resolution-photo-neill-cylinder-massi-3b8d00.webp" alt="O'Neill Cylinder Space Habitat Cross-Section" width="720" />
+
+## Metadata
+
+- **Collection:** Awesome Midjourney V9 Prompts
+- **Category:** Thinking Mode & Concept Art
+- **Model:** Midjourney V9 · --thinking --hd
+- **Aspect Ratio:** 1:1
+- **Preview Dimensions:** 1600 × 1600 px (WebP)
+- **V9 Flags:** `--thinking`, `--hd`, `--raw`
+- **Original Creator:** [@youseememiami](https://x.com/youseememiami)
+- **Original X Post:** [View source post](https://x.com/youseememiami/status/2131858533448909005)
+- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-high-resolution-photo-neill-cylinder-massi-3b8d00)
+
+## Original Prompt
+
+~~~~text
+A high-resolution photo of an O'Neill cylinder, a massive cylindrical space habitat, shown in a wide-angle cross-section view, floating in space. At the center of the cylinder, a distant portion of Earth is visible, suspended in the dark void of space dotted with small, distant stars. The distant portion of Earth shows swirling white clouds over the blue oceans. Surrounding this central void is the cylinder's inner surface, covered in a lush, green landscape of rolling hills, agricultural fields, small towns with houses and roads, lakes, and patches of forest. Wispy white clouds float within the cylinder's atmosphere. The entire inner landscape curves upwards to form a complete circle, creating a self-contained world. The cylinder's outer rim is a thick, metallic ring with structural details, small windows, and glowing yellow lights, suggesting high-tech construction. Starry space with the remaining visible part of Earth in the background. --raw --hd --thinking --v 9
+~~~~
+
+---
+
+Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)

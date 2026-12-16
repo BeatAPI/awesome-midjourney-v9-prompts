@@ -1,0 +1,27 @@
+# Black Hole in Fractal Infinity Mirror
+
+> 分形无限镜面反射中的宇宙黑洞
+
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj9-black-hole-reflected-within-fractal-f81056.webp" alt="Black Hole in Fractal Infinity Mirror" width="720" />
+
+## Metadata
+
+- **Collection:** Awesome Midjourney V9 Prompts
+- **Category:** Stylized, --sref & --tile Recipes
+- **Model:** Midjourney V9 · --sref --raw
+- **Aspect Ratio:** 16:9
+- **Preview Dimensions:** 1024 × 573 px (WebP)
+- **V9 Flags:** `--sref`, `--raw`, `--profile`
+- **Original Creator:** [@mberndtgen](https://x.com/mberndtgen)
+- **Original X Post:** [View source post](https://x.com/mberndtgen/status/2131388288355152115)
+- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-black-hole-reflected-within-fractal-f81056)
+
+## Original Prompt
+
+~~~~text
+a black hole reflected within a Fractal Infinity Mirror, creating endlessly repeating patterns and dimensions. Use shimmering black and white to produce a mesmerizing visual effect. --chaos 5 --ar 16:9 --raw --sref 2360416530::0.7 1005041335 2570294554::0.7 4083768204 --profile 8izhrk9 --sw 50 --v 9
+~~~~
+
+---
+
+Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)

@@ -1,0 +1,27 @@
+# Golden Hour 35mm Long-Exposure Portrait
+
+> 柯达 35mm 海岸日落慢门光斑人像
+
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj9-charlize-theron-kodak-35mm-film-5983fe.webp" alt="Golden Hour 35mm Long-Exposure Portrait" width="720" />
+
+## Metadata
+
+- **Collection:** Awesome Midjourney V9 Prompts
+- **Category:** Editorial & Commercial Photography
+- **Model:** Midjourney V9 · --sref --hd
+- **Aspect Ratio:** 4:3
+- **Preview Dimensions:** 1600 × 1198 px (WebP)
+- **V9 Flags:** `--sref`, `--hd`, `--raw`
+- **Original Creator:** [@michaelrabone](https://x.com/michaelrabone)
+- **Original X Post:** [View source post](https://x.com/michaelrabone/status/2132460615968985373)
+- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-charlize-theron-kodak-35mm-film-5983fe)
+
+## Original Prompt
+
+~~~~text
+Charlize Theron, Kodak 35mm film, long exposure, motion, sunset, coast, creative golden hour light leaks, wind --chaos 10 --ar 4:3 --raw --sref 3896456162 --sw 50 --stylize 150 --hd --v 9
+~~~~
+
+---
+
+Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)

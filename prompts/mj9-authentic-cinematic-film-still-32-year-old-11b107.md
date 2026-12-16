@@ -1,0 +1,27 @@
+# Female Astronaut Authentic Film Still
+
+> 32 岁女宇航员写实电影静帧
+
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj9-authentic-cinematic-film-still-32-year-old-11b107.webp" alt="Female Astronaut Authentic Film Still" width="720" />
+
+## Metadata
+
+- **Collection:** Awesome Midjourney V9 Prompts
+- **Category:** Thinking Mode & Concept Art
+- **Model:** Midjourney V9 · --hd
+- **Aspect Ratio:** 16:9
+- **Preview Dimensions:** 1600 × 896 px (WebP)
+- **V9 Flags:** `--hd`
+- **Original Creator:** [@92digitalartArt](https://x.com/92digitalartArt)
+- **Original X Post:** [View source post](https://x.com/92digitalartArt/status/2131039962116112598)
+- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-authentic-cinematic-film-still-32-year-old-11b107)
+
+## Original Prompt
+
+~~~~text
+An authentic cinematic film still of a 32-year-old female astronaut with short dark brown hair, pale olive skin and a small scar above her left eyebrow, wearing a weathered ivory spacesuit with dark teal panels, sitting inside the cramped cockpit of an aging spacecraft, staring at a mysterious waveform on an analog monitor, intimate three-quarter profile shot, authentic 1990s science fiction cinema, practical special effects, physical production design, desaturated petroleum-blue and muted-bronze tones, deep charcoal shadows, lunar-silver highlights, Panavision anamorphic lenses, Kodak 35mm film, organic film grain, subtle optical halation, realistic imperfect textures, natural acting, understated cinematic lighting, ultra-photorealistic --ar 16:9 --hd
+~~~~
+
+---
+
+Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)

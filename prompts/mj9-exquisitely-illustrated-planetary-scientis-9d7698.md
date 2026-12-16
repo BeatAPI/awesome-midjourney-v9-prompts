@@ -1,0 +1,26 @@
+# Mars Terraforming Field Notebook Page
+
+> 火星地球化改造行星科学家手绘笔记页
+
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj9-exquisitely-illustrated-planetary-scientis-9d7698.webp" alt="Mars Terraforming Field Notebook Page" width="720" />
+
+## Metadata
+
+- **Collection:** Awesome Midjourney V9 Prompts
+- **Category:** Craft Objects, Still Life & Print Artifacts
+- **Model:** Midjourney V9
+- **Aspect Ratio:** 3:4
+- **Preview Dimensions:** 928 × 1232 px (WebP)
+- **Original Creator:** [@Artedeingenio](https://x.com/Artedeingenio)
+- **Original X Post:** [View source post](https://x.com/Artedeingenio/status/2131329187881349439/photo/4)
+- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-exquisitely-illustrated-planetary-scientis-9d7698)
+
+## Original Prompt
+
+~~~~text
+an exquisitely illustrated planetary scientist's field notebook page documenting the terraforming of Mars, magnificent central watercolor illustration of a futuristic greenhouse ecosystem inside a transparent dome, cross-sectional architectural diagrams, experimental botanical specimens, atmospheric processing systems, miniature Martian landscapes, handwritten research observations, chemical formulas and technical measurements, rich terracotta, turquoise and botanical green pigments, delicate ink and graphite drawings, textured ivory paper, sophisticated speculative science illustration --ar 3:4 --v 9
+~~~~
+
+---
+
+Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)

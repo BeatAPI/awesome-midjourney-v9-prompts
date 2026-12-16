@@ -1,0 +1,27 @@
+# 1980s Retro Cosmic Anime (--thinking)
+
+> 1980 年代复古宇宙冒险日漫（--thinking）
+
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj9-1980s-japanese-anime-retro-cosmic-e0479c.webp" alt="1980s Retro Cosmic Anime (--thinking)" width="720" />
+
+## Metadata
+
+- **Collection:** Awesome Midjourney V9 Prompts
+- **Category:** Stylized, --sref & --tile Recipes
+- **Model:** Midjourney V9 · --thinking
+- **Aspect Ratio:** 16:9
+- **Preview Dimensions:** 1600 × 896 px (WebP)
+- **V9 Flags:** `--thinking`
+- **Original Creator:** [@92digitalartArt](https://x.com/92digitalartArt)
+- **Original X Post:** [View source post](https://x.com/92digitalartArt/status/2131703383740260826)
+- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-1980s-japanese-anime-retro-cosmic-e0479c)
+
+## Original Prompt
+
+~~~~text
+1980s Japanese anime, retro cosmic adventure, celestial mystery Vibes --thinking --v 9
+~~~~
+
+---
+
+Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)

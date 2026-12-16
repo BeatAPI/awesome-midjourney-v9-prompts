@@ -1,0 +1,27 @@
+# Fine Art Portrait in Sheer Terracotta
+
+> 红陶与奶白薄纱包裹的阿拉伯女性艺术肖像
+
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj9-fine-art-portrait-arab-woman-3042cb.webp" alt="Fine Art Portrait in Sheer Terracotta" width="720" />
+
+## Metadata
+
+- **Collection:** Awesome Midjourney V9 Prompts
+- **Category:** Editorial & Commercial Photography
+- **Model:** Midjourney V9 · --hd --raw
+- **Aspect Ratio:** 3:4
+- **Preview Dimensions:** 1080 × 1350 px (WebP)
+- **V9 Flags:** `--hd`, `--raw`
+- **Original Creator:** [@diegopetroncari](https://x.com/diegopetroncari)
+- **Original X Post:** [View source post](https://x.com/diegopetroncari/status/2130771502232383766)
+- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-fine-art-portrait-arab-woman-3042cb)
+
+## Original Prompt
+
+~~~~text
+Fine art portrait of an Arab woman with warm brown skin and dark expressive eyes, wrapped in sheer terracotta and cream veils streaming in the wind, standing on a white dune under a clear blue sky, elegant, serene, photorealistic, clean sharp detail, natural skin texture, no grain, vertical composition --ar 3:4 --hd --stylize 200 --v 9 --raw --weird 8
+~~~~
+
+---
+
+Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)

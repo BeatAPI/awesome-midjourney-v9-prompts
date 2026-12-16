@@ -1,0 +1,27 @@
+# Kodak Aerochrome 80s Soccer Infrared
+
+> 柯达红外反转片 80 年代更衣室足球员摄影
+
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj9-kodak-aerochrome-infrared-photograph-80s-0e7073.webp" alt="Kodak Aerochrome 80s Soccer Infrared" width="720" />
+
+## Metadata
+
+- **Collection:** Awesome Midjourney V9 Prompts
+- **Category:** Editorial & Commercial Photography
+- **Model:** Midjourney V9 · --raw
+- **Aspect Ratio:** 1:1
+- **Preview Dimensions:** 1024 × 1024 px (WebP)
+- **V9 Flags:** `--raw`
+- **Original Creator:** [@artlapinsch](https://x.com/artlapinsch)
+- **Original X Post:** [View source post](https://x.com/artlapinsch/status/2131441389841908129)
+- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-kodak-aerochrome-infrared-photograph-80s-0e7073)
+
+## Original Prompt
+
+~~~~text
+kodak aerochrome infrared photograph of an 80s soccer player looking into the camera after the game in the locker room smoking a cigar, black and white, italy, only in an undershirt, sitting hunched over and back against the locker, b/w film, surrounded by other players, heavy film grain --stylize 300  --v 9  --raw
+~~~~
+
+---
+
+Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)

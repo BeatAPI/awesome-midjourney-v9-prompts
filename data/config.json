@@ -1,22 +1,28 @@
 {
   "repoName": "awesome-midjourney-v9-prompts",
   "name": "Awesome Midjourney V9 Prompts",
-  "primaryCtaUrl": "https://beatapi.io/model?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts",
+  "primaryCtaUrl": "https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts",
+  "heroMediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/readme-hero-v9.webp",
   "categories": [
+    {
+      "id": "typography-posters",
+      "en": "Typography & Posters",
+      "zh": "文字排版与海报"
+    },
+    {
+      "id": "thinking-concept",
+      "en": "Thinking Mode & Concept Art",
+      "zh": "推理模式与概念原画"
+    },
     {
       "id": "editorial-photography",
       "en": "Editorial & Commercial Photography",
       "zh": "时尚与商业摄影"
     },
     {
-      "id": "posters-typography",
-      "en": "Posters & Typography",
-      "zh": "海报与文字排版"
-    },
-    {
-      "id": "product-commercial",
-      "en": "Product & Packaging Design",
-      "zh": "产品与包装设计"
+      "id": "product-packaging",
+      "en": "Craft Objects, Still Life & Print Artifacts",
+      "zh": "产品静物与实体工艺设计"
     },
     {
       "id": "architecture-interiors",
@@ -24,97 +30,106 @@
       "zh": "建筑与室内空间"
     },
     {
-      "id": "illustration-concept",
-      "en": "Illustration & Concept Art",
-      "zh": "插画与概念原画"
-    },
-    {
-      "id": "community-sref",
-      "en": "Community & Parameter Recipes (--sref / --hd)",
-      "zh": "社区与参数配方（--sref / --hd）"
+      "id": "sref-tile-stylized",
+      "en": "Stylized, --sref & --tile Recipes",
+      "zh": "风格化、--sref 与 --tile 配方"
     }
   ],
   "en": {
     "title": "Awesome Midjourney V9 Prompts",
-    "tagline": "Curated **Midjourney V9** prompt tracker and **V8.2** baseline blueprints — editorial photography, typography posters, product renders, architecture, and `--sref` / `--ar` recipes by [BeatAPI](https://beatapi.io).",
-    "statusBadge": "Pre-Release Tracker · Official Office Hours Target: Mid-December 2026 · V8.2 Baselines Ready",
-    "statusNote": "During Midjourney's **Nov 4 & Nov 11, 2026 Office Hours**, leadership confirmed V9 is in deep internal testing with a target launch within ~30 days (mid-December 2026), bringing a new full-resolution base model, dedicated upscaler, and Thinking Mode (with potential ~2× per-image compute cost). All 60 visual examples below are **BeatAPI self-hosted Midjourney V8.x baselines** ready to benchmark on V9 Day 1.",
+    "tagline": "Curated **Midjourney V9** prompts and verified community outputs — showcasing V9's 4× longer prompt adherence, reliable typography rendering, `--thinking` reasoning mode, 4K upscaler, `--tile x/y`, and `--sref` recipes, curated & self-hosted by [BeatAPI](https://beatapi.io).",
+    "statusBadge": "Midjourney V9 Released · Dec 9, 2026 · 100% Real V9 Outputs & Original Creator Prompts",
+    "statusNote": "Midjourney officially released **V9** on **December 9, 2026** with 4× longer prompt understanding, clean in-image typography, `--thinking` reasoning mode, a dedicated 4K upscaler, and directional `--tile x` / `--tile y` tiling. Every example below is a **real Midjourney V9 output** paired with its creator's verbatim prompt, direct X source link, and self-hosted WebP preview.",
     "ctaLinks": [
       {
-        "label": "Need an Image API? Explore BeatAPI Models",
-        "url": "https://beatapi.io/model?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
+        "label": "Browse the live prompt gallery",
+        "url": "https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
       },
       {
-        "label": "Nano Banana 2.1 API",
-        "url": "https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
+        "label": "Use Midjourney V9 via API",
+        "url": "https://beatapi.io/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
       },
       {
-        "label": "GPT Image 2.6 API",
-        "url": "https://beatapi.io/gpt-image-2-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
+        "label": "中文说明",
+        "url": "./README.zh-CN.md"
       },
       {
-        "label": "Submit a V9 Prompt",
+        "label": "Midjourney API Pricing Guide",
+        "url": "https://beatapi.io/blog/midjourney-api-pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
+      },
+      {
+        "label": "Contribute a prompt",
         "url": "https://github.com/BeatAPI/awesome-midjourney-v9-prompts/issues/new?template=prompt.yml"
       }
     ],
     "trackerTable": {
-      "heading": "Midjourney V9 Office Hours Watchlist",
+      "heading": "Midjourney V9 Highlights & BeatAPI Pricing",
       "headers": [
-        "Feature / Signal",
-        "Confirmed via Office Hours (Nov 2026)",
-        "Impact on Prompting"
+        "Capability / Tier",
+        "Details",
+        "Prompting / API Impact"
       ],
       "rows": [
         [
-          "Release window",
-          "Aiming for within 30 days from Nov 11 (~mid-Dec 2026)",
-          "Single full release preferred over separate preview"
+          "4× Longer Prompts & Typography",
+          "Handles multi-sentence briefs, readable headlines, newspapers & technical diagrams",
+          "Put exact copy in quotes and describe layout hierarchy explicitly"
         ],
         [
-          "Base architecture",
-          "Brand-new full-resolution base model + dedicated upscaler",
-          "Re-test `--ar` framing and fine micro-textures"
+          "`--thinking` Mode",
+          "Extra reasoning compute for complex multi-subject compositions and spatial rules",
+          "Append `--thinking` for math/diagram scenes, dense typography, or intricate layouts"
         ],
         [
-          "Thinking Mode",
-          "Higher prompt adherence mode under tuning",
-          "Complex multi-subject layouts & exact typography"
+          "4K Upscaler & `--tile x/y`",
+          "Native 4K upscaling plus single-axis horizontal (`--tile x`) or vertical (`--tile y`) patterns",
+          "Ideal for editorial close-ups, seamless web banners, and scrolling game backgrounds"
         ],
         [
-          "Compute cost",
-          "Leadership warned cost per image may ~2×",
-          "Higher incentive to evaluate API alternatives for batch production"
+          "BeatAPI `mj-v9-standard` / `mj-v9-hd`",
+          "`$0.06` per image on [BeatAPI](https://beatapi.io/midjourney-api)",
+          "Programmatic REST, MCP, ComfyUI & n8n integration with one API key"
+        ],
+        [
+          "BeatAPI `mj-v9-4k`",
+          "`$0.10` per image on [BeatAPI](https://beatapi.io/midjourney-api)",
+          "High-resolution 4K output ready for commercial print & editorial workflows"
         ]
       ]
     },
     "extraSection": {
-      "heading": "Need a Programmatic Image API (Midjourney Has No Official API)?",
-      "body": "Midjourney remains web/Discord-first with no official developer API, and V9 compute costs may increase. If you are building automated pipelines, apps, or agent workflows, BeatAPI offers unified, lower-cost API access to leading commercial image models:\n\n- **[Nano Banana 2.1 API](https://beatapi.io/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — Fast 1K/2K/4K generation & multi-reference identity consistency\n- **[GPT Image 2.6 API](https://beatapi.io/gpt-image-2-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — Precision text rendering, transparent cutouts & campaign graphics\n- **[Seedream 5.5 API](https://beatapi.io/seedream-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — High-density typography, bilingual posters & 6-image editing"
+      "heading": "Midjourney V9 Developer Ecosystem by BeatAPI",
+      "body": "Automate Midjourney V9 generation inside apps, agents, ComfyUI, or n8n pipelines with [BeatAPI](https://beatapi.io/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) (`mj-v9-standard` `$0.06`, `mj-v9-hd` `$0.06`, `mj-v9-4k` `$0.10`):\n\n- **[Live Prompt Gallery on BeatAPI](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — Filter by category, inspect full-resolution WebP previews, and copy verbatim prompts\n- **[Midjourney API Overview](https://beatapi.io/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — Live pricing, endpoints, and code snippets\n- **[Midjourney API Pricing Guide](https://beatapi.io/blog/midjourney-api-pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — Tier breakdown and production cost comparison\n- **[BeatAPI/midjourney-api](https://github.com/BeatAPI/midjourney-api)** — SDK & API examples for Midjourney V9\n- **[BeatAPI/midjourney-mcp](https://github.com/BeatAPI/midjourney-mcp)** — MCP server for Claude, Cursor, and coding agents\n- **[BeatAPI/midjourney-comfyui](https://github.com/BeatAPI/midjourney-comfyui)** — ComfyUI custom nodes for Midjourney V9\n- **[BeatAPI/n8n-nodes-midjourney](https://github.com/BeatAPI/n8n-nodes-midjourney)** — n8n workflow automation nodes"
     },
     "howToUse": [
-      "Copy any V8.2 baseline prompt below and swap `--v 8.2` to `--v 9` the moment Midjourney V9 goes live to compare adherence and lighting.",
-      "Keep `--style raw` when you want neutral photographic realism without heavy stylization.",
-      "For automated batch image generation via API (since Midjourney has no official API), run the same prompt text (without `--v` flags) on [BeatAPI](https://beatapi.io/model?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)."
+      "Click any image or **Full prompt** link below to inspect the creator's verbatim Midjourney V9 prompt and original X source post.",
+      "Keep `--thinking` for complex multi-element layouts, exact typography, or structured compositions; add `--raw` and `--hd` for crisp photographic textures.",
+      "Use `--tile x` or `--tile y` for single-axis seamless patterns, or combine `--sref` codes with `--v 9` for consistent art direction.",
+      "To run these prompts programmatically in agents or batch pipelines, call the [BeatAPI Midjourney V9 API](https://beatapi.io/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) (`$0.06` standard/hd · `$0.10` 4k)."
     ],
-    "credits": "All 60 preview images are self-hosted inside this repository with creator handle attribution. Not affiliated with Midjourney, Inc. See [LICENSE.md](./LICENSE.md)."
+    "credits": "All preview images are self-hosted on BeatAPI R2 storage with direct attribution and source links to each original creator's public X post. Original creators retain all rights to their work and prompts. Not affiliated with Midjourney, Inc. See [LICENSE.md](./LICENSE.md)."
   },
   "zh": {
     "title": "Awesome Midjourney V9 Prompts（中文版）",
-    "tagline": "由 [BeatAPI](https://beatapi.io) 维护的 **Midjourney V9** 发布追踪与 **V8.2** 商业级提示词基线库——覆盖时尚摄影、文字海报、产品包装、建筑室内与 `--sref` / `--ar` 参数配方。",
-    "statusBadge": "预发布追踪中 · 官方 Office Hours 目标 12 月中旬发布 · V8.2 基线已就绪",
-    "statusNote": "在 2026 年 11 月 4 日与 11 日 Midjourney 官方 **Office Hours** 中，团队确认 V9 正在深度内测，目标约 30 天内（12 月中旬前后）整版发布。下方 60 条实拍图例与完整 Prompt（含 `--sref` / `--ar` 参数）全部自托管于本仓库，无任何第三方外链，V9 上线当天即可改 `--v 9` 直接对比。",
+    "tagline": "由 [BeatAPI](https://beatapi.io) 精选并自托管的 **Midjourney V9** 真实案例与完整提示词库——聚焦 V9 的 4 倍长提示词理解、精准文字排版渲染、`--thinking` 推理模式、4K 放大器、`--tile x/y` 单向平铺与 `--sref` 配方。",
+    "statusBadge": "Midjourney V9 已正式发布 · 2026-12-09 · 100% 真实 V9 出图与原作者原词",
+    "statusNote": "Midjourney 已于 **2026 年 12 月 9 日** 正式发布 **V9**，带来 4 倍长提示词理解、可靠画内文字排版、`--thinking` 推理模式、原生 4K 放大器与 `--tile x/y` 单向无缝平铺。下方所有案例均为 **100% 真实 Midjourney V9 出图**，保留原作者完整原词、X 原帖直链与自托管高质 WebP 预览图。",
     "ctaLinks": [
       {
-        "label": "需要可编程生图 API？看 BeatAPI 模型库",
-        "url": "https://beatapi.io/zh/model?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
+        "label": "浏览在线提示词画廊",
+        "url": "https://beatapi.io/zh/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
       },
       {
-        "label": "Nano Banana 2.1 API",
-        "url": "https://beatapi.io/zh/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
+        "label": "通过 BeatAPI 调用 Midjourney V9 API",
+        "url": "https://beatapi.io/zh/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
       },
       {
-        "label": "GPT Image 2.6 API",
-        "url": "https://beatapi.io/zh/gpt-image-2-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
+        "label": "English README",
+        "url": "./README.md"
+      },
+      {
+        "label": "Midjourney API 价格指南（英文）",
+        "url": "https://beatapi.io/blog/midjourney-api-pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
       },
       {
         "label": "投稿 V9 提示词",
@@ -122,45 +137,50 @@
       }
     ],
     "trackerTable": {
-      "heading": "Midjourney V9 官方 Office Hours 核心情报",
+      "heading": "Midjourney V9 核心升级与 BeatAPI 上线定价",
       "headers": [
-        "维度",
-        "官方确认进展（2026-11）",
-        "对写 Prompt 的影响"
+        "能力 / 规格",
+        "实测细节",
+        "提示词与 API 应用建议"
       ],
       "rows": [
         [
-          "预计发布窗口",
-          "11 月 11 日起约 30 天内（预计 12 月中旬）",
-          "倾向整版打包发布，不单独放 Preview"
+          "4× 长提示词与精准排版",
+          "支持多句细节描述、可读标题、报纸段落与技术图纸标注",
+          "将需要渲染的准确文字放入英文双引号并写明版式位置"
         ],
         [
-          "全新底座与放大",
-          "全新全分辨率底模 + 独立原生放大器",
-          "细节纹理与构图一致性预期大幅跃升"
+          "`--thinking` 推理模式",
+          "为复杂构图、空间关系与文字排版投入额外推理算力",
+          "多主体场景、数理公式艺术或高密度海报建议追加 `--thinking`"
         ],
         [
-          "Thinking Mode",
-          "专为极致提示词遵循设计的思考模式",
-          "复杂多主体构图与精确海报排版受益最大"
+          "原生 4K 放大与 `--tile x/y`",
+          "支持原生 4K 放大，以及横向（`--tile x`）或纵向（`--tile y`）单向无缝平铺",
+          "适合商业人像精修、横幅花纹与卷轴背景素材生产"
         ],
         [
-          "算力成本预警",
-          "官方提示单图成本可能接近翻倍",
-          "批量生产与自动化业务更需关注低价 API 替代方案"
+          "BeatAPI `mj-v9-standard` / `mj-v9-hd`",
+          "`$0.06` / 张（[查看 Midjourney API](https://beatapi.io/zh/midjourney-api)）",
+          "一个 API Key 统一接入 REST、MCP、ComfyUI 与 n8n"
+        ],
+        [
+          "BeatAPI `mj-v9-4k`",
+          "`$0.10` / 张（[查看 Midjourney API](https://beatapi.io/zh/midjourney-api)）",
+          "高分辨率 4K 出图，适合印刷海报与高细节商业视觉"
         ]
       ]
     },
     "extraSection": {
-      "heading": "需要官方可编程 API 批量出图？（Midjourney 暂无官方公开 API）",
-      "body": "Midjourney 目前仍以网页/社区交互为主、没有官方开发者 API，且 V9 单图成本可能翻倍。如果你需要接入 Agent、工作流或产品后端批量生图，可以通过 BeatAPI 一个 Key 调用主流商业图片 API：\n\n- **[Nano Banana 2.1 API](https://beatapi.io/zh/nano-banana-2-1-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 高速 1K/2K/4K 生成与多图角色一致性\n- **[GPT Image 2.6 API](https://beatapi.io/zh/gpt-image-2-6-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 精准文字排版、透明底抠图与广告海报\n- **[Seedream 5.5 API](https://beatapi.io/zh/seedream-5-5-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 中英高密度排版海报与六图联动编辑"
+      "heading": "BeatAPI Midjourney V9 开发者生态工具",
+      "body": "通过 [BeatAPI](https://beatapi.io/zh/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) 在应用、AI Agent、ComfyUI 或 n8n 中批量调用 Midjourney V9（`mj-v9-standard` `$0.06`、`mj-v9-hd` `$0.06`、`mj-v9-4k` `$0.10`）：\n\n- **[BeatAPI 在线 Midjourney V9 提示词画廊](https://beatapi.io/zh/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 支持按用途筛选、搜索原词与一键复制\n- **[Midjourney V9 API 商业页](https://beatapi.io/zh/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 查看实时定价、参数文档与接入示例\n- **[Midjourney API 定价指南（英文）](https://beatapi.io/blog/midjourney-api-pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 详细拆解各档位单价与成本对比\n- **[BeatAPI/midjourney-api](https://github.com/BeatAPI/midjourney-api)** — Midjourney V9 SDK 与调用示例\n- **[BeatAPI/midjourney-mcp](https://github.com/BeatAPI/midjourney-mcp)** — 面向 Claude / Cursor / Agent 的 MCP Server\n- **[BeatAPI/midjourney-comfyui](https://github.com/BeatAPI/midjourney-comfyui)** — Midjourney V9 ComfyUI 自定义节点\n- **[BeatAPI/n8n-nodes-midjourney](https://github.com/BeatAPI/n8n-nodes-midjourney)** — Midjourney V9 n8n 工作流节点"
     },
     "howToUse": [
-      "复制下方任意 V8.2 基线提示词；Midjourney V9 正式上线后直接将 `--v 8.2` 改为 `--v 9` 做同提示词对比。",
-      "商业摄影与建筑静物建议保留 `--style raw`，减少过度艺术滤镜。",
-      "若需代码/API 自动化批量生成，去掉 `--v` 参数后可直接传入 [BeatAPI 生图 API](https://beatapi.io/zh/model?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) 对比效果与成本。"
+      "点击下方任意图片或「完整提示词」进入详情页，直接复制原作者的完整 Midjourney V9 原词并可溯源至 X 原帖。",
+      "复杂构图、长句描述与海报文字建议追加 `--thinking`；写实摄影与皮肤肌理可搭配 `--raw` 与 `--hd`。",
+      "制作网页横条纹或卷轴背景时可使用 `--tile x` / `--tile y` 单向平铺，结合 `--sref` 快速锁定统一画风。",
+      "如需通过代码或 Agent 批量调用 Midjourney V9，可直接使用 [BeatAPI Midjourney API](https://beatapi.io/zh/midjourney-api?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)（standard/hd `$0.06`，4k `$0.10`）。"
     ],
-    "credits": "全部 60 张预览图均自托管在本仓库内并保留原作者署名，无外部图床链接。与 Midjourney, Inc. 无隶属关系，详见 [LICENSE.md](./LICENSE.md)。"
-  },
-  "heroMediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/readme-hero.webp"
+    "credits": "全部预览图均自托管于 BeatAPI R2 对象存储，并保留原作者署名与 X 原帖直链，原作者保留作品与提示词全部权利。本仓库与 Midjourney, Inc. 无隶属关系，详见 [LICENSE.md](./LICENSE.md)。"
+  }
 }

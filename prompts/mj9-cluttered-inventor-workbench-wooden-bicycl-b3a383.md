@@ -1,0 +1,30 @@
+# 1903 Wright Workshop Blueprint & News
+
+> 1903 年莱特兄弟工坊图纸与可读报纸
+
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj9-cluttered-inventor-workbench-wooden-bicycl-b3a383.webp" alt="1903 Wright Workshop Blueprint &amp; News" width="720" />
+
+## Metadata
+
+- **Collection:** Awesome Midjourney V9 Prompts
+- **Category:** Typography & Posters
+- **Model:** Midjourney V9
+- **Aspect Ratio:** 16:9
+- **Preview Dimensions:** 1600 × 896 px (WebP)
+- **Original Creator:** [@dvorahfr](https://x.com/dvorahfr)
+- **Original X Post:** [View source post](https://x.com/dvorahfr/status/2130950427868844317)
+- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-cluttered-inventor-workbench-wooden-bicycl-b3a383)
+
+## Original Prompt
+
+~~~~text
+A cluttered inventor's workbench in a wooden bicycle workshop in Dayton, Ohio, December 1903, lit by a single oil lamp and pale winter light from a frosted window. In the center, a large hand-drawn technical diagram of a biplane glider on yellowed paper, with labeled arrows reading "WING WARPING", "ELEVATOR" and "PROPELLER 8 FT", measurements in neat ink handwriting and a small cross-section of a wing. Next to it, a folded newspaper whose front page headline reads "THE SKY WAS ONLY THE START", followed by a fully readable paragraph: "Two brothers from Ohio claim a powered machine carried a man through the air for twelve seconds over the sands of Kitty Hawk. Few believe it. They say this is only the beginning." Scattered around: brass calipers, tiny screws, a spool of piano wire, wood shavings curling on the boards, a coffee cup leaving a ring stain on the diagram, a pair of round spectacles reflecting the lamp flame, and a small wooden propeller model with visible wood grain. Dust floating in the light beam, cracks in the varnish, fingerprints in the grease. Photorealistic, shot on a 50mm lens at f/2.8, shallow depth of field, warm amber and cold blue color contrast, museum-quality detail
+
+My first attempt with Midjourney V9.
+
+Have you tried it? Show me.
+~~~~
+
+---
+
+Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)

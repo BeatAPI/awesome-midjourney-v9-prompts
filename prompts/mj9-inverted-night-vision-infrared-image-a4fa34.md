@@ -1,0 +1,27 @@
+# Inverted Infrared Glitch Gundam Mecha
+
+> 反色夜视红外故障风高达机甲
+
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj9-inverted-night-vision-infrared-image-a4fa34.webp" alt="Inverted Infrared Glitch Gundam Mecha" width="720" />
+
+## Metadata
+
+- **Collection:** Awesome Midjourney V9 Prompts
+- **Category:** Thinking Mode & Concept Art
+- **Model:** Midjourney V9 · --thinking --hd
+- **Aspect Ratio:** 3:4
+- **Preview Dimensions:** 1233 × 1600 px (WebP)
+- **V9 Flags:** `--thinking`, `--hd`, `--raw`
+- **Original Creator:** [@youseememiami](https://x.com/youseememiami)
+- **Original X Post:** [View source post](https://x.com/youseememiami/status/2132634759167701051)
+- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-inverted-night-vision-infrared-image-a4fa34)
+
+## Original Prompt
+
+~~~~text
+Inverted night vision infrared image - mobile suit Gundam warrior mecha, black and white, regression, degradation, glitch effect, minimalism, cinematic, white background Full visible figure. low angle shot of a sci fi matte white Mobile Suit Gundam with glowing red laser eyes, in a minimalist military style. the heavily armed Mecha Robot stands against a high contrast white environment filled with small floating flecks of dust or wreckage, I can see around the ruins of a mega city. its design is rugged and utilitarian. the chest armor bears the clear inscription "MONDAY 14 ". the robot tilts turning forward slightly, looking down toward the camera. Around its feet, destruction, car wreckage and accompanying cyber army personnel. --ar 17:22 --raw --stylize 1000 --hd --thinking --v 9
+~~~~
+
+---
+
+Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)

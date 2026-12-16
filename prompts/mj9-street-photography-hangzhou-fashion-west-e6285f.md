@@ -1,0 +1,26 @@
+# Hangzhou West Lake Fashion Street Shot
+
+> 杭州西湖幻境时尚街拍
+
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj9-street-photography-hangzhou-fashion-west-e6285f.webp" alt="Hangzhou West Lake Fashion Street Shot" width="720" />
+
+## Metadata
+
+- **Collection:** Awesome Midjourney V9 Prompts
+- **Category:** Editorial & Commercial Photography
+- **Model:** Midjourney V9
+- **Aspect Ratio:** 3:4
+- **Preview Dimensions:** 928 × 1232 px (WebP)
+- **Original Creator:** [@LvPza](https://x.com/LvPza)
+- **Original X Post:** [View source post](https://x.com/LvPza/status/2132737233480548771)
+- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-street-photography-hangzhou-fashion-west-e6285f)
+
+## Original Prompt
+
+~~~~text
+Street photography in Hangzhou, fashion, West Lake illusory
+~~~~
+
+---
+
+Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)

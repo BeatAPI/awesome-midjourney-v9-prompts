@@ -1,0 +1,27 @@
+# Holy Night Nativity Candlelight Scene
+
+> 圣夜马槽柔光古典电影感宗教油画
+
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj9-birth-jesus-holy-night-newborn-938cd4.webp" alt="Holy Night Nativity Candlelight Scene" width="720" />
+
+## Metadata
+
+- **Collection:** Awesome Midjourney V9 Prompts
+- **Category:** Thinking Mode & Concept Art
+- **Model:** Midjourney V9 · --thinking --hd
+- **Aspect Ratio:** 9:16
+- **Preview Dimensions:** 896 × 1600 px (WebP)
+- **V9 Flags:** `--thinking`, `--hd`
+- **Original Creator:** [@JasonHeatony7](https://x.com/JasonHeatony7)
+- **Original X Post:** [View source post](https://x.com/JasonHeatony7/status/2131211428472201242)
+- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-birth-jesus-holy-night-newborn-938cd4)
+
+## Original Prompt
+
+~~~~text
+The birth of Jesus on a holy night, newborn baby Jesus wrapped in soft white swaddling cloths lying in a wooden manger filled with golden hay, a gentle warm light glowing from the baby, Mary kneeling beside him in a blue mantle gazing down with tender love, Joseph standing close behind her holding a lantern, a donkey, an ox and a few sheep resting nearby, all beneath a simple open timber and thatch shelter on a quiet hillside, the bright Star of Bethlehem shining overhead and casting a beam of light down, starry night sky, peaceful reverent atmosphere, cinematic lighting, photorealistic, ultra detailed --v 9 --hd --ar 9:16 --stylize 350 --chaos 5 --thinking --no text, watermark, houses, buildings
+~~~~
+
+---
+
+Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)

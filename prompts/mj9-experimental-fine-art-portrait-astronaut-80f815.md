@@ -1,0 +1,26 @@
+# Fragmented Mirror Astronaut Portrait
+
+> 浮空几何镜面宇航员艺术肖像
+
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj9-experimental-fine-art-portrait-astronaut-80f815.webp" alt="Fragmented Mirror Astronaut Portrait" width="720" />
+
+## Metadata
+
+- **Collection:** Awesome Midjourney V9 Prompts
+- **Category:** Stylized, --sref & --tile Recipes
+- **Model:** Midjourney V9
+- **Aspect Ratio:** 3:4
+- **Preview Dimensions:** 928 × 1232 px (WebP)
+- **Original Creator:** [@AllaAisling](https://x.com/AllaAisling)
+- **Original X Post:** [View source post](https://x.com/AllaAisling/status/2131499766001357233/photo/3)
+- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-experimental-fine-art-portrait-astronaut-80f815)
+
+## Original Prompt
+
+~~~~text
+An experimental fine art portrait of an astronaut wearing a reflective space helmet divided into several floating geometric fragments, each fragment revealing a different angle of the helmet and the focused face visible beneath the visor, realistic facial proportions preserved, delicate spatial separation, carefully controlled shadows, muted cinematic color palette, sophisticated conceptual photography.
+~~~~
+
+---
+
+Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)

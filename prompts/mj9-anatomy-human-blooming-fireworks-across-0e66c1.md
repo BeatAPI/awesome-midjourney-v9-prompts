@@ -1,0 +1,26 @@
+# Human Anatomy Blooming Night Fireworks
+
+> 夜空烟花绽放的人体解剖超现实概念图
+
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj9-anatomy-human-blooming-fireworks-across-0e66c1.webp" alt="Human Anatomy Blooming Night Fireworks" width="720" />
+
+## Metadata
+
+- **Collection:** Awesome Midjourney V9 Prompts
+- **Category:** Thinking Mode & Concept Art
+- **Model:** Midjourney V9
+- **Aspect Ratio:** 9:16
+- **Preview Dimensions:** 816 × 1456 px (WebP)
+- **Original Creator:** [@ARTAIARTIST](https://x.com/ARTAIARTIST)
+- **Original X Post:** [View source post](https://x.com/ARTAIARTIST/status/2132904444933328984)
+- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-anatomy-human-blooming-fireworks-across-0e66c1)
+
+## Original Prompt
+
+~~~~text
+Anatomy of a human blooming fireworks across the night sky.
+~~~~
+
+---
+
+Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)

@@ -1,0 +1,27 @@
+# Rooftop Monster Transformation Film Scene
+
+> 天台人形裂变怪兽史诗电影场景
+
+<img src="https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/mj9-epic-cinematic-scene-human-figure-909e34.webp" alt="Rooftop Monster Transformation Film Scene" width="720" />
+
+## Metadata
+
+- **Collection:** Awesome Midjourney V9 Prompts
+- **Category:** Thinking Mode & Concept Art
+- **Model:** Midjourney V9 · --hd --raw
+- **Aspect Ratio:** 3:4
+- **Preview Dimensions:** 1233 × 1600 px (WebP)
+- **V9 Flags:** `--hd`, `--raw`
+- **Original Creator:** [@youseememiami](https://x.com/youseememiami)
+- **Original X Post:** [View source post](https://x.com/youseememiami/status/2132806164396032114)
+- **Live Gallery Page:** [View on BeatAPI](https://beatapi.io/prompts/midjourney-v9/mj9-epic-cinematic-scene-human-figure-909e34)
+
+## Original Prompt
+
+~~~~text
+epic cinematic scene of a human figure on a rooftop partially transforming into a monster, skin splitting into glowing spectral layers, controlled special effects, city at sunset, freaky supernatural realism --ar 17:22 --raw --stylize 50 --hd --v 9
+~~~~
+
+---
+
+Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api) · [Back to gallery](../README.md)
