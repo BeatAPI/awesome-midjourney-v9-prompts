@@ -2,7 +2,7 @@
   "repoName": "awesome-midjourney-v9-prompts",
   "name": "Awesome Midjourney V9 Prompts",
   "primaryCtaUrl": "https://beatapi.io/midjourney-v9-prompts",
-  "heroMediaUrl": "https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/readme-hero-v9.webp",
+  "heroMediaUrl": "./assets/readme-hero.webp",
   "categories": [
     {
       "id": "typography-posters",

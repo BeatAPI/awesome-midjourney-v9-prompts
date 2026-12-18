@@ -1,9 +1,16 @@
+import assert from 'node:assert/strict';
+import { existsSync } from 'node:fs';
 import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
 const root = new URL('..', import.meta.url);
+const rootDir = fileURLToPath(root);
 const config = JSON.parse(await readFile(new URL('data/config.json', root), 'utf8'));
 const cases = JSON.parse(await readFile(new URL('data/cases.json', root), 'utf8'));
 const promptsDir = new URL('prompts/', root);
+const tracking = 'utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts';
+const checkMode = process.argv.includes('--check');
 
 function escHtml(s = '') {
   return String(s)
@@ -13,28 +20,43 @@ function escHtml(s = '') {
     .replaceAll('"', '&quot;');
 }
 
-function anchorId(s) {
-  return String(s).trim().toLowerCase().replace(/[^\p{L}\p{N}\s_-]/gu, '').replace(/ /g, '-');
+function galleryUrl(lang) {
+  return (lang === 'zh' ? 'https://beatapi.io/zh/midjourney-v9-prompts' : 'https://beatapi.io/midjourney-v9-prompts') + '?' + tracking;
+}
+
+function apiUrl(lang) {
+  return (lang === 'zh' ? 'https://beatapi.io/zh/midjourney-api' : 'https://beatapi.io/midjourney-api') + '?variant=mj-v9&' + tracking;
 }
 
 function renderVisualGrid(items, lang) {
+  const isZh = lang === 'zh';
+  const webUrl = galleryUrl(lang);
   const rows = [];
   for (let i = 0; i < items.length; i += 3) {
     const chunk = items.slice(i, i + 3);
     const tds = chunk.map((item) => {
-      const title = lang === 'zh' ? (item.titleZh || item.title) : item.title;
+      const title = isZh ? (item.titleZh || item.title) : item.title;
       const preview = item.mediaUrl;
       const imgTag = preview
-        ? `<a href="./prompts/${item.slug}.md"><img src="${escHtml(preview)}" alt="${escHtml(title)}" width="100%"></a><br>`
+        ? `<a href="./prompts/${item.slug}.md"><img src="${escHtml(preview)}" alt="${escHtml(title)}" width="100%" /></a><br>`
         : '';
       const authorLabel = escHtml(item.author || 'Creator');
       const creditHtml = item.sourceUrl
         ? `<a href="${escHtml(item.sourceUrl)}">${authorLabel}</a>`
         : authorLabel;
-      const promptLink = `<a href="./prompts/${item.slug}.md">${lang === 'zh' ? '完整提示词' : 'Full prompt'}</a>`;
+      const promptLink = `<a href="./prompts/${item.slug}.md">${isZh ? '原词' : 'Prompt'}</a>`;
       const metaParts = [item.modelTag, item.aspectRatio].filter(Boolean);
-      const metaLine = metaParts.length ? `<br><sub>${escHtml(metaParts.join(' · '))}</sub>` : '';
-      return `<td width="33%" valign="top">\n${imgTag}<a href="./prompts/${item.slug}.md"><strong>${escHtml(title)}</strong></a><br>\n${creditHtml} · ${promptLink}${metaLine}\n</td>`;
+      const metaText = metaParts.length ? `${escHtml(metaParts.join(' · '))} · ` : '';
+      return [
+        '<td width="33%" valign="top">',
+        imgTag,
+        `<a href="./prompts/${item.slug}.md"><strong>${escHtml(title)}</strong></a><br>`,
+        `${creditHtml} · ${promptLink}<br>`,
+        `<sub>${metaText}<a href="${webUrl}">${isZh ? '官网画廊' : 'Web Gallery'}</a></sub>`,
+        '</td>',
+      ]
+        .filter(Boolean)
+        .join('\n');
     });
     while (tds.length < 3) tds.push('<td width="33%" valign="top"></td>');
     rows.push(`<tr>\n${tds.join('\n')}\n</tr>`);
@@ -69,7 +91,7 @@ function buildPromptFile(item) {
   lines.push(
     '---',
     '',
-    `Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)`,
+    `Curated & self-hosted by [BeatAPI](https://beatapi.io?${tracking}) · [Live Prompt Gallery](${galleryUrl('en')}) · [Use Midjourney V9 via API](${apiUrl('en')}) · [All prompts](./README.md) · [Back to gallery](../README.md)`,
     '',
   );
   return lines.join('\n');
@@ -78,7 +100,10 @@ function buildPromptFile(item) {
 function buildReadme(lang) {
   const isZh = lang === 'zh';
   const c = isZh ? config.zh : config.en;
-  const altLink = isZh ? '[English](./README.md) · **简体中文**' : '**English** · [简体中文](./README.zh-CN.md)';
+  const liveGallery = galleryUrl(lang);
+  const liveApi = apiUrl(lang);
+  const pricing = `https://beatapi.io/pricing?${tracking}`;
+  const docs = `https://docs.beatapi.io/quick-guide?${tracking}`;
 
   const catOrder = config.categories.map((x) => x.id);
   const byCat = new Map(catOrder.map((id) => [id, []]));
@@ -87,31 +112,54 @@ function buildReadme(lang) {
     byCat.get(cid).push(item);
   }
 
-  const tocLines = config.categories
-    .filter((cat) => (byCat.get(cat.id) || []).length > 0)
-    .map((cat) => {
+  const activeCategories = config.categories.filter((cat) => (byCat.get(cat.id) || []).length > 0);
+
+  const topCtaBar = [
+    `**[${isZh ? '在线提示词画廊' : 'Live Prompt Gallery'}](${liveGallery})**`,
+    `**[${isZh ? '使用 Midjourney V9 API' : 'Use Midjourney V9 API'}](${liveApi})**`,
+    `**[${isZh ? '价格方案' : 'Pricing'}](${pricing})**`,
+    `**[${isZh ? 'API 文档' : 'API Docs'}](${docs})**`,
+    `**[${isZh ? 'English' : '简体中文'}](${isZh ? './README.md' : './README.zh-CN.md'})**`,
+    `**[${isZh ? `全部 ${cases.length} 条原词` : `All ${cases.length} Prompts`}](./prompts/README.md)**`,
+  ].join(' · ');
+
+  const categoryNav = [
+    ...activeCategories.map((cat) => {
       const label = isZh ? cat.zh : cat.en;
-      return `- [${label}](#${anchorId(label)}) (${byCat.get(cat.id).length})`;
-    });
+      return `[${label} (${byCat.get(cat.id).length})](#${cat.id})`;
+    }),
+    `[${isZh ? 'V9 规格与定价' : 'V9 Highlights & Pricing'}](#v9-highlights)`,
+    `[${isZh ? '完整索引表' : 'Full Table'}](./prompts/README.md)`,
+  ].join(' · ');
 
   const sections = [
     '<!-- Generated by scripts/build.mjs. Edit data/cases.json or data/config.json and run `node scripts/build.mjs`. -->',
     '',
-    `<p align="center"><a href="${c.primaryCtaUrl || config.primaryCtaUrl}"><img src="${config.heroMediaUrl}" alt="${escHtml(c.title)}" width="100%" /></a></p>`,
+    `<p align="center"><a href="${liveGallery}"><img src="${config.heroMediaUrl}" alt="${escHtml(c.title)}" width="100%" /></a></p>`,
     '',
     `# ${c.title}`,
     '',
-    altLink,
-    '',
     c.tagline,
     '',
-    `**${cases.length} ${isZh ? '条创作者公开 Midjourney V9 案例' : 'creator-shared Midjourney V9 visual cases'}** · ` +
-      c.ctaLinks.map((l) => `**[${l.label}](${l.url})**`).join(' · '),
+    topCtaBar,
+    '',
+    categoryNav,
+    '',
+  ];
+
+  for (const cat of activeCategories) {
+    const list = byCat.get(cat.id) || [];
+    const label = isZh ? cat.zh : cat.en;
+    sections.push(`<a id="${cat.id}"></a>`, '', `## ${label} (${list.length})`, '', renderVisualGrid(list, lang), '');
+  }
+
+  sections.push(
+    '<a id="v9-highlights"></a>',
     '',
     `> **${c.statusBadge}**`,
     `> ${c.statusNote}`,
     '',
-  ];
+  );
 
   if (c.trackerTable?.rows?.length) {
     sections.push(`## ${c.trackerTable.heading}`, '');
@@ -121,24 +169,6 @@ function buildReadme(lang) {
       sections.push(`| ${row.join(' | ')} |`);
     }
     sections.push('');
-  }
-
-  sections.push(
-    `## ${isZh ? '目录' : 'Contents'}`,
-    '',
-    ...tocLines,
-    `- [${isZh ? '查看全部提示词索引表' : 'Browse full prompt table'}](./prompts/README.md) (${cases.length})`,
-    `- [${isZh ? '如何使用提示词' : 'How to use these prompts'}](#${anchorId(isZh ? '如何使用提示词' : 'How to use these prompts')})`,
-    `- [${isZh ? '更多 BeatAPI 开源提示词画廊' : 'More BeatAPI Prompt & Coding Galleries'}](#${anchorId(isZh ? '更多 BeatAPI 开源提示词画廊' : 'More BeatAPI Prompt & Coding Galleries')})`,
-    `- [${isZh ? '版权与署名说明' : 'Credits & License'}](#${anchorId(isZh ? '版权与署名说明' : 'Credits & License')})`,
-    '',
-  );
-
-  for (const cat of config.categories) {
-    const list = byCat.get(cat.id) || [];
-    if (!list.length) continue;
-    const label = isZh ? cat.zh : cat.en;
-    sections.push(`## ${label}`, '', renderVisualGrid(list, lang), '');
   }
 
   if (c.extraSection) {
@@ -158,7 +188,7 @@ function buildReadme(lang) {
     '- [Awesome Seedream 5.5 Prompts](https://github.com/BeatAPI/awesome-seedream-5-5-prompts) — Seedream 5.5 editorial & bilingual typography prompts ([Live gallery](https://beatapi.io/seedream-5-5-prompts))',
     '- [Awesome MiniMax H3 Prompts](https://github.com/BeatAPI/awesome-minimax-h3-prompts) — 550+ MiniMax H3 video generation prompts ([Live gallery](https://beatapi.io/minimax-h3-prompts))',
     '- [Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts) — 300+ self-hosted 3D prompts for Blender, Three.js & WebGL ([Live gallery](https://beatapi.io/gpt-6-astra-3d-prompts))',
-    '- [BeatAPI Midjourney V9 Ecosystem](https://beatapi.io/midjourney-api?variant=mj-v9) — [`midjourney-api`](https://github.com/BeatAPI/midjourney-api) · [`midjourney-mcp`](https://github.com/BeatAPI/midjourney-mcp) · [`midjourney-comfyui`](https://github.com/BeatAPI/midjourney-comfyui) · [`n8n-nodes-midjourney`](https://github.com/BeatAPI/n8n-nodes-midjourney)',
+    `- [BeatAPI Midjourney V9 Ecosystem](${liveApi}) — [\`midjourney-api\`](https://github.com/BeatAPI/midjourney-api) · [\`midjourney-mcp\`](https://github.com/BeatAPI/midjourney-mcp) · [\`midjourney-comfyui\`](https://github.com/BeatAPI/midjourney-comfyui) · [\`n8n-nodes-midjourney\`](https://github.com/BeatAPI/n8n-nodes-midjourney)`,
     '',
     `## ${isZh ? '版权与署名说明' : 'Credits & License'}`,
     '',
@@ -173,7 +203,7 @@ function buildPromptsIndex() {
   const lines = [
     `# All ${cases.length} Creator-Shared Midjourney V9 Prompts`,
     '',
-    `Complete machine-readable catalog: [\`data/cases.json\`](../data/cases.json) · [Live web gallery](${config.primaryCtaUrl}) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [Back to README](../README.md)`,
+    `Complete machine-readable catalog: [\`data/cases.json\`](../data/cases.json) · [Live web gallery](${galleryUrl('en')}) · [Use Midjourney V9 via API](${apiUrl('en')}) · [Back to README](../README.md)`,
     '',
     '| # | Title | Category | Model & Flags | Creator | Source | File |',
     '| --- | --- | --- | --- | --- | --- | --- |',
@@ -189,14 +219,40 @@ function buildPromptsIndex() {
   return lines.join('\n');
 }
 
-await rm(promptsDir, { recursive: true, force: true });
-await mkdir(promptsDir, { recursive: true });
+const outputs = new Map([
+  ['README.md', buildReadme('en')],
+  ['README.zh-CN.md', buildReadme('zh')],
+  ['prompts/README.md', buildPromptsIndex()],
+  ...cases.map((item) => [`prompts/${item.slug}.md`, buildPromptFile(item)]),
+]);
 
-for (const item of cases) {
-  await writeFile(new URL(`${item.slug}.md`, promptsDir), buildPromptFile(item), 'utf8');
+if (checkMode) {
+  assert.equal(config.heroMediaUrl, './assets/readme-hero.webp', 'heroMediaUrl must point to ./assets/readme-hero.webp');
+  assert.ok(existsSync(path.join(rootDir, 'assets/readme-hero.webp')), 'Missing assets/readme-hero.webp');
+  for (const [relPath, expected] of outputs) {
+    const actual = await readFile(path.join(rootDir, relPath), 'utf8');
+    assert.equal(actual, expected, `Stale generated file: ${relPath}`);
+    for (const match of actual.matchAll(/\]\(([^)]+)\)|(?:href|src)="([^"]+)"/g)) {
+      const target = (match[1] ?? match[2]).replaceAll('&amp;', '&');
+      if (target.startsWith('#')) {
+        assert.ok(actual.includes(`id="${target.slice(1)}"`), `${relPath}: broken anchor ${target}`);
+      } else if (!target.startsWith('https://') && !target.startsWith('http://')) {
+        const resolved = path.resolve(rootDir, path.dirname(relPath), target.split('#')[0]);
+        assert.ok(existsSync(resolved), `${relPath}: broken relative link ${target}`);
+      } else {
+        const u = new URL(target);
+        if (u.hostname === 'beatapi.io') {
+          assert.ok(u.pathname !== '/docs' && u.pathname !== '/mcp' && u.pathname !== '/prompts', `${relPath}: forbidden path ${target}`);
+        }
+      }
+    }
+  }
+  console.log(`CHECK PASS ${config.repoName}: ${cases.length} cases, ${outputs.size} synced files, 0 broken links.`);
+} else {
+  await rm(promptsDir, { recursive: true, force: true });
+  await mkdir(promptsDir, { recursive: true });
+  for (const [relPath, content] of outputs) {
+    await writeFile(path.join(rootDir, relPath), content, 'utf8');
+  }
+  console.log(`Built ${config.repoName}: ${cases.length} creator-shared Midjourney V9 visual cases`);
 }
-await writeFile(new URL('README.md', promptsDir), buildPromptsIndex(), 'utf8');
-await writeFile(new URL('README.md', root), buildReadme('en'), 'utf8');
-await writeFile(new URL('README.zh-CN.md', root), buildReadme('zh'), 'utf8');
-
-console.log(`Built ${config.repoName}: ${cases.length} creator-shared Midjourney V9 visual cases`);

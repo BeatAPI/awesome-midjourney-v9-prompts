@@ -1,6 +1,6 @@
 # All 107 Creator-Shared Midjourney V9 Prompts
 
-Complete machine-readable catalog: [`data/cases.json`](../data/cases.json) · [Live web gallery](https://beatapi.io/midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [Back to README](../README.md)
+Complete machine-readable catalog: [`data/cases.json`](../data/cases.json) · [Live web gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [Back to README](../README.md)
 
 | # | Title | Category | Model & Flags | Creator | Source | File |
 | --- | --- | --- | --- | --- | --- | --- |

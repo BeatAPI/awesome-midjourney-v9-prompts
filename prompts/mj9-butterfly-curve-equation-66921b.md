@@ -23,4 +23,4 @@ r=e^cos(θ)-2cos(4θ)+sin⁵(θ/12); x=r·sin(θ); y=r·cos(θ); θ∈[0,12π] -
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9) · [All prompts](./README.md) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [Live Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [All prompts](./README.md) · [Back to gallery](../README.md)
