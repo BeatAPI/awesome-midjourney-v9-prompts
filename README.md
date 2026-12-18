@@ -6,7 +6,7 @@
 
 Curated **Midjourney V9** prompts and creator-shared community outputs — showcasing V9's 4× longer prompt adherence, in-image typography rendering, `--thinking` reasoning mode, 4K upscaler, and `--sref` recipes, curated & self-hosted by [BeatAPI](https://beatapi.io).
 
-**[Live Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[Use Midjourney V9 API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[简体中文](./README.zh-CN.md)** · **[All 107 Prompts](./prompts/README.md)**
+**[Live Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[Use Midjourney V9 API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[简体中文](./README.zh-CN.md)** · **[All 107 Prompts](./prompts/README.md)** · **[RapidAPI](https://rapidapi.com/kh844257437/api/midjourney-v9-api-ai-image-generator-grid-blend-4k)**
 
 [Typography & Posters (9)](#typography-posters) · [Thinking Mode & Concept Art (24)](#thinking-concept) · [Editorial & Commercial Photography (22)](#editorial-photography) · [Craft Objects, Still Life & Print Artifacts (9)](#product-packaging) · [Architecture & Interiors (16)](#architecture-interiors) · [Stylized & --sref Recipes (27)](#sref-tile-stylized) · [V9 Highlights & Pricing](#v9-highlights) · [Full Table](./prompts/README.md)
 
@@ -815,6 +815,12 @@ Automate Midjourney V9 generation inside apps, agents, ComfyUI, or n8n pipelines
 - [Awesome MiniMax H3 Prompts](https://github.com/BeatAPI/awesome-minimax-h3-prompts) — 550+ MiniMax H3 video generation prompts ([Live gallery](https://beatapi.io/minimax-h3-prompts))
 - [Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts) — 300+ self-hosted 3D prompts for Blender, Three.js & WebGL ([Live gallery](https://beatapi.io/gpt-6-astra-3d-prompts))
 - [BeatAPI Midjourney V9 Ecosystem](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) — [`midjourney-api`](https://github.com/BeatAPI/midjourney-api) · [`midjourney-mcp`](https://github.com/BeatAPI/midjourney-mcp) · [`midjourney-comfyui`](https://github.com/BeatAPI/midjourney-comfyui) · [`n8n-nodes-midjourney`](https://github.com/BeatAPI/n8n-nodes-midjourney)
+
+## Also Available On
+
+[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/midjourney-v9-api-ai-image-generator-grid-blend-4k)
+
+- **RapidAPI Hub:** [Midjourney V9 API on RapidAPI](https://rapidapi.com/kh844257437/api/midjourney-v9-api-ai-image-generator-grid-blend-4k) — official BeatAPI access channel on RapidAPI Hub
 
 ## Credits & License
 
