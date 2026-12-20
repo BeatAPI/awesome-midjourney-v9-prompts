@@ -87,26 +87,26 @@
           "Ideal for editorial close-ups, fine textures, and consistent visual series"
         ],
         [
-          "BeatAPI `mj-v9-standard` / `mj-v9-hd`",
-          "`$0.06` per image on [BeatAPI Midjourney V9 API](https://beatapi.io/midjourney-api?variant=mj-v9)",
-          "Programmatic REST, MCP, ComfyUI & n8n integration with one API key"
+          "BeatAPI `mj-v9` (`standard` / `hd`)",
+          "`$0.085` / call (4 images: ~1K standard or ~2K HD) on [BeatAPI Midjourney API](https://beatapi.io/midjourney-api?variant=mj-v9)",
+          "No Discord bot or cookies; supports `generate`, `variation`, `blend`; failed/moderated calls 100% refunded"
         ],
         [
-          "BeatAPI `mj-v9-4k`",
-          "`$0.10` per image on [BeatAPI Midjourney V9 API](https://beatapi.io/midjourney-api?variant=mj-v9)",
-          "High-resolution 4K output ready for commercial print & editorial workflows"
+          "BeatAPI `mj-v9` (`4k`)",
+          "`$0.10` / call (1 single ~6K long-side image) on [BeatAPI Midjourney API](https://beatapi.io/midjourney-api?variant=mj-v9)",
+          "Single ultra-high-resolution ~6K output (`generate` only) ready for commercial print & editorial workflows"
         ]
       ]
     },
     "extraSection": {
       "heading": "Midjourney V9 Developer Ecosystem by BeatAPI",
-      "body": "Automate Midjourney V9 generation inside apps, agents, ComfyUI, or n8n pipelines with [BeatAPI](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) (`mj-v9-standard` `$0.06`, `mj-v9-hd` `$0.06`, `mj-v9-4k` `$0.10`):\n\n- **[Live Midjourney V9 Prompt Gallery](https://beatapi.io/midjourney-v9-prompts)** — Interactive web gallery for all 107 creator-shared V9 prompts (also indexed in [`prompts/README.md`](./prompts/README.md))\n- **[Midjourney V9 API Overview](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — Live V9 pricing, endpoints, and code snippets\n- **[Midjourney API Pricing Guide (V8.2 Baseline)](https://beatapi.io/blog/midjourney-api-pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — Provider comparison and per-call math based on the V8.2 benchmark\n- **[BeatAPI/midjourney-api](https://github.com/BeatAPI/midjourney-api)** — SDK & API examples for Midjourney V9\n- **[BeatAPI/midjourney-mcp](https://github.com/BeatAPI/midjourney-mcp)** — MCP server for Claude, Cursor, and coding agents\n- **[BeatAPI/midjourney-comfyui](https://github.com/BeatAPI/midjourney-comfyui)** — ComfyUI custom nodes for Midjourney V9\n- **[BeatAPI/n8n-nodes-midjourney](https://github.com/BeatAPI/n8n-nodes-midjourney)** — n8n workflow automation nodes"
+      "body": "Automate Midjourney V9 generation inside apps, agents, ComfyUI, or n8n pipelines with [BeatAPI](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) (`model: \"mj-v9\"` — `standard` `$0.085`/call for 4×~1K images, `hd` `$0.085`/call for 4×~2K images, `4k` `$0.10`/call for 1×~6K image; no Discord bot/cookies, 100% auto-refund on failed or moderated tasks):\n\n- **[Live Midjourney V9 Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — Interactive web gallery for all 107 creator-shared V9 prompts (also indexed in [`prompts/README.md`](./prompts/README.md))\n- **[Midjourney V9 API Overview](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — Live V9 pricing, endpoints, and code snippets\n- **[Official API Reference (`mj-v9`)](https://docs.beatapi.io/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — Exact 9-field request contract (`POST /v1/images/tasks` & `GET /v1/tasks/{task_id}`)\n- **[GitBook Deep-Dive Guide](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide)** — Midjourney V9 API pricing, `--thinking` mode, and ~6K 4K workflow guide\n- **[BeatAPI/midjourney-api](https://github.com/BeatAPI/midjourney-api)** — Node.js/TypeScript SDK, Python SDK (`beatapi-midjourney-v9`), `SKILL.md` & cURL starter kit\n- **[BeatAPI/midjourney-mcp](https://github.com/BeatAPI/midjourney-mcp)** — Official MCP server for Claude, Cursor, Codex, and Windsurf\n- **[BeatAPI/n8n-nodes-midjourney](https://github.com/BeatAPI/n8n-nodes-midjourney)** — n8n community node & ready-to-import workflows\n- **[BeatAPI/midjourney-comfyui](https://github.com/BeatAPI/midjourney-comfyui)** — ComfyUI custom nodes for Midjourney V9 & V8.2"
     },
     "howToUse": [
       "Click any image or **Full prompt** link below to inspect the creator's verbatim Midjourney V9 prompt and original X source post.",
       "Keep `--thinking` for complex multi-element layouts, exact typography, or structured compositions; add `--raw` and `--hd` for crisp photographic textures.",
       "Combine `--sref` codes or profile references with `--v 9` to lock a consistent visual direction across a series.",
-      "To run these prompts programmatically in agents or batch pipelines, call the [BeatAPI Midjourney V9 API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) (`$0.06` standard/hd · `$0.10` 4k)."
+      "To run these prompts programmatically in agents or batch pipelines, call the [BeatAPI Midjourney API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) (`model: \"mj-v9\"` · `$0.085`/call for 4-image `standard`/`hd` · `$0.10`/call for 1×~6K `4k`)."
     ],
     "credits": "All preview images are self-hosted on BeatAPI R2 storage with direct attribution and source links to each original creator's public X post. Original creators retain all rights to their work and prompts. Not affiliated with Midjourney, Inc. See [LICENSE.md](./LICENSE.md)."
   },
@@ -162,26 +162,26 @@
           "适合商业人像精修、细节静物与成套视觉风格生产"
         ],
         [
-          "BeatAPI `mj-v9-standard` / `mj-v9-hd`",
-          "`$0.06` / 张（[查看 Midjourney V9 API](https://beatapi.io/zh/midjourney-api?variant=mj-v9)）",
-          "一个 API Key 统一接入 REST、MCP、ComfyUI 与 n8n"
+          "BeatAPI `mj-v9`（`standard` / `hd`）",
+          "`$0.085` / 次（每次生成 4 张图：约 1K 标准 / 约 2K 高清，[查看 Midjourney API](https://beatapi.io/zh/midjourney-api?variant=mj-v9)）",
+          "免 Discord Bot/Cookie，支持 `generate` / `variation` / `blend`，失败与审核拒单 100% 免费不扣费"
         ],
         [
-          "BeatAPI `mj-v9-4k`",
-          "`$0.10` / 张（[查看 Midjourney V9 API](https://beatapi.io/zh/midjourney-api?variant=mj-v9)）",
-          "高分辨率 4K 出图，适合印刷海报与高细节商业视觉"
+          "BeatAPI `mj-v9`（`4k`）",
+          "`$0.10` / 次（单次生成 1 张约 6K 长边超清图，[查看 Midjourney API](https://beatapi.io/zh/midjourney-api?variant=mj-v9)）",
+          "单张 ~6K 超高分辨率出图（仅 `generate`），适合印刷海报与高细节商业视觉"
         ]
       ]
     },
     "extraSection": {
       "heading": "BeatAPI Midjourney V9 开发者生态工具",
-      "body": "通过 [BeatAPI](https://beatapi.io/zh/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) 在应用、AI Agent、ComfyUI 或 n8n 中批量调用 Midjourney V9（`mj-v9-standard` `$0.06`、`mj-v9-hd` `$0.06`、`mj-v9-4k` `$0.10`）：\n\n- **[Midjourney V9 在线提示词画廊](https://beatapi.io/zh/midjourney-v9-prompts)** — 官网交互式筛选、分类浏览全部 107 条创作者公开 V9 案例（仓内完整索引见 [`prompts/README.md`](./prompts/README.md)）\n- **[Midjourney V9 API 商业页](https://beatapi.io/zh/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 直达 V9 实时定价、参数文档与接入示例\n- **[Midjourney API 定价指南（V8.2 基准 · 英文）](https://beatapi.io/blog/midjourney-api-pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 基于 V8.2 基准拆解主流方案与单次调用成本\n- **[BeatAPI/midjourney-api](https://github.com/BeatAPI/midjourney-api)** — Midjourney V9 SDK 与调用示例\n- **[BeatAPI/midjourney-mcp](https://github.com/BeatAPI/midjourney-mcp)** — 面向 Claude / Cursor / Agent 的 MCP Server\n- **[BeatAPI/midjourney-comfyui](https://github.com/BeatAPI/midjourney-comfyui)** — Midjourney V9 ComfyUI 自定义节点\n- **[BeatAPI/n8n-nodes-midjourney](https://github.com/BeatAPI/n8n-nodes-midjourney)** — Midjourney V9 n8n 工作流节点"
+      "body": "通过 [BeatAPI](https://beatapi.io/zh/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) 在应用、AI Agent、ComfyUI 或 n8n 中批量调用 Midjourney V9（`model: \"mj-v9\"`：`standard` `$0.085`/次出 4 张约 1K、`hd` `$0.085`/次出 4 张约 2K、`4k` `$0.10`/次出 1 张约 6K 超清图；免 Discord Bot/Cookie，失败与审核拒单 100% 免费不扣费）：\n\n- **[Midjourney V9 在线提示词画廊](https://beatapi.io/zh/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 官网交互式筛选、分类浏览全部 107 条创作者公开 V9 案例（仓内完整索引见 [`prompts/README.md`](./prompts/README.md)）\n- **[Midjourney API 商业页](https://beatapi.io/zh/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 直达 V9 实时定价、参数与接入入口\n- **[官方 API 文档（`mj-v9`）](https://docs.beatapi.io/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 完整 9 字段请求契约（`POST /v1/images/tasks` 与 `GET /v1/tasks/{task_id}`）\n- **[GitBook 专题指南](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide)** — Midjourney V9 API 定价、Thinking Mode 与 ~6K 4K 实战手册\n- **[BeatAPI/midjourney-api](https://github.com/BeatAPI/midjourney-api)** — Node.js/TypeScript SDK、Python SDK（`beatapi-midjourney-v9`）、`SKILL.md` 与 cURL 示例\n- **[BeatAPI/midjourney-mcp](https://github.com/BeatAPI/midjourney-mcp)** — 面向 Claude / Cursor / Codex / Windsurf 的官方 MCP Server\n- **[BeatAPI/n8n-nodes-midjourney](https://github.com/BeatAPI/n8n-nodes-midjourney)** — Midjourney V9 n8n 社区节点与即用工作流\n- **[BeatAPI/midjourney-comfyui](https://github.com/BeatAPI/midjourney-comfyui)** — Midjourney V9 & V8.2 ComfyUI 自定义节点"
     },
     "howToUse": [
       "点击下方任意图片或「完整提示词」进入详情页，直接复制原作者的完整 Midjourney V9 原词并可溯源至 X 原帖。",
       "复杂构图、长句描述与海报文字建议追加 `--thinking`；写实摄影与皮肤肌理可搭配 `--raw` 与 `--hd`。",
       "结合 `--sref` 与 `--profile` 参数在 `--v 9` 下快速锁定统一画风。",
-      "如需通过代码或 Agent 批量调用 Midjourney V9，可直接使用 [BeatAPI Midjourney V9 API](https://beatapi.io/zh/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)（standard/hd `$0.06`，4k `$0.10`）。"
+      "如需通过代码或 Agent 批量调用 Midjourney V9，可直接使用 [BeatAPI Midjourney API](https://beatapi.io/zh/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)（`model: \"mj-v9\"`：`standard`/`hd` `$0.085`/次出 4 张图，`4k` `$0.10`/次出 1 张约 6K 超清图）。"
     ],
     "credits": "全部预览图均自托管于 BeatAPI R2 对象存储，并保留原作者署名与 X 原帖直链，原作者保留作品与提示词全部权利。本仓库与 Midjourney, Inc. 无隶属关系，详见 [LICENSE.md](./LICENSE.md)。"
   }

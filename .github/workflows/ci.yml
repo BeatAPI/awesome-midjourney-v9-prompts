@@ -1,0 +1,23 @@
+name: CI
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Verify generated README, Chinese README, and 107 prompt pages
+        run: node scripts/build.mjs --check
+      - name: Reject dead beatapi.io/midjourney-v9-api URLs
+        run: |
+          if grep -rn "beatapi\.io/\(zh/\)\?midjourney-v9-api" README.md README.zh-CN.md data/ prompts/ scripts/; then
+            echo "Found dead /midjourney-v9-api link!"
+            exit 1
+          fi

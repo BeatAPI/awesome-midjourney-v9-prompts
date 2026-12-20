@@ -1,6 +1,6 @@
 # All 107 Creator-Shared Midjourney V9 Prompts
 
-Complete machine-readable catalog: [`data/cases.json`](../data/cases.json) · [Live web gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [Back to README](../README.md)
+Complete machine-readable catalog: [`data/cases.json`](../data/cases.json) · [Live web gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [API Docs](https://docs.beatapi.io/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide) · [Back to README](../README.md)
 
 | # | Title | Category | Model & Flags | Creator | Source | File |
 | --- | --- | --- | --- | --- | --- | --- |

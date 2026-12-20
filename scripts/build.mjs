@@ -10,6 +10,9 @@ const config = JSON.parse(await readFile(new URL('data/config.json', root), 'utf
 const cases = JSON.parse(await readFile(new URL('data/cases.json', root), 'utf8'));
 const promptsDir = new URL('prompts/', root);
 const tracking = 'utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts';
+const DOCS_URL = `https://docs.beatapi.io/api-reference/image-api/mj-v9?${tracking}`;
+const GITBOOK_URL = 'https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide';
+const RAPIDAPI_URL = 'https://rapidapi.com/kh844257437/api/midjourney-v9-api-ai-image-generator-grid-blend-4k';
 const checkMode = process.argv.includes('--check');
 
 function escHtml(s = '') {
@@ -91,7 +94,7 @@ function buildPromptFile(item) {
   lines.push(
     '---',
     '',
-    `Curated & self-hosted by [BeatAPI](https://beatapi.io?${tracking}) · [Live Prompt Gallery](${galleryUrl('en')}) · [Use Midjourney V9 via API](${apiUrl('en')}) · [All prompts](./README.md) · [Back to gallery](../README.md)`,
+    `Curated & self-hosted by [BeatAPI](https://beatapi.io?${tracking}) · [Live Prompt Gallery](${galleryUrl('en')}) · [Use Midjourney V9 via API](${apiUrl('en')}) · [API Reference](${DOCS_URL}) · [GitBook Guide](${GITBOOK_URL}) · [All prompts](./README.md) · [Back to gallery](../README.md)`,
     '',
   );
   return lines.join('\n');
@@ -103,7 +106,7 @@ function buildReadme(lang) {
   const liveGallery = galleryUrl(lang);
   const liveApi = apiUrl(lang);
   const pricing = `https://beatapi.io/pricing?${tracking}`;
-  const docs = `https://docs.beatapi.io/quick-guide?${tracking}`;
+  const docs = DOCS_URL;
 
   const catOrder = config.categories.map((x) => x.id);
   const byCat = new Map(catOrder.map((id) => [id, []]));
@@ -119,8 +122,10 @@ function buildReadme(lang) {
     `**[${isZh ? '使用 Midjourney V9 API' : 'Use Midjourney V9 API'}](${liveApi})**`,
     `**[${isZh ? '价格方案' : 'Pricing'}](${pricing})**`,
     `**[${isZh ? 'API 文档' : 'API Docs'}](${docs})**`,
+    `**[${isZh ? 'GitBook 指南' : 'GitBook Guide'}](${GITBOOK_URL})**`,
     `**[${isZh ? 'English' : '简体中文'}](${isZh ? './README.md' : './README.zh-CN.md'})**`,
     `**[${isZh ? `全部 ${cases.length} 条原词` : `All ${cases.length} Prompts`}](./prompts/README.md)**`,
+    `**[RapidAPI](${RAPIDAPI_URL})**`,
   ].join(' · ');
 
   const categoryNav = [
@@ -190,6 +195,14 @@ function buildReadme(lang) {
     '- [Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts) — 300+ self-hosted 3D prompts for Blender, Three.js & WebGL ([Live gallery](https://beatapi.io/gpt-6-astra-3d-prompts))',
     `- [BeatAPI Midjourney V9 Ecosystem](${liveApi}) — [\`midjourney-api\`](https://github.com/BeatAPI/midjourney-api) · [\`midjourney-mcp\`](https://github.com/BeatAPI/midjourney-mcp) · [\`midjourney-comfyui\`](https://github.com/BeatAPI/midjourney-comfyui) · [\`n8n-nodes-midjourney\`](https://github.com/BeatAPI/n8n-nodes-midjourney)`,
     '',
+    `## ${isZh ? '官方分发入口' : 'Also Available On'}`,
+    '',
+    `[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](${RAPIDAPI_URL})`,
+    '',
+    isZh
+      ? `- **RapidAPI Hub：** [Midjourney V9 API on RapidAPI](${RAPIDAPI_URL}) — BeatAPI 在 RapidAPI Hub 的官方接入通道`
+      : `- **RapidAPI Hub:** [Midjourney V9 API on RapidAPI](${RAPIDAPI_URL}) — official BeatAPI access channel on RapidAPI Hub`,
+    '',
     `## ${isZh ? '版权与署名说明' : 'Credits & License'}`,
     '',
     c.credits,
@@ -203,7 +216,7 @@ function buildPromptsIndex() {
   const lines = [
     `# All ${cases.length} Creator-Shared Midjourney V9 Prompts`,
     '',
-    `Complete machine-readable catalog: [\`data/cases.json\`](../data/cases.json) · [Live web gallery](${galleryUrl('en')}) · [Use Midjourney V9 via API](${apiUrl('en')}) · [Back to README](../README.md)`,
+    `Complete machine-readable catalog: [\`data/cases.json\`](../data/cases.json) · [Live web gallery](${galleryUrl('en')}) · [Use Midjourney V9 via API](${apiUrl('en')}) · [API Docs](${DOCS_URL}) · [GitBook Guide](${GITBOOK_URL}) · [Back to README](../README.md)`,
     '',
     '| # | Title | Category | Model & Flags | Creator | Source | File |',
     '| --- | --- | --- | --- | --- | --- | --- |',
@@ -242,7 +255,14 @@ if (checkMode) {
       } else {
         const u = new URL(target);
         if (u.hostname === 'beatapi.io') {
-          assert.ok(u.pathname !== '/docs' && u.pathname !== '/mcp' && u.pathname !== '/prompts', `${relPath}: forbidden path ${target}`);
+          assert.ok(
+            u.pathname !== '/docs' &&
+              u.pathname !== '/mcp' &&
+              u.pathname !== '/prompts' &&
+              u.pathname !== '/midjourney-v9-api' &&
+              u.pathname !== '/zh/midjourney-v9-api',
+            `${relPath}: forbidden path ${target}`,
+          );
         }
       }
     }

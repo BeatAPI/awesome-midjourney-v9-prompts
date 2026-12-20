@@ -6,7 +6,7 @@
 
 Curated **Midjourney V9** prompts and creator-shared community outputs — showcasing V9's 4× longer prompt adherence, in-image typography rendering, `--thinking` reasoning mode, 4K upscaler, and `--sref` recipes, curated & self-hosted by [BeatAPI](https://beatapi.io).
 
-**[Live Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[Use Midjourney V9 API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[API Docs](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[简体中文](./README.zh-CN.md)** · **[All 107 Prompts](./prompts/README.md)** · **[RapidAPI](https://rapidapi.com/kh844257437/api/midjourney-v9-api-ai-image-generator-grid-blend-4k)**
+**[Live Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[Use Midjourney V9 API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[Pricing](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[API Docs](https://docs.beatapi.io/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide)** · **[简体中文](./README.zh-CN.md)** · **[All 107 Prompts](./prompts/README.md)** · **[RapidAPI](https://rapidapi.com/kh844257437/api/midjourney-v9-api-ai-image-generator-grid-blend-4k)**
 
 [Typography & Posters (9)](#typography-posters) · [Thinking Mode & Concept Art (24)](#thinking-concept) · [Editorial & Commercial Photography (22)](#editorial-photography) · [Craft Objects, Still Life & Print Artifacts (9)](#product-packaging) · [Architecture & Interiors (16)](#architecture-interiors) · [Stylized & --sref Recipes (27)](#sref-tile-stylized) · [V9 Highlights & Pricing](#v9-highlights) · [Full Table](./prompts/README.md)
 
@@ -784,27 +784,28 @@ Curated **Midjourney V9** prompts and creator-shared community outputs — showc
 | 4× Longer Prompts & Typography | Handles multi-sentence briefs, readable headlines, newspapers & technical diagrams | Put exact copy in quotes and describe layout hierarchy explicitly |
 | `--thinking` Mode | Extra reasoning compute for complex multi-subject compositions and spatial rules | Append `--thinking` for math/diagram scenes, dense typography, or intricate layouts |
 | 4K Upscaler & `--sref` | Native 4K upscaling plus style-reference codes carried over cleanly to `--v 9` | Ideal for editorial close-ups, fine textures, and consistent visual series |
-| BeatAPI `mj-v9-standard` / `mj-v9-hd` | `$0.06` per image on [BeatAPI Midjourney V9 API](https://beatapi.io/midjourney-api?variant=mj-v9) | Programmatic REST, MCP, ComfyUI & n8n integration with one API key |
-| BeatAPI `mj-v9-4k` | `$0.10` per image on [BeatAPI Midjourney V9 API](https://beatapi.io/midjourney-api?variant=mj-v9) | High-resolution 4K output ready for commercial print & editorial workflows |
+| BeatAPI `mj-v9` (`standard` / `hd`) | `$0.085` / call (4 images: ~1K standard or ~2K HD) on [BeatAPI Midjourney API](https://beatapi.io/midjourney-api?variant=mj-v9) | No Discord bot or cookies; supports `generate`, `variation`, `blend`; failed/moderated calls 100% refunded |
+| BeatAPI `mj-v9` (`4k`) | `$0.10` / call (1 single ~6K long-side image) on [BeatAPI Midjourney API](https://beatapi.io/midjourney-api?variant=mj-v9) | Single ultra-high-resolution ~6K output (`generate` only) ready for commercial print & editorial workflows |
 
 ## Midjourney V9 Developer Ecosystem by BeatAPI
 
-Automate Midjourney V9 generation inside apps, agents, ComfyUI, or n8n pipelines with [BeatAPI](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) (`mj-v9-standard` `$0.06`, `mj-v9-hd` `$0.06`, `mj-v9-4k` `$0.10`):
+Automate Midjourney V9 generation inside apps, agents, ComfyUI, or n8n pipelines with [BeatAPI](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) (`model: "mj-v9"` — `standard` `$0.085`/call for 4×~1K images, `hd` `$0.085`/call for 4×~2K images, `4k` `$0.10`/call for 1×~6K image; no Discord bot/cookies, 100% auto-refund on failed or moderated tasks):
 
-- **[Live Midjourney V9 Prompt Gallery](https://beatapi.io/midjourney-v9-prompts)** — Interactive web gallery for all 107 creator-shared V9 prompts (also indexed in [`prompts/README.md`](./prompts/README.md))
+- **[Live Midjourney V9 Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — Interactive web gallery for all 107 creator-shared V9 prompts (also indexed in [`prompts/README.md`](./prompts/README.md))
 - **[Midjourney V9 API Overview](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — Live V9 pricing, endpoints, and code snippets
-- **[Midjourney API Pricing Guide (V8.2 Baseline)](https://beatapi.io/blog/midjourney-api-pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — Provider comparison and per-call math based on the V8.2 benchmark
-- **[BeatAPI/midjourney-api](https://github.com/BeatAPI/midjourney-api)** — SDK & API examples for Midjourney V9
-- **[BeatAPI/midjourney-mcp](https://github.com/BeatAPI/midjourney-mcp)** — MCP server for Claude, Cursor, and coding agents
-- **[BeatAPI/midjourney-comfyui](https://github.com/BeatAPI/midjourney-comfyui)** — ComfyUI custom nodes for Midjourney V9
-- **[BeatAPI/n8n-nodes-midjourney](https://github.com/BeatAPI/n8n-nodes-midjourney)** — n8n workflow automation nodes
+- **[Official API Reference (`mj-v9`)](https://docs.beatapi.io/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — Exact 9-field request contract (`POST /v1/images/tasks` & `GET /v1/tasks/{task_id}`)
+- **[GitBook Deep-Dive Guide](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide)** — Midjourney V9 API pricing, `--thinking` mode, and ~6K 4K workflow guide
+- **[BeatAPI/midjourney-api](https://github.com/BeatAPI/midjourney-api)** — Node.js/TypeScript SDK, Python SDK (`beatapi-midjourney-v9`), `SKILL.md` & cURL starter kit
+- **[BeatAPI/midjourney-mcp](https://github.com/BeatAPI/midjourney-mcp)** — Official MCP server for Claude, Cursor, Codex, and Windsurf
+- **[BeatAPI/n8n-nodes-midjourney](https://github.com/BeatAPI/n8n-nodes-midjourney)** — n8n community node & ready-to-import workflows
+- **[BeatAPI/midjourney-comfyui](https://github.com/BeatAPI/midjourney-comfyui)** — ComfyUI custom nodes for Midjourney V9 & V8.2
 
 ## How to use these prompts
 
 1. Click any image or **Full prompt** link below to inspect the creator's verbatim Midjourney V9 prompt and original X source post.
 2. Keep `--thinking` for complex multi-element layouts, exact typography, or structured compositions; add `--raw` and `--hd` for crisp photographic textures.
 3. Combine `--sref` codes or profile references with `--v 9` to lock a consistent visual direction across a series.
-4. To run these prompts programmatically in agents or batch pipelines, call the [BeatAPI Midjourney V9 API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) (`$0.06` standard/hd · `$0.10` 4k).
+4. To run these prompts programmatically in agents or batch pipelines, call the [BeatAPI Midjourney API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) (`model: "mj-v9"` · `$0.085`/call for 4-image `standard`/`hd` · `$0.10`/call for 1×~6K `4k`).
 
 ## More BeatAPI Prompt & Coding Galleries
 

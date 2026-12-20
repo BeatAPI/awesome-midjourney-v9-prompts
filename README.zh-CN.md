@@ -6,7 +6,7 @@
 
 由 [BeatAPI](https://beatapi.io) 整理并自托管的 **Midjourney V9** 创作者公开作品与完整提示词库——聚焦 V9 的 4 倍长提示词理解、画内文字排版渲染、`--thinking` 推理模式、4K 放大器与 `--sref` 配方。
 
-**[在线提示词画廊](https://beatapi.io/zh/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[使用 Midjourney V9 API](https://beatapi.io/zh/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[价格方案](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[API 文档](https://docs.beatapi.io/quick-guide?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[English](./README.md)** · **[全部 107 条原词](./prompts/README.md)**
+**[在线提示词画廊](https://beatapi.io/zh/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[使用 Midjourney V9 API](https://beatapi.io/zh/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[价格方案](https://beatapi.io/pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[API 文档](https://docs.beatapi.io/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · **[GitBook 指南](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide)** · **[English](./README.md)** · **[全部 107 条原词](./prompts/README.md)** · **[RapidAPI](https://rapidapi.com/kh844257437/api/midjourney-v9-api-ai-image-generator-grid-blend-4k)**
 
 [文字排版与海报 (9)](#typography-posters) · [推理模式与概念原画 (24)](#thinking-concept) · [时尚与商业摄影 (22)](#editorial-photography) · [产品静物与实体工艺设计 (9)](#product-packaging) · [建筑与室内空间 (16)](#architecture-interiors) · [风格化与 --sref 配方 (27)](#sref-tile-stylized) · [V9 规格与定价](#v9-highlights) · [完整索引表](./prompts/README.md)
 
@@ -784,27 +784,28 @@
 | 4× 长提示词与精准排版 | 支持多句细节描述、可读标题、报纸段落与技术图纸标注 | 将需要渲染的准确文字放入英文双引号并写明版式位置 |
 | `--thinking` 推理模式 | 为复杂构图、空间关系与文字排版投入额外推理算力 | 多主体场景、数理公式艺术或高密度海报建议追加 `--thinking` |
 | 原生 4K 放大与 `--sref` | 支持原生 4K 放大，风格参考码在 `--v 9` 下平滑延续 | 适合商业人像精修、细节静物与成套视觉风格生产 |
-| BeatAPI `mj-v9-standard` / `mj-v9-hd` | `$0.06` / 张（[查看 Midjourney V9 API](https://beatapi.io/zh/midjourney-api?variant=mj-v9)） | 一个 API Key 统一接入 REST、MCP、ComfyUI 与 n8n |
-| BeatAPI `mj-v9-4k` | `$0.10` / 张（[查看 Midjourney V9 API](https://beatapi.io/zh/midjourney-api?variant=mj-v9)） | 高分辨率 4K 出图，适合印刷海报与高细节商业视觉 |
+| BeatAPI `mj-v9`（`standard` / `hd`） | `$0.085` / 次（每次生成 4 张图：约 1K 标准 / 约 2K 高清，[查看 Midjourney API](https://beatapi.io/zh/midjourney-api?variant=mj-v9)） | 免 Discord Bot/Cookie，支持 `generate` / `variation` / `blend`，失败与审核拒单 100% 免费不扣费 |
+| BeatAPI `mj-v9`（`4k`） | `$0.10` / 次（单次生成 1 张约 6K 长边超清图，[查看 Midjourney API](https://beatapi.io/zh/midjourney-api?variant=mj-v9)） | 单张 ~6K 超高分辨率出图（仅 `generate`），适合印刷海报与高细节商业视觉 |
 
 ## BeatAPI Midjourney V9 开发者生态工具
 
-通过 [BeatAPI](https://beatapi.io/zh/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) 在应用、AI Agent、ComfyUI 或 n8n 中批量调用 Midjourney V9（`mj-v9-standard` `$0.06`、`mj-v9-hd` `$0.06`、`mj-v9-4k` `$0.10`）：
+通过 [BeatAPI](https://beatapi.io/zh/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) 在应用、AI Agent、ComfyUI 或 n8n 中批量调用 Midjourney V9（`model: "mj-v9"`：`standard` `$0.085`/次出 4 张约 1K、`hd` `$0.085`/次出 4 张约 2K、`4k` `$0.10`/次出 1 张约 6K 超清图；免 Discord Bot/Cookie，失败与审核拒单 100% 免费不扣费）：
 
-- **[Midjourney V9 在线提示词画廊](https://beatapi.io/zh/midjourney-v9-prompts)** — 官网交互式筛选、分类浏览全部 107 条创作者公开 V9 案例（仓内完整索引见 [`prompts/README.md`](./prompts/README.md)）
-- **[Midjourney V9 API 商业页](https://beatapi.io/zh/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 直达 V9 实时定价、参数文档与接入示例
-- **[Midjourney API 定价指南（V8.2 基准 · 英文）](https://beatapi.io/blog/midjourney-api-pricing?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 基于 V8.2 基准拆解主流方案与单次调用成本
-- **[BeatAPI/midjourney-api](https://github.com/BeatAPI/midjourney-api)** — Midjourney V9 SDK 与调用示例
-- **[BeatAPI/midjourney-mcp](https://github.com/BeatAPI/midjourney-mcp)** — 面向 Claude / Cursor / Agent 的 MCP Server
-- **[BeatAPI/midjourney-comfyui](https://github.com/BeatAPI/midjourney-comfyui)** — Midjourney V9 ComfyUI 自定义节点
-- **[BeatAPI/n8n-nodes-midjourney](https://github.com/BeatAPI/n8n-nodes-midjourney)** — Midjourney V9 n8n 工作流节点
+- **[Midjourney V9 在线提示词画廊](https://beatapi.io/zh/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 官网交互式筛选、分类浏览全部 107 条创作者公开 V9 案例（仓内完整索引见 [`prompts/README.md`](./prompts/README.md)）
+- **[Midjourney API 商业页](https://beatapi.io/zh/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 直达 V9 实时定价、参数与接入入口
+- **[官方 API 文档（`mj-v9`）](https://docs.beatapi.io/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** — 完整 9 字段请求契约（`POST /v1/images/tasks` 与 `GET /v1/tasks/{task_id}`）
+- **[GitBook 专题指南](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide)** — Midjourney V9 API 定价、Thinking Mode 与 ~6K 4K 实战手册
+- **[BeatAPI/midjourney-api](https://github.com/BeatAPI/midjourney-api)** — Node.js/TypeScript SDK、Python SDK（`beatapi-midjourney-v9`）、`SKILL.md` 与 cURL 示例
+- **[BeatAPI/midjourney-mcp](https://github.com/BeatAPI/midjourney-mcp)** — 面向 Claude / Cursor / Codex / Windsurf 的官方 MCP Server
+- **[BeatAPI/n8n-nodes-midjourney](https://github.com/BeatAPI/n8n-nodes-midjourney)** — Midjourney V9 n8n 社区节点与即用工作流
+- **[BeatAPI/midjourney-comfyui](https://github.com/BeatAPI/midjourney-comfyui)** — Midjourney V9 & V8.2 ComfyUI 自定义节点
 
 ## 如何使用提示词
 
 1. 点击下方任意图片或「完整提示词」进入详情页，直接复制原作者的完整 Midjourney V9 原词并可溯源至 X 原帖。
 2. 复杂构图、长句描述与海报文字建议追加 `--thinking`；写实摄影与皮肤肌理可搭配 `--raw` 与 `--hd`。
 3. 结合 `--sref` 与 `--profile` 参数在 `--v 9` 下快速锁定统一画风。
-4. 如需通过代码或 Agent 批量调用 Midjourney V9，可直接使用 [BeatAPI Midjourney V9 API](https://beatapi.io/zh/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)（standard/hd `$0.06`，4k `$0.10`）。
+4. 如需通过代码或 Agent 批量调用 Midjourney V9，可直接使用 [BeatAPI Midjourney API](https://beatapi.io/zh/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)（`model: "mj-v9"`：`standard`/`hd` `$0.085`/次出 4 张图，`4k` `$0.10`/次出 1 张约 6K 超清图）。
 
 ## 更多 BeatAPI 开源提示词画廊
 
@@ -815,6 +816,12 @@
 - [Awesome MiniMax H3 Prompts](https://github.com/BeatAPI/awesome-minimax-h3-prompts) — 550+ MiniMax H3 video generation prompts ([Live gallery](https://beatapi.io/minimax-h3-prompts))
 - [Awesome 3D Prompts](https://github.com/BeatAPI/awesome-3d-prompts) — 300+ self-hosted 3D prompts for Blender, Three.js & WebGL ([Live gallery](https://beatapi.io/gpt-6-astra-3d-prompts))
 - [BeatAPI Midjourney V9 Ecosystem](https://beatapi.io/zh/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) — [`midjourney-api`](https://github.com/BeatAPI/midjourney-api) · [`midjourney-mcp`](https://github.com/BeatAPI/midjourney-mcp) · [`midjourney-comfyui`](https://github.com/BeatAPI/midjourney-comfyui) · [`n8n-nodes-midjourney`](https://github.com/BeatAPI/n8n-nodes-midjourney)
+
+## 官方分发入口
+
+[![Try on RapidAPI](https://img.shields.io/badge/Try%20on-RapidAPI-0055DA?style=flat-square)](https://rapidapi.com/kh844257437/api/midjourney-v9-api-ai-image-generator-grid-blend-4k)
+
+- **RapidAPI Hub：** [Midjourney V9 API on RapidAPI](https://rapidapi.com/kh844257437/api/midjourney-v9-api-ai-image-generator-grid-blend-4k) — BeatAPI 在 RapidAPI Hub 的官方接入通道
 
 ## 版权与署名说明
 
