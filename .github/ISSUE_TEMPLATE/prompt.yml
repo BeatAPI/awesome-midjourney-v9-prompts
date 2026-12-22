@@ -1,5 +1,5 @@
 name: Submit a Midjourney V9 Prompt / Case
-description: Share a verified prompt, demo, or before/after comparison for Midjourney V9.
+description: Share a verified creator project for Midjourney V9.
 title: "[Case]: "
 labels: ["community-submission"]
 body:
@@ -10,27 +10,23 @@ body:
       placeholder: Short descriptive title of the output
     validations:
       required: true
-  - type: dropdown
+  - type: textarea
     id: model_version
     attributes:
-      label: Model version used
-      options:
-        - "Midjourney V9 (new release / stealth)"
-        - "Previous generation baseline"
-        - "Side-by-side comparison"
+      label: Midjourney V9 usage evidence and photo number
     validations:
       required: true
   - type: input
     id: source_url
     attributes:
-      label: Primary source URL (X / YouTube / GitHub / official post)
+      label: Original X post by the creator
       placeholder: https://x.com/...
     validations:
       required: true
   - type: textarea
     id: prompt
     attributes:
-      label: Exact prompt or creative coding instruction
+      label: Exact prompt, template or unavailable
       placeholder: Paste the exact prompt shared by the creator (or note if prompt is unavailable)
     validations:
       required: true

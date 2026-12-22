@@ -4,12 +4,9 @@ Thank you for helping build the most reliable, source-backed prompt and demo lib
 
 ## What we accept
 
-1. **Pre-release & baseline entries** — Verified examples from the immediate prior generation (clearly labeled as baseline) that serve as repeatable Day-1 test prompts.
-2. **Day-1 Midjourney V9 cases & side-by-side comparisons** — Once Midjourney V9 opens publicly, we prioritize verified outputs and same-prompt before/after comparisons.
-3. **Honest provenance** — Every submission must include:
-   - Primary creator link (X post, GitHub repo, official doc, or demo URL)
-   - Accurate model label (never label a baseline output as Midjourney V9)
-   - Exact prompt text (or an honest note when the creator did not publish the full prompt)
+1. Submit one original Midjourney V9 project per creator post. Exclude ads, reposts, comparisons and mixed-model work.
+2. Link the creator’s own X post, identify the photo number and point to their explicit V9 usage statement or prompt flag. Dates and hashtags alone do not establish the model.
+3. Copy the exact prompt or template from the post or its image alt text. Mark missing text as unavailable. Include attribution and confirm permission to share any material you contribute.
 
 ## How to submit
 

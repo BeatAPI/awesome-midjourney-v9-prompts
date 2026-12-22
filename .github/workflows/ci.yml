@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Verify generated README, Chinese README, and 107 prompt pages
+      - name: Verify generated README, Chinese README, and project pages
         run: node scripts/build.mjs --check
       - name: Reject dead beatapi.io/midjourney-v9-api URLs
         run: |

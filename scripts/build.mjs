@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { existsSync } from 'node:fs';
-import { mkdir, readFile, rm, writeFile } from 'node:fs/promises';
+import { mkdir, readdir, readFile, rm, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -14,6 +14,42 @@ const DOCS_URL = `https://docs.beatapi.io/api-reference/image-api/mj-v9?${tracki
 const GITBOOK_URL = 'https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide';
 const RAPIDAPI_URL = 'https://rapidapi.com/kh844257437/api/midjourney-v9-api-ai-image-generator-grid-blend-4k';
 const checkMode = process.argv.includes('--check');
+
+const retired = JSON.parse(await readFile(new URL('data/retired.json', root), 'utf8'));
+const entryLinks = `**[Use Midjourney V9 API](${apiUrl('en')})** · [Prompt Gallery](${galleryUrl('en')}) · [API Docs](${DOCS_URL})`;
+const headings = {
+  verbatim: 'Original prompt', template: 'Creator template', partial: 'Incomplete prompt',
+  unpaired: 'Post text · photo match unconfirmed', adapted: 'Adapted prompt',
+};
+const labels = {
+  partial: ['Fragment', '片段'],
+  unpaired: ['Unpaired', '未配对'],
+  adapted: ['Adaptation', '改写'],
+  verbatim: ['Prompt', '原词'],
+  template: ['Template', '模板'],
+  unavailable: ['Details', '作品'],
+};
+const posts = new Set();
+for (const item of cases) {
+  assert.match(item.sourceUrl, /^https:\/\/x\.com\/\w+\/status\/\d+$/);
+  assert.equal(item.sourceUrl.split('/')[3], item.author.slice(1));
+  const id = item.sourceUrl.split('/').at(-1);
+  assert.ok(!posts.has(id), 'Duplicate X post');
+  posts.add(id);
+  assert.equal(item.width * Number(item.aspectRatio.split(':')[1]), item.height * Number(item.aspectRatio.split(':')[0]));
+  assert.equal(Boolean(item.promptAuthor && item.promptSourceUrl), Boolean(item.prompt));
+  if (item.prompt) {
+    assert.equal(item.promptSourceUrl.split('/')[3], item.promptAuthor.slice(1));
+    assert.equal(item.promptStatus === 'adapted', item.promptSourceUrl !== item.sourceUrl);
+  }
+  assert.ok(Object.hasOwn(labels, item.promptStatus));
+  assert.equal(Boolean(item.prompt), item.promptStatus !== 'unavailable');
+  assert.ok(['body', 'alt', 'none'].includes(item.promptSource));
+  assert.equal(item.promptSource === 'none', !item.prompt);
+  assert.ok(Number.isInteger(item.photoIndex) && item.photoIndex > 0);
+  assert.ok(Number.isFinite(Date.parse(item.publishedAt)));
+  assert.equal(item.mediaUrl, 'https://media.beatapi.io/showcase/awesome-midjourney-v9-prompts/previews/' + item.slug + '.webp');
+}
 
 function escHtml(s = '') {
   return String(s)
@@ -47,7 +83,7 @@ function renderVisualGrid(items, lang) {
       const creditHtml = item.sourceUrl
         ? `<a href="${escHtml(item.sourceUrl)}">${authorLabel}</a>`
         : authorLabel;
-      const promptLink = `<a href="./prompts/${item.slug}.md">${isZh ? '原词' : 'Prompt'}</a>`;
+      const promptLink = `<a href="./prompts/${item.slug}.md">${labels[item.promptStatus][Number(isZh)]}</a>`;
       const metaParts = [item.modelTag, item.aspectRatio].filter(Boolean);
       const metaText = metaParts.length ? `${escHtml(metaParts.join(' · '))} · ` : '';
       return [
@@ -55,6 +91,9 @@ function renderVisualGrid(items, lang) {
         imgTag,
         `<a href="./prompts/${item.slug}.md"><strong>${escHtml(title)}</strong></a><br>`,
         `${creditHtml} · ${promptLink}<br>`,
+        item.promptStatus === 'adapted'
+          ? `<sub>${isZh ? '原词' : 'Text'} · <a href="${escHtml(item.promptSourceUrl)}">${escHtml(item.promptAuthor)}</a></sub><br>`
+          : '',
         `<sub>${metaText}<a href="${webUrl}">${isZh ? '官网画廊' : 'Web Gallery'}</a></sub>`,
         '</td>',
       ]
@@ -68,7 +107,7 @@ function renderVisualGrid(items, lang) {
 }
 
 function buildPromptFile(item) {
-  const lines = [`# ${item.title}`, ''];
+  const lines = [`# ${item.title}`, '', entryLinks, ''];
   if (item.titleZh && item.titleZh !== item.title) {
     lines.push(`> ${item.titleZh}`, '');
   }
@@ -79,22 +118,33 @@ function buildPromptFile(item) {
   lines.push(`- **Collection:** ${config.name}`);
   lines.push(`- **Category:** ${item.category}`);
   lines.push(`- **Model:** ${item.modelTag}`);
-  if (item.aspectRatio) lines.push(`- **Aspect Ratio:** ${item.aspectRatio}`);
+  lines.push(`- **Preview aspect ratio:** ${item.aspectRatio}`);
+  if (item.promptAspectRatio) lines.push(`- **Prompt aspect ratio (as written):** ${item.promptAspectRatio}`);
   if (item.width && item.height) lines.push(`- **Preview Dimensions:** ${item.width} × ${item.height} px (WebP)`);
   if (item.tags?.length) lines.push(`- **V9 Flags:** ${item.tags.map((t) => `\`${t}\``).join(', ')}`);
   if (item.author && item.authorUrl) {
-    lines.push(`- **Original Creator:** [${item.author}](${item.authorUrl})`);
+    lines.push(`- **Image creator:** [${item.author}](${item.authorUrl})`);
   } else if (item.author) {
-    lines.push(`- **Original Creator:** ${item.author}`);
+    lines.push(`- **Image creator:** ${item.author}`);
   }
   if (item.sourceUrl) {
     lines.push(`- **Original X Post:** [View source post](${item.sourceUrl})`);
   }
-  lines.push('', '## Original Prompt', '', '~~~~text', item.prompt, '~~~~', '');
+  lines.push(`- **Posted:** ${item.publishedAt.slice(0, 10)} UTC · Photo ${item.photoIndex}`, '');
+  if (item.prompt) {
+    lines.push(`## ${headings[item.promptStatus]}`, '');
+    if (item.promptStatus === 'adapted') lines.push(`Source text by [${item.promptAuthor}](${item.promptSourceUrl}).`, '');
+    if (item.sourceNote) lines.push(item.sourceNote, '');
+    lines.push(
+      item.promptSource === 'alt' ? 'From the image alt text.' : 'From the post body.', '',
+      '~~~~text', item.prompt, '~~~~', '');
+  } else {
+    lines.push('A full prompt was unavailable in the reviewed post and image alt text.', '');
+  }
   lines.push(
     '---',
     '',
-    `Curated & self-hosted by [BeatAPI](https://beatapi.io?${tracking}) · [Live Prompt Gallery](${galleryUrl('en')}) · [Use Midjourney V9 via API](${apiUrl('en')}) · [API Reference](${DOCS_URL}) · [GitBook Guide](${GITBOOK_URL}) · [All prompts](./README.md) · [Back to gallery](../README.md)`,
+    `Curated & self-hosted by [BeatAPI](${apiUrl('en')}) · [Live Prompt Gallery](${galleryUrl('en')}) · [Use Midjourney V9 via API](${apiUrl('en')}) · [API Reference](${DOCS_URL}) · [GitBook Guide](${GITBOOK_URL}) · [All prompts](./README.md) · [Back to gallery](../README.md)`,
     '',
   );
   return lines.join('\n');
@@ -103,8 +153,10 @@ function buildPromptFile(item) {
 function buildReadme(lang) {
   const isZh = lang === 'zh';
   const c = isZh ? config.zh : config.en;
-  const liveGallery = galleryUrl(lang);
   const liveApi = apiUrl(lang);
+  const primaryApi = c.primaryCtaUrl;
+  assert.equal(primaryApi, apiUrl('en'));
+  assert.equal(primaryApi, config.primaryCtaUrl);
   const pricing = `https://beatapi.io/pricing?${tracking}`;
   const docs = DOCS_URL;
 
@@ -118,13 +170,16 @@ function buildReadme(lang) {
   const activeCategories = config.categories.filter((cat) => (byCat.get(cat.id) || []).length > 0);
 
   const topCtaBar = [
-    `**[${isZh ? '在线提示词画廊' : 'Live Prompt Gallery'}](${liveGallery})**`,
-    `**[${isZh ? '使用 Midjourney V9 API' : 'Use Midjourney V9 API'}](${liveApi})**`,
+    `**[${isZh ? '使用 Midjourney V9 API' : 'Use Midjourney V9 API'}](${primaryApi})**`,
+    `[${isZh ? '在线提示词画廊' : 'Live Prompt Gallery'}](${galleryUrl('en')})`,
+    `[${isZh ? 'API 文档' : 'API Docs'}](${docs})`,
+  ].join(' · ');
+
+  const moreLinks = [
     `**[${isZh ? '价格方案' : 'Pricing'}](${pricing})**`,
-    `**[${isZh ? 'API 文档' : 'API Docs'}](${docs})**`,
     `**[${isZh ? 'GitBook 指南' : 'GitBook Guide'}](${GITBOOK_URL})**`,
     `**[${isZh ? 'English' : '简体中文'}](${isZh ? './README.md' : './README.zh-CN.md'})**`,
-    `**[${isZh ? `全部 ${cases.length} 条原词` : `All ${cases.length} Prompts`}](./prompts/README.md)**`,
+    `**[${isZh ? `全部 ${cases.length} 个项目` : `All ${cases.length} Projects`}](./prompts/README.md)**`,
     `**[RapidAPI](${RAPIDAPI_URL})**`,
   ].join(' · ');
 
@@ -140,13 +195,18 @@ function buildReadme(lang) {
   const sections = [
     '<!-- Generated by scripts/build.mjs. Edit data/cases.json or data/config.json and run `node scripts/build.mjs`. -->',
     '',
-    `<p align="center"><a href="${liveGallery}"><img src="${config.heroMediaUrl}" alt="${escHtml(c.title)}" width="100%" /></a></p>`,
+    topCtaBar,
+    '',
+    `<p align="center"><a href="${primaryApi}"><img src="${config.heroMediaUrl}" alt="${escHtml(c.title)}" width="100%" /></a></p>`,
     '',
     `# ${c.title}`,
     '',
+    c.mediaLinks + '<br>',
+    'YouTube · [日本語](https://youtu.be/pgZFgEG4P0w) · [한국어](https://youtu.be/CP7FsIsz2vA) · [Русский](https://youtu.be/k_BJpT3mQMA)',
+    '',
     c.tagline,
     '',
-    topCtaBar,
+    moreLinks,
     '',
     categoryNav,
     '',
@@ -214,25 +274,36 @@ function buildReadme(lang) {
 
 function buildPromptsIndex() {
   const lines = [
-    `# All ${cases.length} Creator-Shared Midjourney V9 Prompts`,
+    `# All ${cases.length} Midjourney V9 Projects`,
     '',
-    `Complete machine-readable catalog: [\`data/cases.json\`](../data/cases.json) · [Live web gallery](${galleryUrl('en')}) · [Use Midjourney V9 via API](${apiUrl('en')}) · [API Docs](${DOCS_URL}) · [GitBook Guide](${GITBOOK_URL}) · [Back to README](../README.md)`,
+    entryLinks, '',
+    `Complete machine-readable catalog: [\`data/cases.json\`](../data/cases.json) · [GitBook Guide](${GITBOOK_URL}) · [Back to README](../README.md)`,
     '',
-    '| # | Title | Category | Model & Flags | Creator | Source | File |',
+    '| # | Title | Category | Model & Flags | Image creator | Source | File |',
     '| --- | --- | --- | --- | --- | --- | --- |',
   ];
   cases.forEach((item, i) => {
     const creator = item.authorUrl ? `[${item.author}](${item.authorUrl})` : (item.author || 'Creator');
-    const src = item.sourceUrl ? `[X Post](${item.sourceUrl})` : '—';
+    const src = `[X Post](${item.sourceUrl})` + (item.promptStatus === 'adapted' ? ` · Text by [${item.promptAuthor}](${item.promptSourceUrl})` : '');
     lines.push(
-      `| ${i + 1} | ${item.title.replaceAll('|', '\\|')} | ${item.category} | ${item.modelTag} | ${creator} | ${src} | [Prompt](./${item.slug}.md) |`,
+      `| ${i + 1} | ${item.title.replaceAll('|', '\\|')} | ${item.category} | ${item.modelTag} | ${creator} | ${src} | [${labels[item.promptStatus][0]}](./${item.slug}.md) |`,
     );
   });
   lines.push('');
   return lines.join('\n');
 }
 
+const slugs = new Set(cases.map(item => item.slug));
+assert.equal(slugs.size, cases.length);
+const migrations = Object.entries(retired).map(([slug, target]) => {
+  assert.match(slug, /^[a-z0-9-]+$/);
+  assert.ok(!slugs.has(slug) && (target === null || slugs.has(target)));
+  const dest = target ? `[Open the retained project](./${target}.md)` : '[Browse the current index](./README.md)';
+  return [`prompts/${slug}.md`, `# Archived entry\n\n${entryLinks}\n\nThis page is excluded from the current collection. ${dest}.\n`];
+});
+
 const outputs = new Map([
+  ...migrations,
   ['README.md', buildReadme('en')],
   ['README.zh-CN.md', buildReadme('zh')],
   ['prompts/README.md', buildPromptsIndex()],
@@ -240,6 +311,8 @@ const outputs = new Map([
 ]);
 
 if (checkMode) {
+  const expectedFiles = [...outputs.keys()].filter(key => key.startsWith('prompts/')).map(key => path.basename(key));
+  assert.deepEqual((await readdir(promptsDir)).sort(), expectedFiles.sort(), 'Unexpected or missing prompt files');
   assert.equal(config.heroMediaUrl, './assets/readme-hero.webp', 'heroMediaUrl must point to ./assets/readme-hero.webp');
   assert.ok(existsSync(path.join(rootDir, 'assets/readme-hero.webp')), 'Missing assets/readme-hero.webp');
   for (const [relPath, expected] of outputs) {
@@ -255,6 +328,8 @@ if (checkMode) {
       } else {
         const u = new URL(target);
         if (u.hostname === 'beatapi.io') {
+          if (u.pathname.endsWith('/midjourney-api')) assert.equal(u.searchParams.get('variant'), 'mj-v9');
+          assert.notEqual(u.pathname, '/');
           assert.ok(
             u.pathname !== '/docs' &&
               u.pathname !== '/mcp' &&
@@ -267,7 +342,7 @@ if (checkMode) {
       }
     }
   }
-  console.log(`CHECK PASS ${config.repoName}: ${cases.length} cases, ${outputs.size} synced files, 0 broken links.`);
+  console.log(`CHECK PASS ${config.repoName}: ${cases.length} cases, ${outputs.size} synced files, local links and URL rules checked.`);
 } else {
   await rm(promptsDir, { recursive: true, force: true });
   await mkdir(promptsDir, { recursive: true });
