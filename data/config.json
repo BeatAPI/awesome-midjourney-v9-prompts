@@ -52,7 +52,7 @@
       },
       {
         "label": "API Docs",
-        "url": "https://docs.beatapi.io/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
+        "url": "https://beatapi.io/docs/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
       },
       {
         "label": "中文说明",
@@ -89,7 +89,7 @@
     },
     "extraSection": {
       "heading": "Midjourney V9 Developer Ecosystem by BeatAPI",
-      "body": "Use a BeatAPI key to send `model: \"mj-v9\"` and `prompt` to `POST /v1/images/tasks`. Set `quality` separately. For `standard` or `hd`, add `--thinking` inside `prompt` if needed. Remove it for `4k`, which rejects both `--thinking` and image inputs.\n\n[Live rates](https://api.beatapi.io/v1/pricing) · 2026-12-22\n\n- **[Live Midjourney V9 Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)**\n- **[Midjourney V9 API Overview](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)**\n- **[Official API Reference (`mj-v9`)](https://docs.beatapi.io/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)**\n- **[GitBook Deep-Dive Guide](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide)**\n- **[BeatAPI/midjourney-api](https://github.com/BeatAPI/midjourney-api)**\n- **[BeatAPI/midjourney-mcp](https://github.com/BeatAPI/midjourney-mcp)**\n- **[BeatAPI/n8n-nodes-midjourney](https://github.com/BeatAPI/n8n-nodes-midjourney)**\n- **[BeatAPI/midjourney-comfyui](https://github.com/BeatAPI/midjourney-comfyui)**"
+      "body": "Use a BeatAPI key to send `model: \"mj-v9\"` and `prompt` to `POST /v1/images/tasks`. Set `quality` separately. For `standard` or `hd`, add `--thinking` inside `prompt` if needed. Remove it for `4k`, which rejects both `--thinking` and image inputs.\n\n[Live rates](https://api.beatapi.io/v1/pricing) · 2026-12-22\n\n- **[Live Midjourney V9 Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)**\n- **[Midjourney V9 API Overview](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)**\n- **[Official API Reference (`mj-v9`)](https://beatapi.io/docs/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)**\n- **[GitBook Deep-Dive Guide](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide)**\n- **[BeatAPI/midjourney-api](https://github.com/BeatAPI/midjourney-api)**\n- **[BeatAPI/midjourney-mcp](https://github.com/BeatAPI/midjourney-mcp)**\n- **[BeatAPI/n8n-nodes-midjourney](https://github.com/BeatAPI/n8n-nodes-midjourney)**\n- **[BeatAPI/midjourney-comfyui](https://github.com/BeatAPI/midjourney-comfyui)**"
     },
     "howToUse": [
       "Open a card and match its date and photo number to the source post.",
@@ -116,7 +116,7 @@
       },
       {
         "label": "API 文档",
-        "url": "https://docs.beatapi.io/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
+        "url": "https://beatapi.io/docs/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts"
       },
       {
         "label": "English README",
@@ -153,7 +153,7 @@
     },
     "extraSection": {
       "heading": "BeatAPI Midjourney V9 开发者生态工具",
-      "body": "生成图片时，使用 BeatAPI 密钥向 `POST /v1/images/tasks` 提交 `model: \"mj-v9\"` 和 `prompt`，单独设置 `quality`。\n\n[实时价格](https://api.beatapi.io/v1/pricing) · 2026-12-22\n\n- **[Midjourney V9 在线提示词画廊](https://beatapi.io/zh/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)**\n- **[Midjourney API 商业页](https://beatapi.io/zh/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)**\n- **[官方 API 文档（`mj-v9`）](https://docs.beatapi.io/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)**\n- **[GitBook 专题指南](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide)**\n- **[BeatAPI/midjourney-api](https://github.com/BeatAPI/midjourney-api)**\n- **[BeatAPI/midjourney-mcp](https://github.com/BeatAPI/midjourney-mcp)**\n- **[BeatAPI/n8n-nodes-midjourney](https://github.com/BeatAPI/n8n-nodes-midjourney)**\n- **[BeatAPI/midjourney-comfyui](https://github.com/BeatAPI/midjourney-comfyui)**"
+      "body": "生成图片时，使用 BeatAPI 密钥向 `POST /v1/images/tasks` 提交 `model: \"mj-v9\"` 和 `prompt`，单独设置 `quality`。\n\n[实时价格](https://api.beatapi.io/v1/pricing) · 2026-12-22\n\n- **[Midjourney V9 在线提示词画廊](https://beatapi.io/zh/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)**\n- **[Midjourney API 商业页](https://beatapi.io/zh/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)**\n- **[官方 API 文档（`mj-v9`）](https://beatapi.io/docs/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)**\n- **[GitBook 专题指南](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide)**\n- **[BeatAPI/midjourney-api](https://github.com/BeatAPI/midjourney-api)**\n- **[BeatAPI/midjourney-mcp](https://github.com/BeatAPI/midjourney-mcp)**\n- **[BeatAPI/n8n-nodes-midjourney](https://github.com/BeatAPI/n8n-nodes-midjourney)**\n- **[BeatAPI/midjourney-comfyui](https://github.com/BeatAPI/midjourney-comfyui)**"
     },
     "howToUse": [
       "点开卡片，按发布日期和图片序号对照原帖。",

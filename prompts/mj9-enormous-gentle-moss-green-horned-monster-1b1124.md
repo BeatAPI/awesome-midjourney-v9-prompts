@@ -1,6 +1,6 @@
 # Moss-Green Monster at Tiny Gothic Cafe
 
-**[Use Midjourney V9 API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · [Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [API Docs](https://docs.beatapi.io/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)
+**[Use Midjourney V9 API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · [Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [API Docs](https://beatapi.io/docs/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)
 
 > 挤进哥特小咖啡馆雨棚的苔绿巨怪
 
@@ -28,4 +28,4 @@ An enormous gentle moss-green horned monster trying to squeeze beneath the strip
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [Live Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [API Reference](https://docs.beatapi.io/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide) · [All prompts](./README.md) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [Live Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [API Reference](https://beatapi.io/docs/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide) · [All prompts](./README.md) · [Back to gallery](../README.md)

@@ -10,7 +10,7 @@ const config = JSON.parse(await readFile(new URL('data/config.json', root), 'utf
 const cases = JSON.parse(await readFile(new URL('data/cases.json', root), 'utf8'));
 const promptsDir = new URL('prompts/', root);
 const tracking = 'utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts';
-const DOCS_URL = `https://docs.beatapi.io/api-reference/image-api/mj-v9?${tracking}`;
+const DOCS_URL = `https://beatapi.io/docs/api-reference/image-api/mj-v9?${tracking}`;
 const GITBOOK_URL = 'https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide';
 const RAPIDAPI_URL = 'https://rapidapi.com/kh844257437/api/midjourney-v9-api-ai-image-generator-grid-blend-4k';
 const checkMode = process.argv.includes('--check');
