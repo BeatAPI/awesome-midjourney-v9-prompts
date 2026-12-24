@@ -9,7 +9,7 @@
 [YouTube guide](https://youtu.be/4RQqiC8I4Ng) · [Spotify EP11](https://open.spotify.com/episode/2V1xLy5Jz8kV6KP7djeA9J)<br>
 YouTube · [日本語](https://youtu.be/pgZFgEG4P0w) · [한국어](https://youtu.be/CP7FsIsz2vA) · [Русский](https://youtu.be/k_BJpT3mQMA)
 
-Make an 8-second perfume ad with Midjourney V9 + Muse Video 2 · 33s demo · [EN](https://www.youtube.com/watch?v=wB1NMQN6gpM) · [日本語](https://www.youtube.com/watch?v=3fBQXzbSYwE) · [한국어](https://www.youtube.com/watch?v=ZvniR7jg7zM)
+Make an 8-second perfume ad with Midjourney V9 + Muse Video 2 · 33s demo · [EN](https://www.youtube.com/watch?v=wB1NMQN6gpM) · [日本語](https://www.youtube.com/watch?v=3fBQXzbSYwE) · [한국어](https://www.youtube.com/watch?v=ZvniR7jg7zM) · [Русский](https://www.youtube.com/watch?v=QTDXC9Zh-2M)
 
 Explore 200 projects by 110 creators, including 81 complete prompts and 15 templates. Images and text belong to their respective rights holders.
 

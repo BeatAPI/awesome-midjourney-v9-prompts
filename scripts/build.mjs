@@ -208,7 +208,7 @@ function buildReadme(lang) {
     c.mediaLinks + '<br>',
     'YouTube · [日本語](https://youtu.be/pgZFgEG4P0w) · [한국어](https://youtu.be/CP7FsIsz2vA) · [Русский](https://youtu.be/k_BJpT3mQMA)',
     '',
-    `${perfumeDemo} · [EN](https://www.youtube.com/watch?v=wB1NMQN6gpM) · [日本語](https://www.youtube.com/watch?v=3fBQXzbSYwE) · [한국어](https://www.youtube.com/watch?v=ZvniR7jg7zM)`,
+    `${perfumeDemo} · [EN](https://www.youtube.com/watch?v=wB1NMQN6gpM) · [日本語](https://www.youtube.com/watch?v=3fBQXzbSYwE) · [한국어](https://www.youtube.com/watch?v=ZvniR7jg7zM) · [Русский](https://www.youtube.com/watch?v=QTDXC9Zh-2M)`,
     '',
     c.tagline,
     '',

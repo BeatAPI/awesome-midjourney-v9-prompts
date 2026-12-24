@@ -9,7 +9,7 @@
 [YouTube 英文教程](https://youtu.be/4RQqiC8I4Ng) · [Spotify 英文 EP11](https://open.spotify.com/episode/2V1xLy5Jz8kV6KP7djeA9J)<br>
 YouTube · [日本語](https://youtu.be/pgZFgEG4P0w) · [한국어](https://youtu.be/CP7FsIsz2vA) · [Русский](https://youtu.be/k_BJpT3mQMA)
 
-用 Midjourney V9 + Muse Video 2 制作 8 秒香水广告 · 33 秒演示 · [EN](https://www.youtube.com/watch?v=wB1NMQN6gpM) · [日本語](https://www.youtube.com/watch?v=3fBQXzbSYwE) · [한국어](https://www.youtube.com/watch?v=ZvniR7jg7zM)
+用 Midjourney V9 + Muse Video 2 制作 8 秒香水广告 · 33 秒演示 · [EN](https://www.youtube.com/watch?v=wB1NMQN6gpM) · [日本語](https://www.youtube.com/watch?v=3fBQXzbSYwE) · [한국어](https://www.youtube.com/watch?v=ZvniR7jg7zM) · [Русский](https://www.youtube.com/watch?v=QTDXC9Zh-2M)
 
 200 个项目来自 110 位作者。81 条完整原词可查，15 个模板可替换主体。图片与文字权利归各自权利人。
 
