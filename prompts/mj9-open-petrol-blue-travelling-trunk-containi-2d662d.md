@@ -1,6 +1,6 @@
 # Gothic Seaside Hotel Inside Travel Trunk
 
-**[Use Midjourney V9 API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)** · [Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [API Docs](https://beatapi.io/docs/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts)
+**[Use Midjourney V9 API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=referral&utm_campaign=awesome-midjourney-v9-prompts)** · [Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-midjourney-v9-prompts) · [API Docs](https://beatapi.io/docs/api-reference/image-api/mj-v9?utm_source=github&utm_medium=referral&utm_campaign=awesome-midjourney-v9-prompts)
 
 > 藏在石油蓝旅行箱里的哥特海滨酒店
 
@@ -28,4 +28,4 @@ An open petrol-blue travelling trunk containing a complete gothic seaside hotel,
 
 ---
 
-Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [Live Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [API Reference](https://beatapi.io/docs/api-reference/image-api/mj-v9?utm_source=github&utm_medium=readme&utm_campaign=awesome-midjourney-v9-prompts) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide) · [All prompts](./README.md) · [Back to gallery](../README.md)
+Curated & self-hosted by [BeatAPI](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=referral&utm_campaign=awesome-midjourney-v9-prompts) · [Live Prompt Gallery](https://beatapi.io/midjourney-v9-prompts?utm_source=github&utm_medium=referral&utm_campaign=awesome-midjourney-v9-prompts) · [Use Midjourney V9 via API](https://beatapi.io/midjourney-api?variant=mj-v9&utm_source=github&utm_medium=referral&utm_campaign=awesome-midjourney-v9-prompts) · [API Reference](https://beatapi.io/docs/api-reference/image-api/mj-v9?utm_source=github&utm_medium=referral&utm_campaign=awesome-midjourney-v9-prompts) · [GitBook Guide](https://wmhub.gitbook.io/beatapi/model-guides/midjourney-v9-api-pricing-thinking-mode-and-4k-guide) · [All prompts](./README.md) · [Back to gallery](../README.md)
